@@ -1,0 +1,1356 @@
+{
+ "lesson": 16,
+ "header": "<p align=\"right\"><sub>Hal. cetak 100-105 · Hal. PDF 122-127</sub></p>",
+ "vocab": [
+  {
+   "id": "L16-001",
+   "term": "<ruby>乗<rt>の</rt></ruby>ります [<ruby>電車<rt>でんしゃ</rt></ruby>に～]",
+   "reading": "のりますⅠ [でんしゃに～]",
+   "kanji": "乗ります [電車に～]",
+   "meaning_id": "naik [kereta rel listrik]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "乗ります [電車に～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-002",
+   "term": "<ruby>降<rt>お</rt></ruby>ります [<ruby>電車<rt>でんしゃ</rt></ruby>を～]",
+   "reading": "おりますⅡ [でんしゃを～]",
+   "kanji": "降ります [電車を～]",
+   "meaning_id": "turun [kereta rel listrik]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "降ります [電車を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-003",
+   "term": "<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えますⅡ",
+   "reading": "のりかえます",
+   "kanji": "乗り換えます",
+   "meaning_id": "ganti, pindah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "乗り換えます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-004",
+   "term": "<ruby>浴<rt>あ</rt></ruby>びますⅡ [シャワーを～]",
+   "reading": "あびますⅡ [シャワーを～]",
+   "kanji": "浴びます",
+   "meaning_id": "mandi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "浴びます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-005",
+   "term": "<ruby>入<rt>い</rt></ruby>れますⅡ",
+   "reading": "いれます",
+   "kanji": "入れます",
+   "meaning_id": "memasukkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "入れます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-006",
+   "term": "<ruby>出<rt>だ</rt></ruby>しますⅠ",
+   "reading": "だします",
+   "kanji": "出します",
+   "meaning_id": "mengeluarkan, menyerahkan, mengirim",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "出します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-007",
+   "term": "<ruby>下<rt>お</rt></ruby>ろします [お<ruby>金<rt>かね</rt></ruby>を～]",
+   "reading": "おろしますⅠ [おかねを～]",
+   "kanji": "下ろします [お金を～]",
+   "meaning_id": "mengeluarkan/mengambil [uang]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "下ろします [お金を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-008",
+   "term": "<ruby>入<rt>はい</rt></ruby>ります [<ruby>大学<rt>だいがく</rt></ruby>に～]",
+   "reading": "はいりますⅠ [だいがくに～]",
+   "kanji": "入ります [大学に～]",
+   "meaning_id": "masuk [universitas]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "入ります [大学に～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-009",
+   "term": "<ruby>出<rt>で</rt></ruby>ます [<ruby>大学<rt>だいがく</rt></ruby>を～]",
+   "reading": "でますⅡ [だいがくを～]",
+   "kanji": "出ます [大学を～]",
+   "meaning_id": "tamat [dari universitas]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "出ます [大学を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-010",
+   "term": "<ruby>押<rt>お</rt></ruby>しますⅠ",
+   "reading": "おします",
+   "kanji": "押します",
+   "meaning_id": "menekan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "押します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-011",
+   "term": "<ruby>飲<rt>の</rt></ruby>みますⅠ",
+   "reading": "のみます",
+   "kanji": "飲みます",
+   "meaning_id": "minum (minuman keras)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "飲みます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-012",
+   "term": "<ruby>始<rt>はじ</rt></ruby>めますⅡ",
+   "reading": "はじめます",
+   "kanji": "始めます",
+   "meaning_id": "mulai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "始めます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-013",
+   "term": "<ruby>見学<rt>けんがく</rt></ruby>しますⅢ",
+   "reading": "けんがくします",
+   "kanji": "見学します",
+   "meaning_id": "mengunjungi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "見学します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-014",
+   "term": "<ruby>電話<rt>でんわ</rt></ruby>しますⅢ",
+   "reading": "でんわします",
+   "kanji": "電話します",
+   "meaning_id": "menelepon",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "電話します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-015",
+   "term": "<ruby>若<rt>わか</rt></ruby>い",
+   "reading": "わかい",
+   "kanji": "若い",
+   "meaning_id": "muda",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "若い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-016",
+   "term": "<ruby>長<rt>なが</rt></ruby>い",
+   "reading": "ながい",
+   "kanji": "長い",
+   "meaning_id": "panjang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "長い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-017",
+   "term": "<ruby>短<rt>みじか</rt></ruby>い",
+   "reading": "みじかい",
+   "kanji": "短い",
+   "meaning_id": "pendek",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "短い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-018",
+   "term": "<ruby>明<rt>あか</rt></ruby>るい",
+   "reading": "あかるい",
+   "kanji": "明るい",
+   "meaning_id": "terang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "明るい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-019",
+   "term": "<ruby>暗<rt>くら</rt></ruby>い",
+   "reading": "くらい",
+   "kanji": "暗い",
+   "meaning_id": "gelap",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "暗い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-020",
+   "term": "<ruby>体<rt>からだ</rt></ruby>",
+   "reading": "からだ",
+   "kanji": "体",
+   "meaning_id": "badan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "体",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-021",
+   "term": "<ruby>頭<rt>あたま</rt></ruby>",
+   "reading": "あたま",
+   "kanji": "頭",
+   "meaning_id": "kepala",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "頭",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-022",
+   "term": "<ruby>髪<rt>かみ</rt></ruby>",
+   "reading": "かみ",
+   "kanji": "髪",
+   "meaning_id": "rambut",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "髪",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-023",
+   "term": "<ruby>顔<rt>かお</rt></ruby>",
+   "reading": "かお",
+   "kanji": "顔",
+   "meaning_id": "muka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "顔",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-024",
+   "term": "<ruby>目<rt>め</rt></ruby>",
+   "reading": "め",
+   "kanji": "目",
+   "meaning_id": "mata",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "目",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-025",
+   "term": "<ruby>耳<rt>みみ</rt></ruby>",
+   "reading": "みみ",
+   "kanji": "耳",
+   "meaning_id": "telinga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "耳",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-026",
+   "term": "<ruby>鼻<rt>はな</rt></ruby>",
+   "reading": "はな",
+   "kanji": "鼻",
+   "meaning_id": "hidung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "鼻",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-027",
+   "term": "<ruby>口<rt>くち</rt></ruby>",
+   "reading": "くち",
+   "kanji": "口",
+   "meaning_id": "mulut",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-028",
+   "term": "<ruby>歯<rt>は</rt></ruby>",
+   "reading": "は",
+   "kanji": "歯",
+   "meaning_id": "gigi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "歯",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-029",
+   "term": "おなか",
+   "reading": "おなか",
+   "kanji": "",
+   "meaning_id": "perut",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "おなか",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-030",
+   "term": "<ruby>足<rt>あし</rt></ruby>",
+   "reading": "あし",
+   "kanji": "足",
+   "meaning_id": "kaki",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "足",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-031",
+   "term": "<ruby>背<rt>せ</rt></ruby>",
+   "reading": "せ",
+   "kanji": "背",
+   "meaning_id": "punggung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "背",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-032",
+   "term": "サービス",
+   "reading": "サービス",
+   "kanji": "",
+   "meaning_id": "pelayanan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "サービス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-033",
+   "term": "ジョギング",
+   "reading": "ジョギング",
+   "kanji": "",
+   "meaning_id": "joging, lari pelan-pelan (～を します: berlari pelan-pelan)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "ジョギング",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-034",
+   "term": "シャワー",
+   "reading": "シャワー",
+   "kanji": "",
+   "meaning_id": "*shower*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "シャワー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-035",
+   "term": "<ruby>緑<rt>みどり</rt></ruby>",
+   "reading": "みどり",
+   "kanji": "緑",
+   "meaning_id": "hijau, tumbuhan hijau",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "緑",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-036",
+   "term": "[お]<ruby>寺<rt>てら</rt></ruby>",
+   "reading": "[お]てら",
+   "kanji": "[お]寺",
+   "meaning_id": "wihara",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "[お]寺",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-037",
+   "term": "<ruby>神社<rt>じんじゃ</rt></ruby>",
+   "reading": "じんじゃ",
+   "kanji": "神社",
+   "meaning_id": "kuil Shinto",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "神社",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-038",
+   "term": "―<ruby>番<rt>ばん</rt></ruby>",
+   "reading": "―ばん",
+   "kanji": "―番",
+   "meaning_id": "nomor ―",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "―番",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-039",
+   "term": "どうやって",
+   "reading": "どうやって",
+   "kanji": "",
+   "meaning_id": "dengan cara bagaimana",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "どうやって",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-040",
+   "term": "どの ～",
+   "reading": "どの ～",
+   "kanji": "",
+   "meaning_id": "～ yang mana (mengungkapkan lebih dari tiga barang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "どの ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-041",
+   "term": "どれ",
+   "reading": "どれ",
+   "kanji": "",
+   "meaning_id": "mana (mengungkapkan lebih dari tiga barang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "どれ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-042",
+   "term": "すごいですね。",
+   "reading": "すごいですね。",
+   "kanji": "",
+   "meaning_id": "Hebat.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 59,
+   "src_term": "すごいですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-043",
+   "term": "[いいえ、] まだまだです。",
+   "reading": "[いいえ、] まだまだです。",
+   "kanji": "",
+   "meaning_id": "[Tidak], belum memuaskan.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 60,
+   "src_term": "[いいえ、] まだまだです。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-044",
+   "term": "お<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>しですか。",
+   "reading": "おひきだしですか。",
+   "kanji": "",
+   "meaning_id": "Mau menarik uang?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 66,
+   "src_term": "お引き出しですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-045",
+   "term": "まず",
+   "reading": "まず",
+   "kanji": "",
+   "meaning_id": "pertama-tama, terlebih dahulu",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 67,
+   "src_term": "まず",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-046",
+   "term": "<ruby>次<rt>つぎ</rt></ruby>に",
+   "reading": "つぎに",
+   "kanji": "",
+   "meaning_id": "kemudian",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 68,
+   "src_term": "次に",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-047",
+   "term": "キャッシュカード",
+   "reading": "キャッシュカード",
+   "kanji": "",
+   "meaning_id": "kartu ATM",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 69,
+   "src_term": "キャッシュカード",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-048",
+   "term": "<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>",
+   "reading": "あんしょうばんごう",
+   "kanji": "",
+   "meaning_id": "PIN",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 70,
+   "src_term": "暗証番号",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-049",
+   "term": "<ruby>金額<rt>きんがく</rt></ruby>",
+   "reading": "きんがく",
+   "kanji": "",
+   "meaning_id": "jumlah uang",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "金額",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-050",
+   "term": "<ruby>確認<rt>かくにん</rt></ruby>",
+   "reading": "かくにん",
+   "kanji": "",
+   "meaning_id": "cek (～します: mengecek, memastikan)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 72,
+   "src_term": "確認",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-051",
+   "term": "ボタン",
+   "reading": "ボタン",
+   "kanji": "",
+   "meaning_id": "tombol",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "ボタン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-052",
+   "term": "JR",
+   "reading": "JR",
+   "kanji": "",
+   "meaning_id": "JR (nama perusahaan rel kereta listrik)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 79,
+   "src_term": "JR",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-053",
+   "term": "<ruby>雪祭<rt>ゆきまつ</rt></ruby>り",
+   "reading": "ゆきまつり",
+   "kanji": "",
+   "meaning_id": "pesta salju",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 80,
+   "src_term": "雪祭り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-054",
+   "term": "バンドン",
+   "reading": "バンドン",
+   "kanji": "",
+   "meaning_id": "Bandung (di Indonesia)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 81,
+   "src_term": "バンドン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-055",
+   "term": "フランケン",
+   "reading": "フランケン",
+   "kanji": "",
+   "meaning_id": "Franken (di Jerman)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 82,
+   "src_term": "フランケン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-056",
+   "term": "ベラクルス",
+   "reading": "ベラクルス",
+   "kanji": "",
+   "meaning_id": "Veracruz (di Meksiko)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 83,
+   "src_term": "ベラクルス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-057",
+   "term": "<ruby>梅田<rt>うめだ</rt></ruby>",
+   "reading": "うめだ",
+   "kanji": "",
+   "meaning_id": "Umeda (nama daerah di Osaka)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 84,
+   "src_term": "梅田",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-058",
+   "term": "<ruby>大学前<rt>だいがくまえ</rt></ruby>",
+   "reading": "だいがくまえ",
+   "kanji": "",
+   "meaning_id": "halte fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 85,
+   "src_term": "大学前",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-059",
+   "term": "お<ruby>預<rt>あず</rt></ruby>け<ruby>入<rt>い</rt></ruby>れ",
+   "reading": "おあずけいれ",
+   "kanji": "",
+   "meaning_id": "menambahkan saldo",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 141,
+   "src_term": "お預け入れ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-060",
+   "term": "お<ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>み",
+   "reading": "おふりこみ",
+   "kanji": "",
+   "meaning_id": "pembayaran",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 142,
+   "src_term": "お振り込み",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-061",
+   "term": "お<ruby>振<rt>ふ</rt></ruby>り<ruby>替<rt>か</rt></ruby>え",
+   "reading": "おふりかえ",
+   "kanji": "",
+   "meaning_id": "pengiriman",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 143,
+   "src_term": "お振り替え",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-062",
+   "term": "お<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>し",
+   "reading": "おひきだし",
+   "kanji": "",
+   "meaning_id": "penarikan uang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 144,
+   "src_term": "お引き出し",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-063",
+   "term": "<ruby>通帳記入<rt>つうちょうきにゅう</rt></ruby>",
+   "reading": "つうちょうきにゅう",
+   "kanji": "",
+   "meaning_id": "pembaharuan buku catatan bank",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 145,
+   "src_term": "通帳記入",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L16-064",
+   "term": "<ruby>残高照会<rt>ざんだかしょうかい</rt></ruby>",
+   "reading": "ざんだかしょうかい",
+   "kanji": "",
+   "meaning_id": "cek saldo",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ATMの 使い方 — Cara Menggunakan ATM",
+   "src_line": 146,
+   "src_term": "残高照会",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 16,
+   "num": 1,
+   "title_md": "Cara menyambung kalimat yang lebih dari dua",
+   "title_html": "Cara menyambung kalimat yang lebih dari dua",
+   "title_reading": "Cara menyambung kalimat yang lebih dari dua",
+   "title_plain": "Cara menyambung kalimat yang lebih dari dua",
+   "src_line": 162,
+   "body": [
+    {
+     "text": "Dengan memakai ～て(～で) dapat menyambung kalimat yang lebih dari dua menjadi satu kalimat.",
+     "line": 163
+    },
+    {
+     "text": "1) Kata Kerja Bentuk て₁、[Kata Kerja Bentuk て₂、] Kata Kerja₃",
+     "line": 165
+    },
+    {
+     "text": "Apabila menyatakan lebih dari dua aksi yang berturut-turut, menyebutkan aksi tersebut sesuai dengan urutannya dengan menggunakan bentuk て. Waktu ditentukan dengan Kata Kerja yang terakhir.",
+     "line": 167
+    },
+    {
+     "text": "2) Kata Sifat い (～い) → ～くて",
+     "line": 175
+    },
+    {
+     "text": "おおきーい → おおきーくて　besar ちいさーい → ちいさーくて　kecil いーい → よーくて (pengecualian)　baik, bagus",
+     "line": 177
+    },
+    {
+     "text": "3) Kata Sifat な [な] → ～で",
+     "line": 187
+    },
+    {
+     "text": "× この 部屋(へや)は 狭(せま)くて、きれいです。 ○ この 部屋(へや)は 狭(せま)いですが、きれいです。 Kamar ini sempit, tetapi bersih.",
+     "line": 197
+    },
+    {
+     "text": "4) Kata Benda で",
+     "line": 201
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "朝(あさ) ジョギングを して、シャワーを 浴(あ)びて、会社(かいしゃ)へ 行(い)きます。",
+     "lines": [
+      "朝(あさ) ジョギングを して、シャワーを 浴(あ)びて、会社(かいしゃ)へ 行(い)きます。",
+      "Pagi hari joging, mandi, kemudian pergi ke perusahaan."
+     ],
+     "line": 169,
+     "rest": [
+      "Pagi hari joging, mandi, kemudian pergi ke perusahaan."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "神戸(こうべ)へ 行(い)って、映画(えいが)を 見(み)て、お茶(ちゃ)を 飲(の)みました。",
+     "lines": [
+      "神戸(こうべ)へ 行(い)って、映画(えいが)を 見(み)て、お茶(ちゃ)を 飲(の)みました。",
+      "Pergi ke Kobe, menonton film, kemudian minum teh."
+     ],
+     "line": 172,
+     "rest": [
+      "Pergi ke Kobe, menonton film, kemudian minum teh."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "ミラーさんは 若(わか)くて、元気(げんき)です。",
+     "lines": [
+      "ミラーさんは 若(わか)くて、元気(げんき)です。",
+      "Sdr. Miller muda dan sehat."
+     ],
+     "line": 181,
+     "rest": [
+      "Sdr. Miller muda dan sehat."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "きのうは 天気(てんき)が よくて、暑(あつ)かったです。",
+     "lines": [
+      "きのうは 天気(てんき)が よくて、暑(あつ)かったです。",
+      "Kemarin cuaca baik dan panas."
+     ],
+     "line": 184,
+     "rest": [
+      "Kemarin cuaca baik dan panas."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "ミラーさんは ハンサムで、親切(しんせつ)です。",
+     "lines": [
+      "ミラーさんは ハンサムで、親切(しんせつ)です。",
+      "Sdr. Miller ganteng dan baik hati."
+     ],
+     "line": 189,
+     "rest": [
+      "Sdr. Miller ganteng dan baik hati."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "奈良(なら)は 静(しず)かで、きれいな 町(まち)です。",
+     "lines": [
+      "奈良(なら)は 静(しず)かで、きれいな 町(まち)です。",
+      "Nara adalah kota yang tenang dan indah."
+     ],
+     "line": 192,
+     "rest": [
+      "Nara adalah kota yang tenang dan indah."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "カリナさんは インドネシア人(じん)で、富士大学(ふじだいがく)の 留学生(りゅうがくせい)です。",
+     "lines": [
+      "カリナさんは インドネシア人(じん)で、富士大学(ふじだいがく)の 留学生(りゅうがくせい)です。",
+      "Sdr. Karina adalah orang Indonesia dan pelajar asing dari Universitas Fuji."
+     ],
+     "line": 203,
+     "rest": [
+      "Sdr. Karina adalah orang Indonesia dan pelajar asing dari Universitas Fuji."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "カリナさんは 学生(がくせい)で、マリアさんは 主婦(しゅふ)です。",
+     "lines": [
+      "カリナさんは 学生(がくせい)で、マリアさんは 主婦(しゅふ)です。",
+      "Sdr. Karina adalah mahasiswa, sedangkan Sdr. Maria adalah ibu rumah tangga."
+     ],
+     "line": 206,
+     "rest": [
+      "Sdr. Karina adalah mahasiswa, sedangkan Sdr. Maria adalah ibu rumah tangga."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Jika memakai ～て(～で) untuk menyambung Kata sifat yang bersubjek yang sama, tidak dapat menyambungkan kalimat yang nilai pembicaranya berbeda. Dalam hal itu, menggunakan が (Lihat Pel.8-4).",
+     "line": 195
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 16,
+   "num": 2,
+   "title_md": "Kata Kerja₁ Bentuk てから、Kata Kerja₂",
+   "title_html": "Kata Kerja₁ Bentuk てから、Kata Kerja₂",
+   "title_reading": "Kata Kerja₁ Bentuk てから、Kata Kerja₂",
+   "title_plain": "Kata Kerja₁ Bentuk てから、Kata Kerja₂",
+   "src_line": 210,
+   "body": [
+    {
+     "text": "Pola kalimat ini menunjukkan bahwa Kata Kerja₂ dilakukan setelah Kata Kerja₁. Oleh karena itu, pada umumnya dengan Kata Kerja₁ dikatakan prasyarat sebagai persiapan untuk melakukan Kata Kerja₂. Waktu ditentukan oleh waktu Kata Kerja terakhir.",
+     "line": 211
+    },
+    {
+     "text": "Dengan catatan bahwa subjek untuk Kata Kerja Bentuk てから ditunjukkan dengan partikel が.",
+     "line": 216
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑨",
+     "jp_md": "お金(かね)を 入(い)れてから、ボタンを 押(お)して ください。",
+     "lines": [
+      "お金(かね)を 入(い)れてから、ボタンを 押(お)して ください。",
+      "Tekanlah tombol setelah memasukkan uang."
+     ],
+     "line": 213,
+     "rest": [
+      "Tekanlah tombol setelah memasukkan uang."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "もう 昼(ひる)ごはんを 食(た)べましたか。",
+     "lines": [
+      "もう 昼(ひる)ごはんを 食(た)べましたか。",
+      "Sudah makan siang?",
+      "……この 仕事(しごと)が 終(お)わってから、食(た)べます。",
+      "……Setelah selesai pekerjaan ini, baru mau makan."
+     ],
+     "line": 218,
+     "rest": [
+      "Sudah makan siang?",
+      "……この 仕事(しごと)が 終(お)わってから、食(た)べます。",
+      "……Setelah selesai pekerjaan ini, baru mau makan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 16,
+   "num": 3,
+   "title_md": "Kata Benda₁ は Kata Benda₂ が Kata Sifat",
+   "title_html": "Kata Benda₁ は Kata Benda₂ が Kata Sifat",
+   "title_reading": "Kata Benda₁ は Kata Benda₂ が Kata Sifat",
+   "title_plain": "Kata Benda₁ は Kata Benda₂ が Kata Sifat",
+   "src_line": 224,
+   "body": [
+    {
+     "text": "Pola kalimat ini menunjukkan bahwa topik (Kata Benda₁) mempunyai sifat 'Kata Benda₂ が Kata Sifat'.",
+     "line": 225
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑪",
+     "jp_md": "大阪(おおさか)は 食(た)べ物(もの)が おいしいです。",
+     "lines": [
+      "大阪(おおさか)は 食(た)べ物(もの)が おいしいです。",
+      "Osaka makanannya enak."
+     ],
+     "line": 227,
+     "rest": [
+      "Osaka makanannya enak."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "ドイツの フランケンは ワインが 有名(ゆうめい)です。",
+     "lines": [
+      "ドイツの フランケンは ワインが 有名(ゆうめい)です。",
+      "Franken di Jerman anggurnya terkenal."
+     ],
+     "line": 230,
+     "rest": [
+      "Franken di Jerman anggurnya terkenal."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "マリアさんは 髪(かみ)が 長(なが)いです。",
+     "lines": [
+      "マリアさんは 髪(かみ)が 長(なが)いです。",
+      "Sdr. Maria rambutnya panjang."
+     ],
+     "line": 233,
+     "rest": [
+      "Sdr. Maria rambutnya panjang."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 16,
+   "num": 4,
+   "title_md": "Kata Benda を Kata Kerja",
+   "title_html": "Kata Benda を Kata Kerja",
+   "title_reading": "Kata Benda を Kata Kerja",
+   "title_plain": "Kata Benda を Kata Kerja",
+   "src_line": 237,
+   "body": [
+    {
+     "text": "Kata Kerja でます, おります dan lain-lainnya digunakan bersama dengan partikel を. を ini menunjukkan titik awal atau titik keberangkatan.",
+     "line": 238
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "7時(じ)に うちを 出(で)ます。",
+     "lines": [
+      "7時(じ)に うちを 出(で)ます。",
+      "Pada pukul tujuh keluar dari rumah."
+     ],
+     "line": 240,
+     "rest": [
+      "Pada pukul tujuh keluar dari rumah."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "梅田(うめだ)で 電車(でんしゃ)を 降(お)りました。",
+     "lines": [
+      "梅田(うめだ)で 電車(でんしゃ)を 降(お)りました。",
+      "Turun kereta rel listrik di Umeda."
+     ],
+     "line": 243,
+     "rest": [
+      "Turun kereta rel listrik di Umeda."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 16,
+   "num": 5,
+   "title_md": "どうやって",
+   "title_html": "どうやって",
+   "title_reading": "どうやって",
+   "title_plain": "どうやって",
+   "src_line": 247,
+   "body": [
+    {
+     "text": "どうやって dipakai untuk menanyakan cara pergi ke suatu tempat atau cara untuk melakukan sesuatu.",
+     "line": 248
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑯",
+     "jp_md": "大学(だいがく)まで どうやって 行(い)きますか。",
+     "lines": [
+      "大学(だいがく)まで どうやって 行(い)きますか。",
+      "Bagaimana caranya pergi ke universitas?",
+      "……京都駅(きょうとえき)から 16番(ばん)の バスに 乗(の)って、大学前(だいがくまえ)で 降(お)ります。",
+      "……Dari stasiun Kyoto, naik bus nomor 16, dan turun di Daigakumae."
+     ],
+     "line": 250,
+     "rest": [
+      "Bagaimana caranya pergi ke universitas?",
+      "……京都駅(きょうとえき)から 16番(ばん)の バスに 乗(の)って、大学前(だいがくまえ)で 降(お)ります。",
+      "……Dari stasiun Kyoto, naik bus nomor 16, dan turun di Daigakumae."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 16,
+   "num": 6,
+   "title_md": "どれ／どの Kata Benda",
+   "title_html": "どれ／どの Kata Benda",
+   "title_reading": "どれ／どの Kata Benda",
+   "title_plain": "どれ／どの Kata Benda",
+   "src_line": 256,
+   "body": [
+    {
+     "text": "どれ adalah Kata Tanya untuk meminta untuk menentukan satu dari lebih dari tiga macam pilihan yang ditunjukkan secara konkret.",
+     "line": 257
+    },
+    {
+     "text": "どれ tidak dapat digunakan dengan Kata Benda secara langsung. Ketika menerangkan Kata Benda digunakan どの.",
+     "line": 264
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑰",
+     "jp_md": "ミラーさんの 傘(かさ)は どれですか。",
+     "lines": [
+      "ミラーさんの 傘(かさ)は どれですか。",
+      "Yang mana payung Sdr. Miller?",
+      "……あの 青(あお)い 傘(かさ)です。",
+      "……Payung yang biru itu."
+     ],
+     "line": 259,
+     "rest": [
+      "Yang mana payung Sdr. Miller?",
+      "……あの 青(あお)い 傘(かさ)です。",
+      "……Payung yang biru itu."
+     ]
+    },
+    {
+     "no": "⑱",
+     "jp_md": "サントスさんは どの 人(ひと)ですか。",
+     "lines": [
+      "サントスさんは どの 人(ひと)ですか。",
+      "Sdr. Santos orangnya yang mana?",
+      "……あの 背(せ)が 高(たか)くて、髪(かみ)が 黒(くろ)い 人(ひと)です。",
+      "……Orang yang badannya tinggi, dan rambutnya hitam."
+     ],
+     "line": 266,
+     "rest": [
+      "Sdr. Santos orangnya yang mana?",
+      "……あの 背(せ)が 高(たか)くて、髪(かみ)が 黒(くろ)い 人(ひと)です。",
+      "……Orang yang badannya tinggi, dan rambutnya hitam."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

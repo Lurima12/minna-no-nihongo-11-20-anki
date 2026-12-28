@@ -1,0 +1,1231 @@
+{
+ "lesson": 17,
+ "header": "<p align=\"right\"><sub>Hal. cetak 106-111 · Hal. PDF 128-133</sub></p>",
+ "vocab": [
+  {
+   "id": "L17-001",
+   "term": "<ruby>覚<rt>おぼ</rt></ruby>えますⅡ",
+   "reading": "おぼえます",
+   "kanji": "覚えます",
+   "meaning_id": "mengingat, menghafal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "覚えます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-002",
+   "term": "<ruby>忘<rt>わす</rt></ruby>れますⅡ",
+   "reading": "わすれます",
+   "kanji": "忘れます",
+   "meaning_id": "lupa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "忘れます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-003",
+   "term": "なくしますⅠ",
+   "reading": "なくします",
+   "kanji": "",
+   "meaning_id": "kehilangan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "なくしますⅠ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-004",
+   "term": "<ruby>払<rt>はら</rt></ruby>いますⅠ",
+   "reading": "はらいます",
+   "kanji": "払います",
+   "meaning_id": "membayar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "払います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-005",
+   "term": "<ruby>返<rt>かえ</rt></ruby>しますⅠ",
+   "reading": "かえします",
+   "kanji": "返します",
+   "meaning_id": "mengembalikan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "返します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-006",
+   "term": "<ruby>出<rt>で</rt></ruby>かけますⅡ",
+   "reading": "でかけます",
+   "kanji": "出かけます",
+   "meaning_id": "pergi, keluar, berangkat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "出かけます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-007",
+   "term": "<ruby>脱<rt>ぬ</rt></ruby>ぎますⅠ",
+   "reading": "ぬぎます",
+   "kanji": "脱ぎます",
+   "meaning_id": "buka (baju, sepatu dan lain-lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "脱ぎます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-008",
+   "term": "<ruby>持<rt>も</rt></ruby>って <ruby>行<rt>い</rt></ruby>きますⅠ",
+   "reading": "もって いきます",
+   "kanji": "持って 行きます",
+   "meaning_id": "membawa pergi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "持って 行きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-009",
+   "term": "<ruby>持<rt>も</rt></ruby>って <ruby>来<rt>き</rt></ruby>ますⅢ",
+   "reading": "もって きます",
+   "kanji": "持って 来ます",
+   "meaning_id": "membawa datang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "持って 来ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-010",
+   "term": "<ruby>心配<rt>しんぱい</rt></ruby>しますⅢ",
+   "reading": "しんぱいします",
+   "kanji": "心配します",
+   "meaning_id": "mengkhawatirkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "心配します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-011",
+   "term": "<ruby>残業<rt>ざんぎょう</rt></ruby>しますⅢ",
+   "reading": "ざんぎょうします",
+   "kanji": "残業します",
+   "meaning_id": "melembur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "残業します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-012",
+   "term": "<ruby>出張<rt>しゅっちょう</rt></ruby>しますⅢ",
+   "reading": "しゅっちょうします",
+   "kanji": "出張します",
+   "meaning_id": "dinas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "出張します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-013",
+   "term": "<ruby>飲<rt>の</rt></ruby>みます [<ruby>薬<rt>くすり</rt></ruby>を～]",
+   "reading": "のみますⅠ [くすりを～]",
+   "kanji": "飲みます [薬を～]",
+   "meaning_id": "minum [obat]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "飲みます [薬を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-014",
+   "term": "<ruby>入<rt>はい</rt></ruby>りますⅠ [おふろに～]",
+   "reading": "はいりますⅠ [おふろに～]",
+   "kanji": "入ります",
+   "meaning_id": "mandi, masuk [*ofuro*]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "入ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-015",
+   "term": "<ruby>大切<rt>たいせつ</rt></ruby>[な]",
+   "reading": "たいせつ[な]",
+   "kanji": "大切[な]",
+   "meaning_id": "penting, bernilai, berharga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "大切[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-016",
+   "term": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>[な]",
+   "reading": "だいじょうぶ[な]",
+   "kanji": "大丈夫[な]",
+   "meaning_id": "tidak apa-apa, tidak masalah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "大丈夫[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-017",
+   "term": "<ruby>危<rt>あぶ</rt></ruby>ない",
+   "reading": "あぶない",
+   "kanji": "危ない",
+   "meaning_id": "berbahaya",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "危ない",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-018",
+   "term": "<ruby>禁煙<rt>きんえん</rt></ruby>",
+   "reading": "きんえん",
+   "kanji": "禁煙",
+   "meaning_id": "dilarang merokok",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "禁煙",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-019",
+   "term": "[<ruby>健康<rt>けんこう</rt></ruby>]<ruby>保険証<rt>ほけんしょう</rt></ruby>",
+   "reading": "[けんこう]ほけんしょう",
+   "kanji": "[健康]保険証",
+   "meaning_id": "kartu asuransi [kesehatan]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "[健康]保険証",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-020",
+   "term": "<ruby>熱<rt>ねつ</rt></ruby>",
+   "reading": "ねつ",
+   "kanji": "熱",
+   "meaning_id": "demam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "熱",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-021",
+   "term": "<ruby>病気<rt>びょうき</rt></ruby>",
+   "reading": "びょうき",
+   "kanji": "病気",
+   "meaning_id": "sakit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "病気",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-022",
+   "term": "<ruby>薬<rt>くすり</rt></ruby>",
+   "reading": "くすり",
+   "kanji": "薬",
+   "meaning_id": "obat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "薬",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-023",
+   "term": "[お]ふろ",
+   "reading": "[お]ふろ",
+   "kanji": "",
+   "meaning_id": "mandi, kamar mandi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "[お]ふろ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-024",
+   "term": "<ruby>上着<rt>うわぎ</rt></ruby>",
+   "reading": "うわぎ",
+   "kanji": "上着",
+   "meaning_id": "baju, jaket",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "上着",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-025",
+   "term": "<ruby>下着<rt>したぎ</rt></ruby>",
+   "reading": "したぎ",
+   "kanji": "下着",
+   "meaning_id": "pakaian dalam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "下着",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-026",
+   "term": "2、3<ruby>日<rt>にち</rt></ruby>",
+   "reading": "2、3にち",
+   "kanji": "2、3日",
+   "meaning_id": "dua atau tiga hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "2、3日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-027",
+   "term": "2、3～",
+   "reading": "2、3～",
+   "kanji": "",
+   "meaning_id": "dua atau tiga (digunakan kata bilangan di bagian ～)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "2、3～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-028",
+   "term": "～までに",
+   "reading": "～までに",
+   "kanji": "",
+   "meaning_id": "sampai dengan (menyatakan batas waktu)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "～までに",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-029",
+   "term": "ですから",
+   "reading": "ですから",
+   "kanji": "",
+   "meaning_id": "oleh karena itu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "ですから",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-030",
+   "term": "どう しましたか。",
+   "reading": "どう しましたか。",
+   "kanji": "",
+   "meaning_id": "Kenapa?/Ada masalah apa?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 47,
+   "src_term": "どう しましたか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-031",
+   "term": "のど",
+   "reading": "のど",
+   "kanji": "",
+   "meaning_id": "kerongkongan",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 48,
+   "src_term": "のど",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-032",
+   "term": "[～が] <ruby>痛<rt>いた</rt></ruby>いです。",
+   "reading": "[～が] いたいです。",
+   "kanji": "",
+   "meaning_id": "[～] sakit",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 49,
+   "src_term": "[～が] 痛いです。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-033",
+   "term": "かぜ",
+   "reading": "かぜ",
+   "kanji": "",
+   "meaning_id": "masuk angin",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 50,
+   "src_term": "かぜ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-034",
+   "term": "それから",
+   "reading": "それから",
+   "kanji": "",
+   "meaning_id": "dan, kemudian",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 51,
+   "src_term": "それから",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-035",
+   "term": "お<ruby>大事<rt>だいじ</rt></ruby>に。",
+   "reading": "おだいじに。",
+   "kanji": "",
+   "meaning_id": "Semoga lekas sembuh. (ekspresi yang diucapkan kepada orang yang sedang sakit)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 52,
+   "src_term": "お大事に。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-036",
+   "term": "<ruby>頭<rt>あたま</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>い",
+   "reading": "あたまが いたい",
+   "kanji": "",
+   "meaning_id": "sakit kepala",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 107,
+   "src_term": "頭が 痛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-037",
+   "term": "おなかが <ruby>痛<rt>いた</rt></ruby>い",
+   "reading": "おなかが いたい",
+   "kanji": "",
+   "meaning_id": "sakit perut",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 108,
+   "src_term": "おなかが 痛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-038",
+   "term": "<ruby>歯<rt>は</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>い",
+   "reading": "はが いたい",
+   "kanji": "",
+   "meaning_id": "sakit gigi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 109,
+   "src_term": "歯が 痛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-039",
+   "term": "<ruby>熱<rt>ねつ</rt></ruby>が あります",
+   "reading": "ねつが あります",
+   "kanji": "",
+   "meaning_id": "demam",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 110,
+   "src_term": "熱が あります",
+   "direction": "jp_only",
+   "derived_note": false,
+   "collision_note": "ID front collides: demam"
+  },
+  {
+   "id": "L17-040",
+   "term": "せきが <ruby>出<rt>で</rt></ruby>ます",
+   "reading": "せきが でます",
+   "kanji": "",
+   "meaning_id": "batuk",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 111,
+   "src_term": "せきが 出ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-041",
+   "term": "<ruby>鼻水<rt>はなみず</rt></ruby>が <ruby>出<rt>で</rt></ruby>ます",
+   "reading": "はなみずが でます",
+   "kanji": "",
+   "meaning_id": "pilek",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 112,
+   "src_term": "鼻水が 出ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-042",
+   "term": "<ruby>血<rt>ち</rt></ruby>が <ruby>出<rt>で</rt></ruby>ます",
+   "reading": "ちが でます",
+   "kanji": "",
+   "meaning_id": "berdarah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 113,
+   "src_term": "血が 出ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-043",
+   "term": "<ruby>吐<rt>は</rt></ruby>き<ruby>気<rt>け</rt></ruby>が します",
+   "reading": "はきけが します",
+   "kanji": "",
+   "meaning_id": "mual, mau muntah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 114,
+   "src_term": "吐き気が します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-044",
+   "term": "<ruby>寒気<rt>さむけ</rt></ruby>が します",
+   "reading": "さむけが します",
+   "kanji": "",
+   "meaning_id": "kedinginan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 115,
+   "src_term": "寒気が します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-045",
+   "term": "めまいが します",
+   "reading": "めまいが します",
+   "kanji": "",
+   "meaning_id": "pening, pusing",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 116,
+   "src_term": "めまいが します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-046",
+   "term": "<ruby>下痢<rt>げり</rt></ruby>を します",
+   "reading": "げりを します",
+   "kanji": "",
+   "meaning_id": "diare",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 117,
+   "src_term": "下痢を します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-047",
+   "term": "<ruby>便秘<rt>べんぴ</rt></ruby>を します",
+   "reading": "べんぴを します",
+   "kanji": "",
+   "meaning_id": "sembelit",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 118,
+   "src_term": "便秘を します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-048",
+   "term": "けがを します",
+   "reading": "けがを します",
+   "kanji": "",
+   "meaning_id": "terluka",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 119,
+   "src_term": "けがを します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-049",
+   "term": "やけどを します",
+   "reading": "やけどを します",
+   "kanji": "",
+   "meaning_id": "terbakar",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 120,
+   "src_term": "やけどを します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-050",
+   "term": "<ruby>食欲<rt>しょくよく</rt></ruby>が ありません",
+   "reading": "しょくよくが ありません",
+   "kanji": "",
+   "meaning_id": "tidak nafsu makan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 121,
+   "src_term": "食欲が ありません",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-051",
+   "term": "<ruby>肩<rt>かた</rt></ruby>が こります",
+   "reading": "かたが こります",
+   "kanji": "",
+   "meaning_id": "bahu pegal",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 122,
+   "src_term": "肩が こります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-052",
+   "term": "<ruby>体<rt>からだ</rt></ruby>が だるい",
+   "reading": "からだが だるい",
+   "kanji": "",
+   "meaning_id": "badan lemas",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 123,
+   "src_term": "体が だるい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-053",
+   "term": "かゆい",
+   "reading": "かゆい",
+   "kanji": "",
+   "meaning_id": "gatal",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 124,
+   "src_term": "かゆい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-055",
+   "term": "インフルエンザ",
+   "reading": "インフルエンザ",
+   "kanji": "",
+   "meaning_id": "flu, influenza",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 126,
+   "src_term": "インフルエンザ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-056",
+   "term": "<ruby>盲腸<rt>もうちょう</rt></ruby>",
+   "reading": "もうちょう",
+   "kanji": "",
+   "meaning_id": "usus buntu",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 127,
+   "src_term": "盲腸",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-057",
+   "term": "ぎっくり<ruby>腰<rt>ごし</rt></ruby>",
+   "reading": "ぎっくりごし",
+   "kanji": "",
+   "meaning_id": "sakit pinggang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 128,
+   "src_term": "ぎっくり腰",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-058",
+   "term": "ねんざ",
+   "reading": "ねんざ",
+   "kanji": "",
+   "meaning_id": "keseleo",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 129,
+   "src_term": "ねんざ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-059",
+   "term": "<ruby>骨折<rt>こっせつ</rt></ruby>",
+   "reading": "こっせつ",
+   "kanji": "",
+   "meaning_id": "patah tulang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 130,
+   "src_term": "骨折",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L17-060",
+   "term": "<ruby>二日酔<rt>ふつかよ</rt></ruby>い",
+   "reading": "ふつかよい",
+   "kanji": "",
+   "meaning_id": "efek sesudah minum",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "体・病気 — Badan, Penyakit",
+   "src_line": 131,
+   "src_term": "二日酔い",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 17,
+   "num": 1,
+   "title_md": "Kata Kerja Bentuk ない",
+   "title_html": "Kata Kerja Bentuk ない",
+   "title_reading": "Kata Kerja Bentuk ない",
+   "title_plain": "Kata Kerja Bentuk ない",
+   "src_line": 140,
+   "body": [
+    {
+     "text": "Bentuk yang disambung pada ない (Contoh: かか dari かかない) disebut bentuk ない. Sesuai dengan kelompok Kata Kerja, cara membuat bentuk ない dari bentuk ます adalah sebagai berikut: (Lihat Buku Induk Pel.17 Latihan A1.)",
+     "line": 141
+    },
+    {
+     "text": "1) Kata Kerja Kelompok Ⅰ",
+     "line": 143
+    },
+    {
+     "text": "Bunyi terakhir bentuk ます adalah bunyi kolom い, maka い diganti dengan bunyi kolom あ. Dengan catatan bahwa untuk Kata Kerja bentuk ます yang bunyi terakhirnya bunyi い sebagai vokal (かいます, あいます dan lain-lain) tidak diganti dengan あ melainkan わ.",
+     "line": 145
+    },
+    {
+     "text": "2) Kata Kerja Kelompok Ⅱ",
+     "line": 154
+    },
+    {
+     "text": "Bentuknya sama dengan bentuk ます.",
+     "line": 156
+    },
+    {
+     "text": "3) Kata Kerja kelompok Ⅲ",
+     "line": 163
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Bentuk ます",
+      "→ Bentuk ない",
+      "Bentuk ます",
+      "→ Bentuk ない"
+     ],
+     "rows": [
+      [
+       "かきます",
+       "かかない",
+       "いそぎます",
+       "いそがない"
+      ],
+      [
+       "よみます",
+       "よまない",
+       "あそびます",
+       "あそばない"
+      ],
+      [
+       "とります",
+       "とらない",
+       "まちます",
+       "またない"
+      ],
+      [
+       "すいます",
+       "すわない",
+       "はなします",
+       "はなさない"
+      ]
+     ],
+     "line": 147
+    },
+    {
+     "header": [
+      "Bentuk ます",
+      "→ Bentuk ない"
+     ],
+     "rows": [
+      [
+       "たべます",
+       "たべない"
+      ],
+      [
+       "みます",
+       "みない"
+      ]
+     ],
+     "line": 158
+    },
+    {
+     "header": [
+      "Bentuk ます",
+      "→ Bentuk ない"
+     ],
+     "rows": [
+      [
+       "べんきょうします",
+       "べんきょうしない"
+      ],
+      [
+       "します",
+       "しない"
+      ],
+      [
+       "きます",
+       "こない"
+      ]
+     ],
+     "line": 165
+    }
+   ]
+  },
+  {
+   "lesson": 17,
+   "num": 2,
+   "title_md": "Kata Kerja (Bentuk ない) ないで ください — Jangan......!",
+   "title_html": "Kata Kerja (Bentuk ない) ないで ください — Jangan......!",
+   "title_reading": "Kata Kerja (Bentuk ない) ないで ください — Jangan......!",
+   "title_plain": "Kata Kerja (Bentuk ない) ないで ください — Jangan......!",
+   "src_line": 172,
+   "body": [
+    {
+     "text": "Pola kalimat ini dipakai jika meminta atau memerintah kepada lawan bicara supaya tidak melakukan sesuatu hal.",
+     "line": 173
+    },
+    {
+     "text": "Dapat menyatakan perhatian kepada lawan bicara untuk tidak perlu berbuat sesuatu hal.",
+     "line": 178
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "ここで 写真(しゃしん)を 撮(と)らないで ください。",
+     "lines": [
+      "ここで 写真(しゃしん)を 撮(と)らないで ください。",
+      "Jangan mengambil foto di sini!"
+     ],
+     "line": 175,
+     "rest": [
+      "Jangan mengambil foto di sini!"
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "わたしは 元気(げんき)ですから、心配(しんぱい)しないで ください。",
+     "lines": [
+      "わたしは 元気(げんき)ですから、心配(しんぱい)しないで ください。",
+      "Karena saya sehat, jangan khawatir."
+     ],
+     "line": 180,
+     "rest": [
+      "Karena saya sehat, jangan khawatir."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 17,
+   "num": 3,
+   "title_md": "Kata Kerja (Bentuk ない) なければ なりません — Harus......",
+   "title_html": "Kata Kerja (Bentuk ない) なければ なりません — Harus......",
+   "title_reading": "Kata Kerja (Bentuk ない) なければ なりません — Harus......",
+   "title_plain": "Kata Kerja (Bentuk ない) なければ なりません — Harus......",
+   "src_line": 184,
+   "body": [
+    {
+     "text": "Pola kalimat ini menunjukkan keharusan. Perlu hati-hati bahwa ini bukan kalimat negatif.",
+     "line": 185
+    }
+   ],
+   "examples": [
+    {
+     "no": "③",
+     "jp_md": "薬(くすり)を 飲(の)まなければ なりません。",
+     "lines": [
+      "薬(くすり)を 飲(の)まなければ なりません。",
+      "Harus minum obat."
+     ],
+     "line": 187,
+     "rest": [
+      "Harus minum obat."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 17,
+   "num": 4,
+   "title_md": "Kata Kerja (Bentuk ない) なくても いいです — Tidak perlu......",
+   "title_html": "Kata Kerja (Bentuk ない) なくても いいです — Tidak perlu......",
+   "title_reading": "Kata Kerja (Bentuk ない) なくても いいです — Tidak perlu......",
+   "title_plain": "Kata Kerja (Bentuk ない) なくても いいです — Tidak perlu......",
+   "src_line": 191,
+   "body": [
+    {
+     "text": "Pola kalimat ini menunjukkan bahwa tidak perlu melakukan sesuatu hal.",
+     "line": 192
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "あした 来(こ)なくても いいです。",
+     "lines": [
+      "あした 来(こ)なくても いいです。",
+      "Besok tidak perlu datang."
+     ],
+     "line": 194,
+     "rest": [
+      "Besok tidak perlu datang."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 17,
+   "num": 5,
+   "title_md": "Pentopikan objek",
+   "title_html": "Pentopikan objek",
+   "title_reading": "Pentopikan objek",
+   "title_plain": "Pentopikan objek",
+   "src_line": 198,
+   "body": [
+    {
+     "text": "Jika menyatakan dengan objek langsung sebagai topik, maka partikel を dihilangkan kemudian membubuhkan partikel は, lalu diletakkan paling di depan dalam kalimat.",
+     "line": 199
+    },
+    {
+     "text": "ここに 荷物(にもつ)を 置(お)かないで ください。　Jangan letakkan barang di sini. 荷物(にもつ)~~を~~は ここに 置(お)かないで ください。",
+     "line": 201
+    },
+    {
+     "text": "会社(かいしゃ)の 食堂(しょくどう)で 昼(ひる)ごはんを 食(た)べます。 Makan siang di kantin perusahaan.",
+     "line": 207
+    },
+    {
+     "text": "昼(ひる)ごはん~~を~~は 会社(かいしゃ)の 食堂(しょくどう)で 食(た)べます。",
+     "line": 209
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "荷物(にもつ)は ここに 置(お)かないで ください。",
+     "lines": [
+      "荷物(にもつ)は ここに 置(お)かないで ください。",
+      "Barangnya jangan diletakkan di sini."
+     ],
+     "line": 204,
+     "rest": [
+      "Barangnya jangan diletakkan di sini."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "昼(ひる)ごはんは 会社(かいしゃ)の 食堂(しょくどう)で 食(た)べます。",
+     "lines": [
+      "昼(ひる)ごはんは 会社(かいしゃ)の 食堂(しょくどう)で 食(た)べます。",
+      "Makan siangnya makan di kantin perusahaan."
+     ],
+     "line": 211,
+     "rest": [
+      "Makan siangnya makan di kantin perusahaan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 17,
+   "num": 6,
+   "title_md": "Kata Benda (waktu) までに Kata Kerja",
+   "title_html": "Kata Benda (waktu) までに Kata Kerja",
+   "title_reading": "Kata Benda (waktu) までに Kata Kerja",
+   "title_plain": "Kata Benda (waktu) までに Kata Kerja",
+   "src_line": 215,
+   "body": [
+    {
+     "text": "Menunjukkan batas waktu aksi atau peristiwa.",
+     "line": 216
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑦",
+     "jp_md": "会議(かいぎ)は 5時(じ)までに 終(お)わります。",
+     "lines": [
+      "会議(かいぎ)は 5時(じ)までに 終(お)わります。",
+      "Rapat selesai sebelum pukul lima."
+     ],
+     "line": 218,
+     "rest": [
+      "Rapat selesai sebelum pukul lima."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "土曜日(どようび)までに 本(ほん)を 返(かえ)さなければ なりません。",
+     "lines": [
+      "土曜日(どようび)までに 本(ほん)を 返(かえ)さなければ なりません。",
+      "Mengembalikan buku sampai dengan hari Sabtu."
+     ],
+     "line": 221,
+     "rest": [
+      "Mengembalikan buku sampai dengan hari Sabtu."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "5時(じ)まで 働(はたら)きます。",
+     "lines": [
+      "5時(じ)まで 働(はたら)きます。",
+      "Bekerja sampai pukul lima."
+     ],
+     "line": 226,
+     "rest": [
+      "Bekerja sampai pukul lima."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Partikel まで yang telah dipelajari pada Pelajaran 4 menunjukkan titik akhir aksi yang sedang berlangsung. Perlu hati-hati sebab bentuknya mirip.",
+     "line": 224
+    }
+   ],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

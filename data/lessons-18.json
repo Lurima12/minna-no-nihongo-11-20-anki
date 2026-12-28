@@ -1,0 +1,1148 @@
+{
+ "lesson": 18,
+ "header": "<p align=\"right\"><sub>Hal. cetak 112-117 · Hal. PDF 134-139</sub></p>",
+ "vocab": [
+  {
+   "id": "L18-001",
+   "term": "できますⅡ",
+   "reading": "できます",
+   "kanji": "",
+   "meaning_id": "dapat, bisa, mampu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "できますⅡ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-002",
+   "term": "<ruby>洗<rt>あら</rt></ruby>いますⅠ",
+   "reading": "あらいます",
+   "kanji": "洗います",
+   "meaning_id": "mencuci",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "洗います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-003",
+   "term": "<ruby>弾<rt>ひ</rt></ruby>きますⅠ",
+   "reading": "ひきます",
+   "kanji": "弾きます",
+   "meaning_id": "bermain (bermaksud untuk bermain alat musik senar dan piano)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "弾きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-004",
+   "term": "<ruby>歌<rt>うた</rt></ruby>いますⅠ",
+   "reading": "うたいます",
+   "kanji": "歌います",
+   "meaning_id": "bernyanyi, menyanyi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "歌います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-005",
+   "term": "<ruby>集<rt>あつ</rt></ruby>めますⅡ",
+   "reading": "あつめます",
+   "kanji": "集めます",
+   "meaning_id": "mengumpulkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "集めます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-006",
+   "term": "<ruby>捨<rt>す</rt></ruby>てますⅡ",
+   "reading": "すてます",
+   "kanji": "捨てます",
+   "meaning_id": "membuang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "捨てます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-007",
+   "term": "<ruby>換<rt>か</rt></ruby>えますⅡ",
+   "reading": "かえます",
+   "kanji": "換えます",
+   "meaning_id": "mengganti, menukar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "換えます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-008",
+   "term": "<ruby>運転<rt>うんてん</rt></ruby>しますⅢ",
+   "reading": "うんてんします",
+   "kanji": "運転します",
+   "meaning_id": "menyetir, mengendarai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "運転します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-009",
+   "term": "<ruby>予約<rt>よやく</rt></ruby>しますⅢ",
+   "reading": "よやくします",
+   "kanji": "予約します",
+   "meaning_id": "memesan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "予約します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-010",
+   "term": "ピアノ",
+   "reading": "ピアノ",
+   "kanji": "",
+   "meaning_id": "piano",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "ピアノ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-011",
+   "term": "―メートル",
+   "reading": "―メートル",
+   "kanji": "",
+   "meaning_id": "― meter",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "―メートル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-012",
+   "term": "<ruby>現金<rt>げんきん</rt></ruby>",
+   "reading": "げんきん",
+   "kanji": "現金",
+   "meaning_id": "uang tunai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "現金",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-013",
+   "term": "<ruby>趣味<rt>しゅみ</rt></ruby>",
+   "reading": "しゅみ",
+   "kanji": "趣味",
+   "meaning_id": "hobi, kegemaran",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "趣味",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-014",
+   "term": "<ruby>日記<rt>にっき</rt></ruby>",
+   "reading": "にっき",
+   "kanji": "日記",
+   "meaning_id": "catatan harian",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "日記",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-015",
+   "term": "お<ruby>祈<rt>いの</rt></ruby>り",
+   "reading": "おいのり",
+   "kanji": "お祈り",
+   "meaning_id": "doa (～を します: berdoa)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "お祈り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-016",
+   "term": "<ruby>課長<rt>かちょう</rt></ruby>",
+   "reading": "かちょう",
+   "kanji": "課長",
+   "meaning_id": "kepala seksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "課長",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-017",
+   "term": "<ruby>部長<rt>ぶちょう</rt></ruby>",
+   "reading": "ぶちょう",
+   "kanji": "部長",
+   "meaning_id": "kepala bagian",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "部長",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-018",
+   "term": "<ruby>社長<rt>しゃちょう</rt></ruby>",
+   "reading": "しゃちょう",
+   "kanji": "社長",
+   "meaning_id": "direktur utama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "社長",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-019",
+   "term": "<ruby>動物<rt>どうぶつ</rt></ruby>",
+   "reading": "どうぶつ",
+   "kanji": "動物",
+   "meaning_id": "hewan, binatang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "動物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-020",
+   "term": "<ruby>馬<rt>うま</rt></ruby>",
+   "reading": "うま",
+   "kanji": "馬",
+   "meaning_id": "kuda",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "馬",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-021",
+   "term": "インターネット",
+   "reading": "インターネット",
+   "kanji": "",
+   "meaning_id": "internet",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "インターネット",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-022",
+   "term": "<ruby>特<rt>とく</rt></ruby>に",
+   "reading": "とくに",
+   "kanji": "",
+   "meaning_id": "terutama, khususnya",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 39,
+   "src_term": "特に",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-023",
+   "term": "へえ",
+   "reading": "へえ",
+   "kanji": "",
+   "meaning_id": "Betul ya?/Benar ya?/Masa! (digunakan ketika terkagum atau terkejut)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 40,
+   "src_term": "へえ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-024",
+   "term": "それは おもしろいですね。",
+   "reading": "それは おもしろいですね。",
+   "kanji": "",
+   "meaning_id": "Itu menarik ya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 41,
+   "src_term": "それは おもしろいですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-025",
+   "term": "なかなか",
+   "reading": "なかなか",
+   "kanji": "",
+   "meaning_id": "jarang, tidak mudah (diikuti bentuk negatif)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 42,
+   "src_term": "なかなか",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-026",
+   "term": "ほんとうですか。",
+   "reading": "ほんとうですか。",
+   "kanji": "",
+   "meaning_id": "Betul?/Benar?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 43,
+   "src_term": "ほんとうですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-027",
+   "term": "ぜひ",
+   "reading": "ぜひ",
+   "kanji": "",
+   "meaning_id": "benar-benar, mesti",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 44,
+   "src_term": "ぜひ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-028",
+   "term": "<ruby>故郷<rt>ふるさと</rt></ruby>",
+   "reading": "ふるさと",
+   "kanji": "",
+   "meaning_id": "Furusato (judul lagu. Artinya kampung halaman)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 50,
+   "src_term": "故郷",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-029",
+   "term": "ビートルズ",
+   "reading": "ビートルズ",
+   "kanji": "",
+   "meaning_id": "The Beatles",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 51,
+   "src_term": "ビートルズ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-030",
+   "term": "<ruby>秋葉原<rt>あきはばら</rt></ruby>",
+   "reading": "あきはばら",
+   "kanji": "",
+   "meaning_id": "nama daerah di Tokyo",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 52,
+   "src_term": "秋葉原",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-031",
+   "term": "<ruby>飛<rt>と</rt></ruby>ぶ",
+   "reading": "とぶ",
+   "kanji": "",
+   "meaning_id": "terbang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 107,
+   "src_term": "飛ぶ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-032",
+   "term": "<ruby>跳<rt>と</rt></ruby>ぶ",
+   "reading": "とぶ",
+   "kanji": "",
+   "meaning_id": "meloncat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 108,
+   "src_term": "跳ぶ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-033",
+   "term": "<ruby>登<rt>のぼ</rt></ruby>る",
+   "reading": "のぼる",
+   "kanji": "",
+   "meaning_id": "memanjat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 109,
+   "src_term": "登る",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-034",
+   "term": "<ruby>走<rt>はし</rt></ruby>る",
+   "reading": "はしる",
+   "kanji": "",
+   "meaning_id": "berlari",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 110,
+   "src_term": "走る",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-035",
+   "term": "<ruby>泳<rt>およ</rt></ruby>ぐ",
+   "reading": "およぐ",
+   "kanji": "",
+   "meaning_id": "berenang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 111,
+   "src_term": "泳ぐ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-036",
+   "term": "もぐる",
+   "reading": "もぐる",
+   "kanji": "",
+   "meaning_id": "menyelam",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 112,
+   "src_term": "もぐる",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-037",
+   "term": "<ruby>飛<rt>と</rt></ruby>び<ruby>込<rt>こ</rt></ruby>む",
+   "reading": "とびこむ",
+   "kanji": "",
+   "meaning_id": "terjun",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 113,
+   "src_term": "飛び込む",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-038",
+   "term": "<ruby>逆立<rt>さかだ</rt></ruby>ちする",
+   "reading": "さかだちする",
+   "kanji": "",
+   "meaning_id": "berjungkir balik",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 114,
+   "src_term": "逆立ちする",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-039",
+   "term": "はう",
+   "reading": "はう",
+   "kanji": "",
+   "meaning_id": "merayap",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 115,
+   "src_term": "はう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-040",
+   "term": "ける",
+   "reading": "ける",
+   "kanji": "",
+   "meaning_id": "menendang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 116,
+   "src_term": "ける",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-041",
+   "term": "<ruby>振<rt>ふ</rt></ruby>る",
+   "reading": "ふる",
+   "kanji": "",
+   "meaning_id": "melambaikan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 117,
+   "src_term": "振る",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-042",
+   "term": "<ruby>持<rt>も</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げる",
+   "reading": "もちあげる",
+   "kanji": "",
+   "meaning_id": "mengangkat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 118,
+   "src_term": "持ち上げる",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-043",
+   "term": "<ruby>投<rt>な</rt></ruby>げる",
+   "reading": "なげる",
+   "kanji": "",
+   "meaning_id": "melempar",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 119,
+   "src_term": "投げる",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-044",
+   "term": "たたく",
+   "reading": "たたく",
+   "kanji": "",
+   "meaning_id": "memukul",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 120,
+   "src_term": "たたく",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-045",
+   "term": "<ruby>引<rt>ひ</rt></ruby>く",
+   "reading": "ひく",
+   "kanji": "",
+   "meaning_id": "menarik",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 121,
+   "src_term": "引く",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-046",
+   "term": "<ruby>押<rt>お</rt></ruby>す",
+   "reading": "おす",
+   "kanji": "",
+   "meaning_id": "mendorong",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 122,
+   "src_term": "押す",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-047",
+   "term": "<ruby>曲<rt>ま</rt></ruby>げる",
+   "reading": "まげる",
+   "kanji": "",
+   "meaning_id": "membengkokkan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 123,
+   "src_term": "曲げる",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-048",
+   "term": "<ruby>伸<rt>の</rt></ruby>ばす",
+   "reading": "のばす",
+   "kanji": "",
+   "meaning_id": "meluruskan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 124,
+   "src_term": "伸ばす",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-049",
+   "term": "<ruby>転<rt>ころ</rt></ruby>ぶ",
+   "reading": "ころぶ",
+   "kanji": "",
+   "meaning_id": "jatuh",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 125,
+   "src_term": "転ぶ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L18-050",
+   "term": "<ruby>振<rt>ふ</rt></ruby>り<ruby>向<rt>む</rt></ruby>く",
+   "reading": "ふりむく",
+   "kanji": "",
+   "meaning_id": "menengok ke belakang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "動き — Gerakan",
+   "src_line": 126,
+   "src_term": "振り向く",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 18,
+   "num": 1,
+   "title_md": "Kata Kerja Bentuk Kamus",
+   "title_html": "Kata Kerja Bentuk Kamus",
+   "title_reading": "Kata Kerja Bentuk Kamus",
+   "title_plain": "Kata Kerja Bentuk Kamus",
+   "src_line": 135,
+   "body": [
+    {
+     "text": "Ini adalah bentuk dasar Kata Kerja yang disajikan di kamus. Sesuai dengan kelompok Kata Kerja, cara membuat bentuk kamus dari bentuk ます sebagai berikut: (Lihat Buku Induk Pel.18 Latihan A1.)",
+     "line": 136
+    },
+    {
+     "text": "1) Kata Kerja Kelompok Ⅰ",
+     "line": 138
+    },
+    {
+     "text": "Bunyi terakhir bentuk ます adalah bunyi kolom い, maka ini diganti dengan bunyi kolom う.",
+     "line": 140
+    },
+    {
+     "text": "2) Kata Kerja Kelompok Ⅱ",
+     "line": 149
+    },
+    {
+     "text": "Membubuhkan る pada bentuk ます.",
+     "line": 151
+    },
+    {
+     "text": "3) Kata Kerja Kelompok Ⅲ",
+     "line": 158
+    },
+    {
+     "text": "Bentuk kamus します adalah する, sedangkan bentuk kamus きます adalah くる.",
+     "line": 160
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Bentuk ます",
+      "→ Bentuk kamus",
+      "Bentuk ます",
+      "→ Bentuk kamus"
+     ],
+     "rows": [
+      [
+       "かきます",
+       "かく",
+       "いそぎます",
+       "いそぐ"
+      ],
+      [
+       "よみます",
+       "よむ",
+       "あそびます",
+       "あそぶ"
+      ],
+      [
+       "とります",
+       "とる",
+       "まちます",
+       "まつ"
+      ],
+      [
+       "すいます",
+       "すう",
+       "はなします",
+       "はなす"
+      ]
+     ],
+     "line": 142
+    },
+    {
+     "header": [
+      "Bentuk ます",
+      "→ Bentuk kamus"
+     ],
+     "rows": [
+      [
+       "たべます",
+       "たべる"
+      ],
+      [
+       "みます",
+       "みる"
+      ]
+     ],
+     "line": 153
+    }
+   ]
+  },
+  {
+   "lesson": 18,
+   "num": 2,
+   "title_md": "Kata Benda／Kata Kerja Bentuk Kamus こと が できます — Dapat......",
+   "title_html": "Kata Benda／Kata Kerja Bentuk Kamus こと が できます — Dapat......",
+   "title_reading": "Kata Benda／Kata Kerja Bentuk Kamus こと が できます — Dapat......",
+   "title_plain": "Kata Benda／Kata Kerja Bentuk Kamus こと が できます — Dapat......",
+   "src_line": 163,
+   "body": [
+    {
+     "text": "できます adalah Kata Kerja yang menunjukkan hal yang dapat dilakukan atas kemampuan yang dimiliki orang itu, atau aksi yang memungkinkan dengan kondisi itu. Objek untuk できます ditunjuk dengan が, dan isi kemampuan atau kemungkinan ditunjuk dengan Kata Benda atau Kata Kerja Bentuk Kamus こと.",
+     "line": 164
+    },
+    {
+     "text": "1) Untuk Kata Benda",
+     "line": 166
+    },
+    {
+     "text": "Dipakai Kata Benda yang bersifat aksi (うんてん, かいもの, スキー, ダンス). Kemudian digunakan juga Kata Benda seperti にほんご, atau ピアノ yang menunjukkan ketrampilan.",
+     "line": 168
+    },
+    {
+     "text": "2) Untuk Kata Kerja",
+     "line": 176
+    },
+    {
+     "text": "Jika mengatakan dapat melakukan suatu perbuatan, maka bentuk frase Kata Benda dengan membubuhkan こと pada Kata Kerja Bentuk Kamus, kemudian dilanjutkan dengan が できます di belakangnya.",
+     "line": 178
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "ミラーさんは 日本語(にほんご)が できます。",
+     "lines": [
+      "ミラーさんは 日本語(にほんご)が できます。",
+      "Sdr. Miller bisa berbahasa Jepang."
+     ],
+     "line": 170,
+     "rest": [
+      "Sdr. Miller bisa berbahasa Jepang."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "雪(ゆき)が たくさん 降(ふ)りましたから、ことしは スキーが できます。",
+     "lines": [
+      "雪(ゆき)が たくさん 降(ふ)りましたから、ことしは スキーが できます。",
+      "Karena salju turun banyak, tahun ini dapat bermain ski."
+     ],
+     "line": 173,
+     "rest": [
+      "Karena salju turun banyak, tahun ini dapat bermain ski."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "ミラーさんは 漢字(かんじ)を 読(よ)む ことが できます。",
+     "lines": [
+      "ミラーさんは 漢字(かんじ)を 読(よ)む ことが できます。 (frase Kata Benda: 漢字(かんじ)を 読(よ)む こと)",
+      "Sdr. Miller bisa membaca *Kanji*."
+     ],
+     "line": 180,
+     "rest": [
+      "(frase Kata Benda: 漢字(かんじ)を 読(よ)む こと)",
+      "Sdr. Miller bisa membaca *Kanji*."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "カードで 払(はら)う ことが できます。",
+     "lines": [
+      "カードで 払(はら)う ことが できます。 (frase Kata Benda: カードで 払(はら)う こと)",
+      "Dapat membayar dengan kartu."
+     ],
+     "line": 183,
+     "rest": [
+      "(frase Kata Benda: カードで 払(はら)う こと)",
+      "Dapat membayar dengan kartu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 18,
+   "num": 3,
+   "title_md": "わたしの 趣味(しゅみ)は Kata Benda／Kata Kerja Bentuk Kamus こと です — Hobi saya adalah......",
+   "title_html": "わたしの <ruby>趣味<rt>しゅみ</rt></ruby>は Kata Benda／Kata Kerja Bentuk Kamus こと です — Hobi saya adalah......",
+   "title_reading": "わたしの しゅみは Kata Benda／Kata Kerja Bentuk Kamus こと です — Hobi saya adalah......",
+   "title_plain": "わたしの 趣味は Kata Benda／Kata Kerja Bentuk Kamus こと です — Hobi saya adalah......",
+   "src_line": 187,
+   "body": [
+    {
+     "text": "Jika memakai Kata Kerja Bentuk Kamus こと maka dapat menunjukkan isi hobi lebih konkret.",
+     "line": 191
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "わたしの 趣味(しゅみ)は 音楽(おんがく)です。",
+     "lines": [
+      "わたしの 趣味(しゅみ)は 音楽(おんがく)です。",
+      "Hobi saya adalah musik."
+     ],
+     "line": 188,
+     "rest": [
+      "Hobi saya adalah musik."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "わたしの 趣味(しゅみ)は 音楽(おんがく)を 聞(き)く ことです。",
+     "lines": [
+      "わたしの 趣味(しゅみ)は 音楽(おんがく)を 聞(き)く ことです。",
+      "Hobi saya adalah mendengarkan musik."
+     ],
+     "line": 193,
+     "rest": [
+      "Hobi saya adalah mendengarkan musik."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 18,
+   "num": 4,
+   "title_md": "Kata Kerja₁ Bentuk Kamus／Kata Benda の／Kata Keterangan Bilangan (jangka waktu) まえに、Kata Kerja₂ — Sebelum......, melakukan......",
+   "title_html": "Kata Kerja₁ Bentuk Kamus／Kata Benda の／Kata Keterangan Bilangan (jangka waktu) まえに、Kata Kerja₂ — Sebelum......, melakukan......",
+   "title_reading": "Kata Kerja₁ Bentuk Kamus／Kata Benda の／Kata Keterangan Bilangan (jangka waktu) まえに、Kata Kerja₂ — Sebelum......, melakukan......",
+   "title_plain": "Kata Kerja₁ Bentuk Kamus／Kata Benda の／Kata Keterangan Bilangan (jangka waktu) まえに、Kata Kerja₂ — Sebelum......, melakukan......",
+   "src_line": 197,
+   "body": [
+    {
+     "text": "1) Untuk Kata Kerja",
+     "line": 198
+    },
+    {
+     "text": "Menyatakan bahwa sebelum Kata Kerja₁, terjadi Kata Kerja₂. Perlu hati-hati bahwa jika waktu kalimat (waktu Kata Kerja₂) menunjukkan waktu lampau atau juga menunjukkan waktu non lampau, maka Kata Kerja₁ selalu berbentuk Bentuk Kamus.",
+     "line": 200
+    },
+    {
+     "text": "2) Untuk Kata Benda",
+     "line": 208
+    },
+    {
+     "text": "Di belakang Kata Benda membubuhkan の. Menggunakan Kata Benda yang bersifat aksi.",
+     "line": 210
+    },
+    {
+     "text": "3) Untuk Kata Keterangan Bilangan (jangka waktu)",
+     "line": 215
+    },
+    {
+     "text": "Perlu hati-hati bahwa di belakang Kata Keterangan Bilangan (jangka waktu) tidak membubuhkan の.",
+     "line": 217
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑦",
+     "jp_md": "日本(にほん)へ 来(く)る まえに、日本語(にほんご)を 勉強(べんきょう)しました。",
+     "lines": [
+      "日本(にほん)へ 来(く)る まえに、日本語(にほんご)を 勉強(べんきょう)しました。",
+      "Sebelum datang di Jepang, belajar bahasa Jepang."
+     ],
+     "line": 202,
+     "rest": [
+      "Sebelum datang di Jepang, belajar bahasa Jepang."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "寝(ね)る まえに、本(ほん)を 読(よ)みます。",
+     "lines": [
+      "寝(ね)る まえに、本(ほん)を 読(よ)みます。",
+      "Sebelum tidur, membaca buku."
+     ],
+     "line": 205,
+     "rest": [
+      "Sebelum tidur, membaca buku."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "食事(しょくじ)の まえに、手(て)を 洗(あら)います。",
+     "lines": [
+      "食事(しょくじ)の まえに、手(て)を 洗(あら)います。",
+      "Sebelum makan mencuci tangan."
+     ],
+     "line": 212,
+     "rest": [
+      "Sebelum makan mencuci tangan."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "田中(たなか)さんは 1時間(じかん)まえに、出(で)かけました。",
+     "lines": [
+      "田中(たなか)さんは 1時間(じかん)まえに、出(で)かけました。",
+      "Sdr. Tanaka telah keluar sejam yang lalu."
+     ],
+     "line": 219,
+     "rest": [
+      "Sdr. Tanaka telah keluar sejam yang lalu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 18,
+   "num": 5,
+   "title_md": "なかなか",
+   "title_html": "なかなか",
+   "title_reading": "なかなか",
+   "title_plain": "なかなか",
+   "src_line": 223,
+   "body": [
+    {
+     "text": "なかなか menyertai ekspresi negatif di belakangnya, dan menunjukkan arti yang tidak mudah untuk melakukan atau tidak dapat melakukan sebagaimana apa yang diharapkan.",
+     "line": 224
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑪",
+     "jp_md": "日本(にほん)では なかなか 馬(うま)を 見(み)る ことが できません。",
+     "lines": [
+      "日本(にほん)では なかなか 馬(うま)を 見(み)る ことが できません。",
+      "Di Jepang tidak mudah untuk melihat kuda."
+     ],
+     "line": 226,
+     "rest": [
+      "Di Jepang tidak mudah untuk melihat kuda."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Contoh kalimat ⑪ (Lihat Buku Induk Pel.18 Percakapan) adalah kalimat yang kata にほんで dijadikan sebagai topik. Dengan demikian, Kata Benda yang dibubuhkan で dijadikan sebagai topik, maka Kata Benda berbentuk Kata Benda では (Lihat Kolom 1 mengenai contoh yang berpartikel selain が dan を yang dijadikan sebagai topik).",
+     "line": 229
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 18,
+   "num": 6,
+   "title_md": "ぜひ",
+   "title_html": "ぜひ",
+   "title_reading": "ぜひ",
+   "title_plain": "ぜひ",
+   "src_line": 232,
+   "body": [
+    {
+     "text": "Dipakai bersama dengan ekspresi yang menunjukkan harapan si pembicara, dan berfungsi untuk menekankannya.",
+     "line": 233
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "ぜひ 北海道(ほっかいどう)へ 行(い)きたいです。",
+     "lines": [
+      "ぜひ 北海道(ほっかいどう)へ 行(い)きたいです。",
+      "Ingin sekali pergi ke Hokkaido."
+     ],
+     "line": 235,
+     "rest": [
+      "Ingin sekali pergi ke Hokkaido."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "ぜひ 遊(あそ)びに 来(き)て ください。",
+     "lines": [
+      "ぜひ 遊(あそ)びに 来(き)て ください。",
+      "Sungguh diharapkan untuk datang bermain."
+     ],
+     "line": 238,
+     "rest": [
+      "Sungguh diharapkan untuk datang bermain."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

@@ -1,0 +1,1328 @@
+{
+ "lesson": 13,
+ "header": "<p align=\"right\"><sub>Hal. cetak 82-87 · Hal. PDF 104-109</sub></p>",
+ "vocab": [
+  {
+   "id": "L13-001",
+   "term": "<ruby>遊<rt>あそ</rt></ruby>びます",
+   "reading": "あそびます",
+   "kanji": "遊びます",
+   "meaning_id": "bermain",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "遊びます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-002",
+   "term": "<ruby>泳<rt>およ</rt></ruby>ぎます",
+   "reading": "およぎます",
+   "kanji": "泳ぎます",
+   "meaning_id": "berenang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "泳ぎます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-003",
+   "term": "<ruby>迎<rt>むか</rt></ruby>えます",
+   "reading": "むかえます",
+   "kanji": "迎えます",
+   "meaning_id": "menjemput",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "迎えます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-004",
+   "term": "<ruby>疲<rt>つか</rt></ruby>れます",
+   "reading": "つかれます",
+   "kanji": "疲れます",
+   "meaning_id": "lelah (jika menyatakan keadaan lelah, digunakan bentuk た seperti つかれました)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "疲れます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-005",
+   "term": "<ruby>結婚<rt>けっこん</rt></ruby>します",
+   "reading": "けっこんします",
+   "kanji": "結婚します",
+   "meaning_id": "menikah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "結婚します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-006",
+   "term": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>します",
+   "reading": "かいものします",
+   "kanji": "買い物します",
+   "meaning_id": "berbelanja",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "買い物します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-007",
+   "term": "<ruby>食事<rt>しょくじ</rt></ruby>します",
+   "reading": "しょくじします",
+   "kanji": "食事します",
+   "meaning_id": "makan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "食事します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-008",
+   "term": "<ruby>散歩<rt>さんぽ</rt></ruby>します [<ruby>公園<rt>こうえん</rt></ruby>を～]",
+   "reading": "さんぽします [こうえんを～]",
+   "kanji": "散歩します [公園を～]",
+   "meaning_id": "berjalan-jalan [di taman]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "散歩します [公園を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-009",
+   "term": "<ruby>大変<rt>たいへん</rt></ruby>[な]",
+   "reading": "たいへん[な]",
+   "kanji": "大変[な]",
+   "meaning_id": "berat, susah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "大変[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-010",
+   "term": "<ruby>欲<rt>ほ</rt></ruby>しい",
+   "reading": "ほしい",
+   "kanji": "欲しい",
+   "meaning_id": "ingin, mau",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "欲しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-011",
+   "term": "<ruby>広<rt>ひろ</rt></ruby>い",
+   "reading": "ひろい",
+   "kanji": "広い",
+   "meaning_id": "luas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "広い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-012",
+   "term": "<ruby>狭<rt>せま</rt></ruby>い",
+   "reading": "せまい",
+   "kanji": "狭い",
+   "meaning_id": "sempit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "狭い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-013",
+   "term": "プール",
+   "reading": "プール",
+   "kanji": "",
+   "meaning_id": "kolam renang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "プール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-014",
+   "term": "<ruby>川<rt>かわ</rt></ruby>",
+   "reading": "かわ",
+   "kanji": "川",
+   "meaning_id": "sungai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "川",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-015",
+   "term": "<ruby>美術<rt>びじゅつ</rt></ruby>",
+   "reading": "びじゅつ",
+   "kanji": "美術",
+   "meaning_id": "seni",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "美術",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-016",
+   "term": "<ruby>釣<rt>つ</rt></ruby>り",
+   "reading": "つり",
+   "kanji": "釣り",
+   "meaning_id": "pancing (～を します: memancing)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "釣り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-017",
+   "term": "スキー",
+   "reading": "スキー",
+   "kanji": "",
+   "meaning_id": "ski (～を します: bermain ski)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "スキー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-018",
+   "term": "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+   "reading": "しゅうまつ",
+   "kanji": "週末",
+   "meaning_id": "akhir pekan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "週末",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-019",
+   "term": "[お]<ruby>正月<rt>しょうがつ</rt></ruby>",
+   "reading": "[お]しょうがつ",
+   "kanji": "[お]正月",
+   "meaning_id": "tahun baru",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "[お]正月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-020",
+   "term": "～ごろ",
+   "reading": "～ごろ",
+   "kanji": "",
+   "meaning_id": "sekitar ～, kira-kira",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "～ごろ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-021",
+   "term": "<ruby>何<rt>なに</rt></ruby>か",
+   "reading": "なにか",
+   "kanji": "何か",
+   "meaning_id": "sesuatu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "何か",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-022",
+   "term": "どこか",
+   "reading": "どこか",
+   "kanji": "",
+   "meaning_id": "suatu tempat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "どこか",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-023",
+   "term": "のどが かわきます",
+   "reading": "のどが かわきます",
+   "kanji": "",
+   "meaning_id": "haus (jika menyatakan keadaan haus, digunakan bentuk た seperti のどが かわきました)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 38,
+   "src_term": "のどが かわきます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-024",
+   "term": "おなかが すきます",
+   "reading": "おなかが すきます",
+   "kanji": "",
+   "meaning_id": "lapar (jika menyatakan keadaan lapar, digunakan bentuk た seperti おなかが すきました)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 39,
+   "src_term": "おなかが すきます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-025",
+   "term": "そう しましょう。",
+   "reading": "そう しましょう。",
+   "kanji": "",
+   "meaning_id": "Ya, mari. (digunakan ketika menyetujui aksi yang disarankan oleh lawan bicara)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 40,
+   "src_term": "そう しましょう。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-026",
+   "term": "ご<ruby>注文<rt>ちゅうもん</rt></ruby>は？",
+   "reading": "ごちゅうもんは？",
+   "kanji": "",
+   "meaning_id": "Mau pesan apa?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 46,
+   "src_term": "ご注文は？",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-027",
+   "term": "<ruby>定食<rt>ていしょく</rt></ruby>",
+   "reading": "ていしょく",
+   "kanji": "",
+   "meaning_id": "menu paket",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 47,
+   "src_term": "定食",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-028",
+   "term": "<ruby>牛<rt>ぎゅう</rt></ruby>どん",
+   "reading": "ぎゅうどん",
+   "kanji": "",
+   "meaning_id": "*Gyudon*",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 48,
+   "src_term": "牛どん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-029",
+   "term": "[<ruby>少々<rt>しょうしょう</rt></ruby>] お<ruby>待<rt>ま</rt></ruby>ち ください。",
+   "reading": "[しょうしょう] おまち ください。",
+   "kanji": "",
+   "meaning_id": "Tunggu [sebentar].",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 49,
+   "src_term": "[少々] お待ち ください。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-030",
+   "term": "～で ございます。",
+   "reading": "～で ございます。",
+   "kanji": "",
+   "meaning_id": "(bentuk halus dari です)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 50,
+   "src_term": "～で ございます。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-031",
+   "term": "<ruby>別々<rt>べつべつ</rt></ruby>に",
+   "reading": "べつべつに",
+   "kanji": "",
+   "meaning_id": "sendiri-sendiri, masing-masing",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 51,
+   "src_term": "別々に",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-032",
+   "term": "アキックス",
+   "reading": "アキックス",
+   "kanji": "",
+   "meaning_id": "perusahaan fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 57,
+   "src_term": "アキックス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-033",
+   "term": "おはようテレビ",
+   "reading": "おはようテレビ",
+   "kanji": "",
+   "meaning_id": "acara televisi fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 58,
+   "src_term": "おはようテレビ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-034",
+   "term": "<ruby>博物館<rt>はくぶつかん</rt></ruby>",
+   "reading": "はくぶつかん",
+   "kanji": "",
+   "meaning_id": "museum",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 116,
+   "src_term": "博物館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-035",
+   "term": "<ruby>美術館<rt>びじゅつかん</rt></ruby>",
+   "reading": "びじゅつかん",
+   "kanji": "",
+   "meaning_id": "gedung kesenian",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 117,
+   "src_term": "美術館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-036",
+   "term": "<ruby>図書館<rt>としょかん</rt></ruby>",
+   "reading": "としょかん",
+   "kanji": "",
+   "meaning_id": "perpustakaan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 118,
+   "src_term": "図書館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-037",
+   "term": "<ruby>映画館<rt>えいがかん</rt></ruby>",
+   "reading": "えいがかん",
+   "kanji": "",
+   "meaning_id": "gedung bioskop",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 119,
+   "src_term": "映画館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-038",
+   "term": "<ruby>動物園<rt>どうぶつえん</rt></ruby>",
+   "reading": "どうぶつえん",
+   "kanji": "",
+   "meaning_id": "kebun binatang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 120,
+   "src_term": "動物園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-039",
+   "term": "<ruby>植物園<rt>しょくぶつえん</rt></ruby>",
+   "reading": "しょくぶつえん",
+   "kanji": "",
+   "meaning_id": "kebun raya",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 121,
+   "src_term": "植物園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-040",
+   "term": "<ruby>遊園地<rt>ゆうえんち</rt></ruby>",
+   "reading": "ゆうえんち",
+   "kanji": "",
+   "meaning_id": "taman bermain",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 122,
+   "src_term": "遊園地",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-041",
+   "term": "お<ruby>寺<rt>てら</rt></ruby>",
+   "reading": "おてら",
+   "kanji": "",
+   "meaning_id": "Kuil, Wihara (Budha)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 123,
+   "src_term": "お寺",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-042",
+   "term": "<ruby>神社<rt>じんじゃ</rt></ruby>",
+   "reading": "じんじゃ",
+   "kanji": "",
+   "meaning_id": "Kuil (Shinto)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 124,
+   "src_term": "神社",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-043",
+   "term": "<ruby>教会<rt>きょうかい</rt></ruby>",
+   "reading": "きょうかい",
+   "kanji": "",
+   "meaning_id": "Gereja",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 125,
+   "src_term": "教会",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-044",
+   "term": "モスク",
+   "reading": "モスク",
+   "kanji": "",
+   "meaning_id": "Masjid",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 126,
+   "src_term": "モスク",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-045",
+   "term": "<ruby>体育館<rt>たいいくかん</rt></ruby>",
+   "reading": "たいいくかん",
+   "kanji": "",
+   "meaning_id": "gedung olahraga",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 127,
+   "src_term": "体育館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-047",
+   "term": "<ruby>公園<rt>こうえん</rt></ruby>",
+   "reading": "こうえん",
+   "kanji": "",
+   "meaning_id": "taman",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 129,
+   "src_term": "公園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-048",
+   "term": "<ruby>大使館<rt>たいしかん</rt></ruby>",
+   "reading": "たいしかん",
+   "kanji": "",
+   "meaning_id": "Kedutaan Besar",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 130,
+   "src_term": "大使館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-049",
+   "term": "<ruby>入国管理局<rt>にゅうこくかんりきょく</rt></ruby>",
+   "reading": "にゅうこくかんりきょく",
+   "kanji": "",
+   "meaning_id": "Kantor Imigrasi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 131,
+   "src_term": "入国管理局",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-050",
+   "term": "<ruby>市役所<rt>しやくしょ</rt></ruby>",
+   "reading": "しやくしょ",
+   "kanji": "",
+   "meaning_id": "kantor balai kota",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 132,
+   "src_term": "市役所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-051",
+   "term": "<ruby>警察署<rt>けいさつしょ</rt></ruby>",
+   "reading": "けいさつしょ",
+   "kanji": "",
+   "meaning_id": "kantor polisi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 133,
+   "src_term": "警察署",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-052",
+   "term": "<ruby>交番<rt>こうばん</rt></ruby>",
+   "reading": "こうばん",
+   "kanji": "",
+   "meaning_id": "pos polisi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 134,
+   "src_term": "交番",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-053",
+   "term": "<ruby>消防署<rt>しょうぼうしょ</rt></ruby>",
+   "reading": "しょうぼうしょ",
+   "kanji": "",
+   "meaning_id": "kantor pemadam kebakaran",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 135,
+   "src_term": "消防署",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-054",
+   "term": "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+   "reading": "ちゅうしゃじょう",
+   "kanji": "",
+   "meaning_id": "tempat parkir",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 136,
+   "src_term": "駐車場",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-055",
+   "term": "<ruby>大学<rt>だいがく</rt></ruby>",
+   "reading": "だいがく",
+   "kanji": "",
+   "meaning_id": "universitas",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 137,
+   "src_term": "大学",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-056",
+   "term": "<ruby>高校<rt>こうこう</rt></ruby>",
+   "reading": "こうこう",
+   "kanji": "",
+   "meaning_id": "SMA",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 138,
+   "src_term": "高校",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-057",
+   "term": "<ruby>中学校<rt>ちゅうがっこう</rt></ruby>",
+   "reading": "ちゅうがっこう",
+   "kanji": "",
+   "meaning_id": "SMP",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 139,
+   "src_term": "中学校",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-058",
+   "term": "<ruby>小学校<rt>しょうがっこう</rt></ruby>",
+   "reading": "しょうがっこう",
+   "kanji": "",
+   "meaning_id": "SD",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 140,
+   "src_term": "小学校",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-059",
+   "term": "<ruby>幼稚園<rt>ようちえん</rt></ruby>",
+   "reading": "ようちえん",
+   "kanji": "",
+   "meaning_id": "TK",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 141,
+   "src_term": "幼稚園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-060",
+   "term": "<ruby>肉屋<rt>にくや</rt></ruby>",
+   "reading": "にくや",
+   "kanji": "",
+   "meaning_id": "toko daging",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 142,
+   "src_term": "肉屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-061",
+   "term": "パン<ruby>屋<rt>や</rt></ruby>",
+   "reading": "パンや",
+   "kanji": "",
+   "meaning_id": "toko roti",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 143,
+   "src_term": "パン屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-062",
+   "term": "<ruby>魚屋<rt>さかなや</rt></ruby>",
+   "reading": "さかなや",
+   "kanji": "",
+   "meaning_id": "toko ikan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 144,
+   "src_term": "魚屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-063",
+   "term": "<ruby>酒屋<rt>さかや</rt></ruby>",
+   "reading": "さかや",
+   "kanji": "",
+   "meaning_id": "toko minuman keras",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 145,
+   "src_term": "酒屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-064",
+   "term": "<ruby>八百屋<rt>やおや</rt></ruby>",
+   "reading": "やおや",
+   "kanji": "",
+   "meaning_id": "toko sayur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 146,
+   "src_term": "八百屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-065",
+   "term": "<ruby>喫茶店<rt>きっさてん</rt></ruby>",
+   "reading": "きっさてん",
+   "kanji": "",
+   "meaning_id": "*coffee shop*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 147,
+   "src_term": "喫茶店",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-066",
+   "term": "コンビニ",
+   "reading": "コンビニ",
+   "kanji": "",
+   "meaning_id": "toko 24 jam",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 148,
+   "src_term": "コンビニ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-067",
+   "term": "スーパー",
+   "reading": "スーパー",
+   "kanji": "",
+   "meaning_id": "supermarket, pasar swalayan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 149,
+   "src_term": "スーパー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L13-068",
+   "term": "デパート",
+   "reading": "デパート",
+   "kanji": "",
+   "meaning_id": "toko serba ada",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "町の 中 — Di Kota",
+   "src_line": 150,
+   "src_term": "デパート",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 13,
+   "num": 1,
+   "title_md": "Kata Benda が 欲(ほ)しいです",
+   "title_html": "Kata Benda が <ruby>欲<rt>ほ</rt></ruby>しいです",
+   "title_reading": "Kata Benda が ほしいです",
+   "title_plain": "Kata Benda が 欲しいです",
+   "src_line": 159,
+   "body": [
+    {
+     "text": "ほしい adalah Kata Sifat い. Objek untuk ほしい ditunjuk dengan が.",
+     "line": 160
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "わたしは 友達(ともだち)が 欲(ほ)しいです。",
+     "lines": [
+      "わたしは 友達(ともだち)が 欲(ほ)しいです。",
+      "Saya ingin punya teman."
+     ],
+     "line": 162,
+     "rest": [
+      "Saya ingin punya teman."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "今(いま) 何(なに)が いちばん 欲(ほ)しいですか。",
+     "lines": [
+      "今(いま) 何(なに)が いちばん 欲(ほ)しいですか。",
+      "……車(くるま)が 欲(ほ)しいです。",
+      "Sekarang apa yang paling diinginkan?",
+      "……Ingin punya mobil."
+     ],
+     "line": 165,
+     "rest": [
+      "……車(くるま)が 欲(ほ)しいです。",
+      "Sekarang apa yang paling diinginkan?",
+      "……Ingin punya mobil."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "子(こ)どもが 欲(ほ)しいですか。",
+     "lines": [
+      "子(こ)どもが 欲(ほ)しいですか。",
+      "……いいえ、欲(ほ)しくないです。",
+      "Apakah ingin punya anak?",
+      "……Tidak, tidak ingin punya."
+     ],
+     "line": 170,
+     "rest": [
+      "……いいえ、欲(ほ)しくないです。",
+      "Apakah ingin punya anak?",
+      "……Tidak, tidak ingin punya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 13,
+   "num": 2,
+   "title_md": "Kata Kerja (Bentuk ます) たいです",
+   "title_html": "Kata Kerja (Bentuk ます) たいです",
+   "title_reading": "Kata Kerja (Bentuk ます) たいです",
+   "title_plain": "Kata Kerja (Bentuk ます) たいです",
+   "src_line": 176,
+   "body": [
+    {
+     "text": "1) Kata Kerja Bentuk ます",
+     "line": 177
+    },
+    {
+     "text": "Bentuk yang disambung pada ます (Contoh: かい dari かいます) disebut bentuk ます.",
+     "line": 179
+    },
+    {
+     "text": "2) Kata Kerja (Bentuk ます) たいです",
+     "line": 181
+    },
+    {
+     "text": "Kata Kerja (Bentuk ます) たいです digunakan untuk menunjukkan keinginan untuk berbuat sesuatu. Objek dari ～たい dapat ditunjuk dengan partikel を dan が juga. Perubahan bentuk ～たい sama dengan Kata Sifat い.",
+     "line": 183
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "わたしは 沖縄(おきなわ)へ 行(い)きたいです。",
+     "lines": [
+      "わたしは 沖縄(おきなわ)へ 行(い)きたいです。",
+      "Saya ingin pergi ke Okinawa."
+     ],
+     "line": 185,
+     "rest": [
+      "Saya ingin pergi ke Okinawa."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "わたしは てんぷらを(が) 食(た)べたいです。",
+     "lines": [
+      "わたしは てんぷらを(が) 食(た)べたいです。",
+      "Saya ingin makan *Tempura*."
+     ],
+     "line": 188,
+     "rest": [
+      "Saya ingin makan *Tempura*."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "神戸(こうべ)で 何(なに)を(が) 買(か)いたいですか。",
+     "lines": [
+      "神戸(こうべ)で 何(なに)を(が) 買(か)いたいですか。",
+      "……靴(くつ)を(が) 買(か)いたいです。",
+      "Di Kobe ingin membeli apa?",
+      "……Ingin membeli sepatu."
+     ],
+     "line": 191,
+     "rest": [
+      "……靴(くつ)を(が) 買(か)いたいです。",
+      "Di Kobe ingin membeli apa?",
+      "……Ingin membeli sepatu."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "おなかが 痛(いた)いですから、何(なに)も 食(た)べたくないです。",
+     "lines": [
+      "おなかが 痛(いた)いですから、何(なに)も 食(た)べたくないです。",
+      "Karena perut sakit, tidak mau makan apa-apa. (Pel.17)"
+     ],
+     "line": 196,
+     "rest": [
+      "Karena perut sakit, tidak mau makan apa-apa. (Pel.17)"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian 1] Dengan ほしいです, たいです tidak dapat menyatakan keinginan dari pihak ketiga selain si pembicara dan lawan bicara.",
+     "line": 199
+    },
+    {
+     "text": "[Perhatian 2] ほしいですか, Kata Kerja (Bentuk ます) たいです tidak dapat digunakan pada situasi untuk menawarkan sesuatu kepada lawan bicara. Misalnya pada situasi untuk menawarkan kopi, tidak tepat jika mengatakan コーヒーが ほしいですか, コーヒーが のみたいですか. Untuk situasi tersebut digunakan ekspresi コーヒーは いかがですか, コーヒーを のみませんか dan sebagainya.",
+     "line": 201
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 13,
+   "num": 3,
+   "title_md": "Kata Benda (tempat) へ Kata Kerja (Bentuk ます)／Kata Benda に 行(い)きます／来(き)ます／帰(かえ)ります",
+   "title_html": "Kata Benda (tempat) へ Kata Kerja (Bentuk ます)／Kata Benda に <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "title_reading": "Kata Benda (tempat) へ Kata Kerja (Bentuk ます)／Kata Benda に いきます／きます／かえります",
+   "title_plain": "Kata Benda (tempat) へ Kata Kerja (Bentuk ます)／Kata Benda に 行きます／来ます／帰ります",
+   "src_line": 204,
+   "body": [
+    {
+     "text": "Objek untuk aksi dari いきます, きます, かえります ditunjuk dengan に.",
+     "line": 205
+    },
+    {
+     "text": "Jika Kata Kerja di depan に adalah Kata Benda します (かいものします, べんきょうします) serta Kata Benda を します (おはなみを します, つりを します), bentuk Kata Benda に いきます／きます／かえります yang digunakan.",
+     "line": 210
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑧",
+     "jp_md": "神戸(こうべ)へ インド料理(りょうり)を 食(た)べに 行(い)きます。",
+     "lines": [
+      "神戸(こうべ)へ インド料理(りょうり)を 食(た)べに 行(い)きます。",
+      "Pergi makan masakan India ke Kobe."
+     ],
+     "line": 207,
+     "rest": [
+      "Pergi makan masakan India ke Kobe."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "神戸(こうべ)へ 買(か)い物(もの)に 行(い)きます。",
+     "lines": [
+      "神戸(こうべ)へ 買(か)い物(もの)に 行(い)きます。",
+      "Pergi ke Kobe untuk belanja."
+     ],
+     "line": 212,
+     "rest": [
+      "Pergi ke Kobe untuk belanja."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "日本(にほん)へ 美術(びじゅつ)の 勉強(べんきょう)に 来(き)ました。",
+     "lines": [
+      "日本(にほん)へ 美術(びじゅつ)の 勉強(べんきょう)に 来(き)ました。",
+      "Datang ke Jepang untuk belajar seni."
+     ],
+     "line": 215,
+     "rest": [
+      "Datang ke Jepang untuk belajar seni."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "あした 京都(きょうと)の お祭(まつ)りに 行(い)きます。",
+     "lines": [
+      "あした 京都(きょうと)の お祭(まつ)りに 行(い)きます。",
+      "Besok pergi ke perayaan di Kyoto."
+     ],
+     "line": 220,
+     "rest": [
+      "Besok pergi ke perayaan di Kyoto."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Jika Kata Benda yang menunjukkan acara seperti perayaan, konser dan sebagainya, biasanya objek aksi dianggap untuk menonton perayaan atau mendengar konser.",
+     "line": 218
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 13,
+   "num": 4,
+   "title_md": "どこか／何(なに)か",
+   "title_html": "どこか／<ruby>何<rt>なに</rt></ruby>か",
+   "title_reading": "どこか／なにか",
+   "title_plain": "どこか／何か",
+   "src_line": 224,
+   "body": [
+    {
+     "text": "どこか berarti suatu tempat, dan なにか berarti sesuatu. Partikel へ atau を di belakang どこか atau なにか dapat dihilangkan.",
+     "line": 225
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "冬休(ふゆやす)みは どこか[へ] 行(い)きましたか。",
+     "lines": [
+      "冬休(ふゆやす)みは どこか[へ] 行(い)きましたか。",
+      "……はい。北海道(ほっかいどう)へ スキーに 行(い)きました。",
+      "Pada waktu liburan musim dingin pergi ke mana?",
+      "……Ya, pergi ke Hokkaido untuk bermain ski."
+     ],
+     "line": 227,
+     "rest": [
+      "……はい。北海道(ほっかいどう)へ スキーに 行(い)きました。",
+      "Pada waktu liburan musim dingin pergi ke mana?",
+      "……Ya, pergi ke Hokkaido untuk bermain ski."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "のどが かわきましたから、何(なに)か[を] 飲(の)みたいです。",
+     "lines": [
+      "のどが かわきましたから、何(なに)か[を] 飲(の)みたいです。",
+      "Karena haus, ingin minum sesuatu."
+     ],
+     "line": 234,
+     "rest": [
+      "Karena haus, ingin minum sesuatu."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Untuk kata-kata yang menunjukkan waktu dapat diangkat sebagai topik dengan dibubuhkan は.",
+     "line": 232
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 13,
+   "num": 5,
+   "title_md": "ご～",
+   "title_html": "ご～",
+   "title_reading": "ご～",
+   "title_plain": "ご～",
+   "src_line": 238,
+   "body": [
+    {
+     "text": "ご menunjukkan penghormatan.",
+     "line": 239
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "ご注文(ちゅうもん)は？",
+     "lines": [
+      "ご注文(ちゅうもん)は？",
+      "Mau pesan apa?"
+     ],
+     "line": 241,
+     "rest": [
+      "Mau pesan apa?"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

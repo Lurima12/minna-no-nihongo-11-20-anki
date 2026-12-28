@@ -1,0 +1,1123 @@
+{
+ "lesson": 15,
+ "header": "<p align=\"right\"><sub>Hal. cetak 94-99 · Hal. PDF 116-121</sub></p>",
+ "vocab": [
+  {
+   "id": "L15-001",
+   "term": "<ruby>置<rt>お</rt></ruby>きますⅠ",
+   "reading": "おきます",
+   "kanji": "置きます",
+   "meaning_id": "meletakkan, menaruh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "置きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-002",
+   "term": "<ruby>作<rt>つく</rt></ruby>ります、<ruby>造<rt>つく</rt></ruby>りますⅠ",
+   "reading": "つくります",
+   "kanji": "作ります、造ります",
+   "meaning_id": "membuat, membangun, memproduksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "作ります、造ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-003",
+   "term": "<ruby>売<rt>う</rt></ruby>りますⅠ",
+   "reading": "うります",
+   "kanji": "売ります",
+   "meaning_id": "menjual",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "売ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-004",
+   "term": "<ruby>知<rt>し</rt></ruby>りますⅠ",
+   "reading": "しります",
+   "kanji": "知ります",
+   "meaning_id": "mengetahui, mengenal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "知ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-005",
+   "term": "<ruby>住<rt>す</rt></ruby>みますⅠ",
+   "reading": "すみます",
+   "kanji": "住みます",
+   "meaning_id": "tinggal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "住みます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-006",
+   "term": "<ruby>研究<rt>けんきゅう</rt></ruby>しますⅢ",
+   "reading": "けんきゅうします",
+   "kanji": "研究します",
+   "meaning_id": "meneliti",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "研究します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-007",
+   "term": "<ruby>資料<rt>しりょう</rt></ruby>",
+   "reading": "しりょう",
+   "kanji": "資料",
+   "meaning_id": "data, bahan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "資料",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-008",
+   "term": "カタログ",
+   "reading": "カタログ",
+   "kanji": "",
+   "meaning_id": "katalog",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "カタログ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-009",
+   "term": "<ruby>時刻表<rt>じこくひょう</rt></ruby>",
+   "reading": "じこくひょう",
+   "kanji": "時刻表",
+   "meaning_id": "jadwal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "時刻表",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-010",
+   "term": "<ruby>服<rt>ふく</rt></ruby>",
+   "reading": "ふく",
+   "kanji": "服",
+   "meaning_id": "baju",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "服",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-011",
+   "term": "<ruby>製品<rt>せいひん</rt></ruby>",
+   "reading": "せいひん",
+   "kanji": "製品",
+   "meaning_id": "produk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "製品",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-012",
+   "term": "ソフト",
+   "reading": "ソフト",
+   "kanji": "",
+   "meaning_id": "perangkat lunak",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "ソフト",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-013",
+   "term": "<ruby>電子辞書<rt>でんしじしょ</rt></ruby>",
+   "reading": "でんしじしょ",
+   "kanji": "電子辞書",
+   "meaning_id": "kamus elektronik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "電子辞書",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-014",
+   "term": "<ruby>経済<rt>けいざい</rt></ruby>",
+   "reading": "けいざい",
+   "kanji": "経済",
+   "meaning_id": "ekonomi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "経済",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-015",
+   "term": "<ruby>市役所<rt>しやくしょ</rt></ruby>",
+   "reading": "しやくしょ",
+   "kanji": "市役所",
+   "meaning_id": "kantor wali kota",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "市役所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-016",
+   "term": "<ruby>高校<rt>こうこう</rt></ruby>",
+   "reading": "こうこう",
+   "kanji": "高校",
+   "meaning_id": "SMA",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "高校",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-017",
+   "term": "<ruby>歯医者<rt>はいしゃ</rt></ruby>",
+   "reading": "はいしゃ",
+   "kanji": "歯医者",
+   "meaning_id": "dokter gigi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "歯医者",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-018",
+   "term": "<ruby>独身<rt>どくしん</rt></ruby>",
+   "reading": "どくしん",
+   "kanji": "独身",
+   "meaning_id": "bujangan, belum berkeluarga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "独身",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-019",
+   "term": "すみません",
+   "reading": "すみません",
+   "kanji": "",
+   "meaning_id": "Maaf.",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "すみません",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-020",
+   "term": "<ruby>皆<rt>みな</rt></ruby>さん",
+   "reading": "みなさん",
+   "kanji": "",
+   "meaning_id": "semuanya, bapak-bapak dan ibu-ibu sekalian",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 37,
+   "src_term": "皆さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-021",
+   "term": "<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>しますⅠ",
+   "reading": "おもいだします",
+   "kanji": "",
+   "meaning_id": "teringat",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 43,
+   "src_term": "思い出しますⅠ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-022",
+   "term": "いらっしゃいますⅠ",
+   "reading": "いらっしゃいます",
+   "kanji": "",
+   "meaning_id": "bentuk hormat dari います",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 44,
+   "src_term": "いらっしゃいますⅠ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-023",
+   "term": "<ruby>日本橋<rt>にっぽんばし</rt></ruby>",
+   "reading": "にっぽんばし",
+   "kanji": "",
+   "meaning_id": "nama daerah perbelanjaan di Osaka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 50,
+   "src_term": "日本橋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-024",
+   "term": "みんなの インタビュー",
+   "reading": "みんなの インタビュー",
+   "kanji": "",
+   "meaning_id": "acara televisi fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 51,
+   "src_term": "みんなの インタビュー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-025",
+   "term": "<ruby>会社員<rt>かいしゃいん</rt></ruby>",
+   "reading": "かいしゃいん",
+   "kanji": "",
+   "meaning_id": "pegawai perusahaan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 102,
+   "src_term": "会社員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-026",
+   "term": "<ruby>公務員<rt>こうむいん</rt></ruby>",
+   "reading": "こうむいん",
+   "kanji": "",
+   "meaning_id": "pegawai negeri",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 103,
+   "src_term": "公務員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-027",
+   "term": "<ruby>駅員<rt>えきいん</rt></ruby>",
+   "reading": "えきいん",
+   "kanji": "",
+   "meaning_id": "pegawai stasiun",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 104,
+   "src_term": "駅員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-028",
+   "term": "<ruby>銀行員<rt>ぎんこういん</rt></ruby>",
+   "reading": "ぎんこういん",
+   "kanji": "",
+   "meaning_id": "pegawai bank",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 105,
+   "src_term": "銀行員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-029",
+   "term": "<ruby>郵便局員<rt>ゆうびんきょくいん</rt></ruby>",
+   "reading": "ゆうびんきょくいん",
+   "kanji": "",
+   "meaning_id": "pegawai kantor pos",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 106,
+   "src_term": "郵便局員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-030",
+   "term": "<ruby>店員<rt>てんいん</rt></ruby>",
+   "reading": "てんいん",
+   "kanji": "",
+   "meaning_id": "pegawai toko",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 107,
+   "src_term": "店員",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-031",
+   "term": "<ruby>調理師<rt>ちょうりし</rt></ruby>",
+   "reading": "ちょうりし",
+   "kanji": "",
+   "meaning_id": "tukang masak",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 108,
+   "src_term": "調理師",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-032",
+   "term": "<ruby>理容師<rt>りようし</rt></ruby>",
+   "reading": "りようし",
+   "kanji": "",
+   "meaning_id": "tukang potong rambut",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 109,
+   "src_term": "理容師",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-033",
+   "term": "<ruby>美容師<rt>びようし</rt></ruby>",
+   "reading": "びようし",
+   "kanji": "",
+   "meaning_id": "ahli kecantikan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 110,
+   "src_term": "美容師",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-034",
+   "term": "<ruby>教師<rt>きょうし</rt></ruby>",
+   "reading": "きょうし",
+   "kanji": "",
+   "meaning_id": "guru",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 111,
+   "src_term": "教師",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-035",
+   "term": "<ruby>弁護士<rt>べんごし</rt></ruby>",
+   "reading": "べんごし",
+   "kanji": "",
+   "meaning_id": "pengacara",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 112,
+   "src_term": "弁護士",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-036",
+   "term": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>",
+   "reading": "けんきゅうしゃ",
+   "kanji": "",
+   "meaning_id": "peneliti",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 113,
+   "src_term": "研究者",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-037",
+   "term": "<ruby>医者<rt>いしゃ</rt></ruby>／<ruby>看護師<rt>かんごし</rt></ruby>",
+   "reading": "いしゃ／かんごし",
+   "kanji": "",
+   "meaning_id": "dokter/perawat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 114,
+   "src_term": "医者／看護師",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-038",
+   "term": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+   "reading": "うんてんしゅ",
+   "kanji": "",
+   "meaning_id": "sopir",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 115,
+   "src_term": "運転手",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-039",
+   "term": "<ruby>警察官<rt>けいさつかん</rt></ruby>",
+   "reading": "けいさつかん",
+   "kanji": "",
+   "meaning_id": "polisi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 116,
+   "src_term": "警察官",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-040",
+   "term": "<ruby>外交官<rt>がいこうかん</rt></ruby>",
+   "reading": "がいこうかん",
+   "kanji": "",
+   "meaning_id": "diplomat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 117,
+   "src_term": "外交官",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-041",
+   "term": "<ruby>政治家<rt>せいじか</rt></ruby>",
+   "reading": "せいじか",
+   "kanji": "",
+   "meaning_id": "politikus",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 118,
+   "src_term": "政治家",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-042",
+   "term": "<ruby>画家<rt>がか</rt></ruby>",
+   "reading": "がか",
+   "kanji": "",
+   "meaning_id": "pelukis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 119,
+   "src_term": "画家",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-043",
+   "term": "<ruby>作家<rt>さっか</rt></ruby>",
+   "reading": "さっか",
+   "kanji": "",
+   "meaning_id": "pengarang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 120,
+   "src_term": "作家",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-044",
+   "term": "<ruby>音楽家<rt>おんがくか</rt></ruby>",
+   "reading": "おんがくか",
+   "kanji": "",
+   "meaning_id": "musisi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 121,
+   "src_term": "音楽家",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-045",
+   "term": "<ruby>建築家<rt>けんちくか</rt></ruby>",
+   "reading": "けんちくか",
+   "kanji": "",
+   "meaning_id": "arsitek",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 122,
+   "src_term": "建築家",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-046",
+   "term": "エンジニア",
+   "reading": "エンジニア",
+   "kanji": "",
+   "meaning_id": "insinyur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 123,
+   "src_term": "エンジニア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-047",
+   "term": "デザイナー",
+   "reading": "デザイナー",
+   "kanji": "",
+   "meaning_id": "perancang busana",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 124,
+   "src_term": "デザイナー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-048",
+   "term": "ジャーナリスト",
+   "reading": "ジャーナリスト",
+   "kanji": "",
+   "meaning_id": "wartawan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 125,
+   "src_term": "ジャーナリスト",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-049",
+   "term": "<ruby>歌手<rt>かしゅ</rt></ruby>／<ruby>俳優<rt>はいゆう</rt></ruby>",
+   "reading": "かしゅ／はいゆう",
+   "kanji": "",
+   "meaning_id": "penyanyi/aktor aktris",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 126,
+   "src_term": "歌手／俳優",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L15-050",
+   "term": "スポーツ<ruby>選手<rt>せんしゅ</rt></ruby>",
+   "reading": "スポーツせんしゅ",
+   "kanji": "",
+   "meaning_id": "olahragawan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "職業 — Pekerjaan",
+   "src_line": 127,
+   "src_term": "スポーツ選手",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 15,
+   "num": 1,
+   "title_md": "Kata Kerja Bentuk ても いいですか — Boleh......?",
+   "title_html": "Kata Kerja Bentuk ても いいですか — Boleh......?",
+   "title_reading": "Kata Kerja Bentuk ても いいですか — Boleh......?",
+   "title_plain": "Kata Kerja Bentuk ても いいですか — Boleh......?",
+   "src_line": 136,
+   "body": [
+    {
+     "text": "Ini adalah ungkapan untuk meminta izin.",
+     "line": 137
+    },
+    {
+     "text": "Cara menjawab untuk permohonan izin dengan ekspresi di atas adalah contoh ② atau contoh ③ yang terdapat di bawah ini. Secara khusus ada caranya untuk jika tidak memberi izin, dengan cara menjawab secara tidak langsung (②) dan memakai ekspresi larangan (③ serta melihat 2 di bawahnya). Adakalanya memberikan alasan juga untuk kedua-duanya.",
+     "line": 142
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "写真(しゃしん)を 撮(と)っても いいですか。",
+     "lines": [
+      "写真(しゃしん)を 撮(と)っても いいですか。",
+      "Boleh mengambil foto?"
+     ],
+     "line": 139,
+     "rest": [
+      "Boleh mengambil foto?"
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "ここで たばこを 吸(す)っても いいですか。",
+     "lines": [
+      "ここで たばこを 吸(す)っても いいですか。",
+      "Boleh merokok di sini?",
+      "……ええ、[吸(す)っても] いいですよ。",
+      "……Ya, boleh [merokok].",
+      "……すみません、ちょっと……。のどが 痛(いた)いですから。",
+      "……Maaf, tidak boleh. Sebab kerongkongan sakit. (Pel.17)"
+     ],
+     "line": 145,
+     "rest": [
+      "Boleh merokok di sini?",
+      "……ええ、[吸(す)っても] いいですよ。",
+      "……Ya, boleh [merokok].",
+      "……すみません、ちょっと……。のどが 痛(いた)いですから。",
+      "……Maaf, tidak boleh. Sebab kerongkongan sakit. (Pel.17)"
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "ここで たばこを 吸(す)っても いいですか。",
+     "lines": [
+      "ここで たばこを 吸(す)っても いいですか。",
+      "Boleh merokok di sini?",
+      "……ええ、[吸(す)っても] いいですよ。",
+      "……Ya, boleh [merokok].",
+      "……いいえ、[吸(す)っては] いけません。禁煙(きんえん)ですから。",
+      "……Tidak, tidak boleh [merokok]. Sebab dilarang merokok di sini."
+     ],
+     "line": 152,
+     "rest": [
+      "Boleh merokok di sini?",
+      "……ええ、[吸(す)っても] いいですよ。",
+      "……Ya, boleh [merokok].",
+      "……いいえ、[吸(す)っては] いけません。禁煙(きんえん)ですから。",
+      "……Tidak, tidak boleh [merokok]. Sebab dilarang merokok di sini."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 15,
+   "num": 2,
+   "title_md": "Kata Kerja Bentuk ては いけません — Tidak boleh......",
+   "title_html": "Kata Kerja Bentuk ては いけません — Tidak boleh......",
+   "title_reading": "Kata Kerja Bentuk ては いけません — Tidak boleh......",
+   "title_plain": "Kata Kerja Bentuk ては いけません — Tidak boleh......",
+   "src_line": 160,
+   "body": [
+    {
+     "text": "Ekspresi ini menunjukkan arti larangan.",
+     "line": 161
+    },
+    {
+     "text": "Ekspresi ini tidak dapat dipakai oleh bawahan terhadap atasan.",
+     "line": 166
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "ここで たばこを 吸(す)っては いけません。禁煙(きんえん)ですから。",
+     "lines": [
+      "ここで たばこを 吸(す)っては いけません。禁煙(きんえん)ですから。",
+      "Tidak boleh merokok di sini. Sebab dilarang merokok."
+     ],
+     "line": 163,
+     "rest": [
+      "Tidak boleh merokok di sini. Sebab dilarang merokok."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 15,
+   "num": 3,
+   "title_md": "Kata Kerja Bentuk て います",
+   "title_html": "Kata Kerja Bentuk て います",
+   "title_reading": "Kata Kerja Bentuk て います",
+   "title_plain": "Kata Kerja Bentuk て います",
+   "src_line": 169,
+   "body": [
+    {
+     "text": "Dalam pola kalimat ini, selain cara penggunaan yang menunjukkan aksi yang sedang berlangsung yang telah dipelajari pada Pelajaran 14 terdapat cara penggunaan seperti di bawah ini.",
+     "line": 170
+    },
+    {
+     "text": "1) Menunjukkan keadaan (terutama dipakai Kata Kerja ～て います)",
+     "line": 172
+    },
+    {
+     "text": "2) Menunjukkan perbuatan dari kebiasaan (aksi yang sama sedang berlangsung secara berulang-ulang dalam jangka waktu yang lama), atau pekerjaan dan status.",
+     "line": 197
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "わたしは 結婚(けっこん)して います。",
+     "lines": [
+      "わたしは 結婚(けっこん)して います。",
+      "Saya telah menikah."
+     ],
+     "line": 174,
+     "rest": [
+      "Saya telah menikah."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "わたしは 田中(たなか)さんを 知(し)って います。",
+     "lines": [
+      "わたしは 田中(たなか)さんを 知(し)って います。",
+      "Saya kenal Sdr. Tanaka."
+     ],
+     "line": 177,
+     "rest": [
+      "Saya kenal Sdr. Tanaka."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "わたしは カメラを 持(も)って います。",
+     "lines": [
+      "わたしは カメラを 持(も)って います。",
+      "Saya mempunyai kamera."
+     ],
+     "line": 180,
+     "rest": [
+      "Saya mempunyai kamera."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "わたしは 大阪(おおさか)に 住(す)んで います。",
+     "lines": [
+      "わたしは 大阪(おおさか)に 住(す)んで います。",
+      "Saya tinggal di Osaka."
+     ],
+     "line": 183,
+     "rest": [
+      "Saya tinggal di Osaka."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "市役所(しやくしょ)の 電話番号(でんわばんごう)を 知(し)って いますか。",
+     "lines": [
+      "市役所(しやくしょ)の 電話番号(でんわばんごう)を 知(し)って いますか。",
+      "Apakah tahu nomor telepon kantor wali kota?",
+      "……はい、知(し)って います。",
+      "……Ya, tahu.",
+      "……いいえ、知(し)りません。",
+      "……Tidak, tidak tahu."
+     ],
+     "line": 188,
+     "rest": [
+      "Apakah tahu nomor telepon kantor wali kota?",
+      "……はい、知(し)って います。",
+      "……Ya, tahu.",
+      "……いいえ、知(し)りません。",
+      "……Tidak, tidak tahu."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "IMC は コンピューターソフトを 作(つく)って います。",
+     "lines": [
+      "IMC は コンピューターソフトを 作(つく)って います。",
+      "IMC memproduksi perangkat lunak komputer."
+     ],
+     "line": 199,
+     "rest": [
+      "IMC memproduksi perangkat lunak komputer."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "スーパーで ナンプラーを 売(う)って います。",
+     "lines": [
+      "スーパーで ナンプラーを 売(う)って います。",
+      "Di pasar swalayan dijual kecap ikan."
+     ],
+     "line": 202,
+     "rest": [
+      "Di pasar swalayan dijual kecap ikan."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "ミラーさんは IMC で 働(はたら)いて います。",
+     "lines": [
+      "ミラーさんは IMC で 働(はたら)いて います。",
+      "Sdr. Miller bekerja di IMC."
+     ],
+     "line": 205,
+     "rest": [
+      "Sdr. Miller bekerja di IMC."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "妹(いもうと)は 大学(だいがく)で 勉強(べんきょう)して います。",
+     "lines": [
+      "妹(いもうと)は 大学(だいがく)で 勉強(べんきょう)して います。",
+      "Adik perempuan saya kuliah di universitas."
+     ],
+     "line": 208,
+     "rest": [
+      "Adik perempuan saya kuliah di universitas."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian 1] Bentuk negatif dari しって います adalah しりません. Perlu hati-hati bahwa tidak dikatakan しって いません.",
+     "line": 186
+    },
+    {
+     "text": "[Perhatian 2] もって います mempunyai dua arti yaitu, sekarang memegang di tangan dan memiliki.",
+     "line": 195
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 15,
+   "num": 4,
+   "title_md": "Kata Benda に Kata Kerja",
+   "title_html": "Kata Benda に Kata Kerja",
+   "title_reading": "Kata Benda に Kata Kerja",
+   "title_plain": "Kata Benda に Kata Kerja",
+   "src_line": 212,
+   "body": [
+    {
+     "text": "Partikel に digunakan bersama dengan Kata Kerja seperti はいります, すわります, のります (naik Pel.16), のぼります (naik Pel.19), つきます (tiba Pel.25), kemudian menunjukkan hasil melakukan aksi dan tempat subjek berada.",
+     "line": 213
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "ここに 入(はい)っては いけません。",
+     "lines": [
+      "ここに 入(はい)っては いけません。",
+      "Tidak boleh masuk ke sini."
+     ],
+     "line": 215,
+     "rest": [
+      "Tidak boleh masuk ke sini."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "ここに 座(すわ)っても いいですか。",
+     "lines": [
+      "ここに 座(すわ)っても いいですか。",
+      "Boleh duduk di sini?"
+     ],
+     "line": 218,
+     "rest": [
+      "Boleh duduk di sini?"
+     ]
+    },
+    {
+     "no": "⑯",
+     "jp_md": "京都駅(きょうとえき)から 16番(ばん)の バスに 乗(の)って ください。",
+     "lines": [
+      "京都駅(きょうとえき)から 16番(ばん)の バスに 乗(の)って ください。",
+      "Silakan naik bus nomor 16 dari stasiun Kyoto. (Pel.16)"
+     ],
+     "line": 221,
+     "rest": [
+      "Silakan naik bus nomor 16 dari stasiun Kyoto. (Pel.16)"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 15,
+   "num": 5,
+   "title_md": "Kata Benda₁ に Kata Benda₂ を Kata Kerja",
+   "title_html": "Kata Benda₁ に Kata Benda₂ を Kata Kerja",
+   "title_reading": "Kata Benda₁ に Kata Benda₂ を Kata Kerja",
+   "title_plain": "Kata Benda₁ に Kata Benda₂ を Kata Kerja",
+   "src_line": 225,
+   "body": [
+    {
+     "text": "Partikel に menunjukkan tempat Kata Benda₂ berada (Kata Benda₁) akibat dari melakukan aksi.",
+     "line": 226
+    },
+    {
+     "text": "に dari ⑱ juga memiliki fungsi yang sama.",
+     "line": 231
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑰",
+     "jp_md": "ここに 車(くるま)を 止(と)めて ください。",
+     "lines": [
+      "ここに 車(くるま)を 止(と)めて ください。",
+      "Hentikan mobil di sini."
+     ],
+     "line": 228,
+     "rest": [
+      "Hentikan mobil di sini."
+     ]
+    },
+    {
+     "no": "⑱",
+     "jp_md": "ここに 住所(じゅうしょ)を 書(か)いて ください。",
+     "lines": [
+      "ここに 住所(じゅうしょ)を 書(か)いて ください。",
+      "Tuliskan alamat di sini."
+     ],
+     "line": 233,
+     "rest": [
+      "Tuliskan alamat di sini."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

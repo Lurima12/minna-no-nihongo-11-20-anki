@@ -1,0 +1,1508 @@
+{
+ "lesson": 14,
+ "header": "<p align=\"right\"><sub>Hal. cetak 88-93 · Hal. PDF 110-115</sub></p>",
+ "vocab": [
+  {
+   "id": "L14-001",
+   "term": "つけますⅡ",
+   "reading": "つけます",
+   "kanji": "",
+   "meaning_id": "menyalakan, memasang, menghidupkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "つけますⅡ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-002",
+   "term": "<ruby>消<rt>け</rt></ruby>しますⅠ",
+   "reading": "けします",
+   "kanji": "消します",
+   "meaning_id": "mematikan, memadamkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "消します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-003",
+   "term": "<ruby>開<rt>あ</rt></ruby>けますⅡ",
+   "reading": "あけます",
+   "kanji": "開けます",
+   "meaning_id": "membuka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "開けます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-004",
+   "term": "<ruby>閉<rt>し</rt></ruby>めますⅡ",
+   "reading": "しめます",
+   "kanji": "閉めます",
+   "meaning_id": "menutup",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "閉めます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-005",
+   "term": "<ruby>急<rt>いそ</rt></ruby>ぎますⅠ",
+   "reading": "いそぎます",
+   "kanji": "急ぎます",
+   "meaning_id": "buru-buru",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "急ぎます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-006",
+   "term": "<ruby>待<rt>ま</rt></ruby>ちますⅠ",
+   "reading": "まちます",
+   "kanji": "待ちます",
+   "meaning_id": "menunggu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "待ちます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-007",
+   "term": "<ruby>持<rt>も</rt></ruby>ちますⅠ",
+   "reading": "もちます",
+   "kanji": "持ちます",
+   "meaning_id": "membawa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "持ちます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-008",
+   "term": "<ruby>取<rt>と</rt></ruby>りますⅠ",
+   "reading": "とります",
+   "kanji": "取ります",
+   "meaning_id": "mengambil",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "取ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-009",
+   "term": "<ruby>手伝<rt>てつだ</rt></ruby>いますⅠ",
+   "reading": "てつだいます",
+   "kanji": "手伝います",
+   "meaning_id": "membantu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "手伝います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-010",
+   "term": "<ruby>呼<rt>よ</rt></ruby>びますⅠ",
+   "reading": "よびます",
+   "kanji": "呼びます",
+   "meaning_id": "memanggil",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "呼びます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-011",
+   "term": "<ruby>話<rt>はな</rt></ruby>しますⅠ",
+   "reading": "はなします",
+   "kanji": "話します",
+   "meaning_id": "berbicara",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "話します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-012",
+   "term": "<ruby>使<rt>つか</rt></ruby>いますⅠ",
+   "reading": "つかいます",
+   "kanji": "使います",
+   "meaning_id": "memakai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "使います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-013",
+   "term": "<ruby>止<rt>と</rt></ruby>めますⅡ",
+   "reading": "とめます",
+   "kanji": "止めます",
+   "meaning_id": "menghentikan, memarkir",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "止めます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-014",
+   "term": "<ruby>見<rt>み</rt></ruby>せますⅡ",
+   "reading": "みせます",
+   "kanji": "見せます",
+   "meaning_id": "memperlihatkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "見せます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-015",
+   "term": "<ruby>教<rt>おし</rt></ruby>えます [<ruby>住所<rt>じゅうしょ</rt></ruby>を～]",
+   "reading": "おしえますⅡ [じゅうしょを～]",
+   "kanji": "教えます [住所を～]",
+   "meaning_id": "memberitahukan [alamat]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "教えます [住所を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-016",
+   "term": "<ruby>座<rt>すわ</rt></ruby>りますⅠ",
+   "reading": "すわります",
+   "kanji": "座ります",
+   "meaning_id": "duduk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "座ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-017",
+   "term": "<ruby>立<rt>た</rt></ruby>ちますⅠ",
+   "reading": "たちますⅠ",
+   "kanji": "立ちます",
+   "meaning_id": "berdiri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "立ちます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-018",
+   "term": "<ruby>入<rt>はい</rt></ruby>ります [<ruby>喫茶店<rt>きっさてん</rt></ruby>に～]",
+   "reading": "はいりますⅠ [きっさてんに～]",
+   "kanji": "入ります [喫茶店に～]",
+   "meaning_id": "masuk [ke *coffee shop*]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "入ります [喫茶店に～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-019",
+   "term": "<ruby>出<rt>で</rt></ruby>ます [<ruby>喫茶店<rt>きっさてん</rt></ruby>を～]",
+   "reading": "でますⅡ [きっさてんを～]",
+   "kanji": "出ます [喫茶店を～]",
+   "meaning_id": "keluar [dari *coffee shop*]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "出ます [喫茶店を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-020",
+   "term": "<ruby>降<rt>ふ</rt></ruby>ります [<ruby>雨<rt>あめ</rt></ruby>が～]",
+   "reading": "ふりますⅠ [あめが～]",
+   "kanji": "降ります [雨が～]",
+   "meaning_id": "turun [hujan]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "降ります [雨が～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-021",
+   "term": "コピーしますⅢ",
+   "reading": "コピーします",
+   "kanji": "",
+   "meaning_id": "memfotokopi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "コピーしますⅢ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-022",
+   "term": "<ruby>電気<rt>でんき</rt></ruby>",
+   "reading": "でんき",
+   "kanji": "電気",
+   "meaning_id": "listrik, lampu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "電気",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-023",
+   "term": "エアコン",
+   "reading": "エアコン",
+   "kanji": "",
+   "meaning_id": "AC",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "エアコン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-024",
+   "term": "パスポート",
+   "reading": "パスポート",
+   "kanji": "",
+   "meaning_id": "paspor",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "パスポート",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-025",
+   "term": "<ruby>名前<rt>なまえ</rt></ruby>",
+   "reading": "なまえ",
+   "kanji": "名前",
+   "meaning_id": "nama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "名前",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-026",
+   "term": "<ruby>住所<rt>じゅうしょ</rt></ruby>",
+   "reading": "じゅうしょ",
+   "kanji": "住所",
+   "meaning_id": "alamat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "住所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-027",
+   "term": "<ruby>地図<rt>ちず</rt></ruby>",
+   "reading": "ちず",
+   "kanji": "地図",
+   "meaning_id": "peta",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "地図",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-028",
+   "term": "<ruby>塩<rt>しお</rt></ruby>",
+   "reading": "しお",
+   "kanji": "塩",
+   "meaning_id": "garam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "塩",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-029",
+   "term": "<ruby>砂糖<rt>さとう</rt></ruby>",
+   "reading": "さとう",
+   "kanji": "砂糖",
+   "meaning_id": "gula",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "砂糖",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-030",
+   "term": "<ruby>問題<rt>もんだい</rt></ruby>",
+   "reading": "もんだい",
+   "kanji": "問題",
+   "meaning_id": "masalah, soal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "問題",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-031",
+   "term": "<ruby>答<rt>こた</rt></ruby>え",
+   "reading": "こたえ",
+   "kanji": "答え",
+   "meaning_id": "jawaban",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "答え",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-032",
+   "term": "<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>",
+   "reading": "よみかた",
+   "kanji": "読み方",
+   "meaning_id": "cara membaca",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "読み方",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-033",
+   "term": "～<ruby>方<rt>かた</rt></ruby>",
+   "reading": "～かた",
+   "kanji": "～方",
+   "meaning_id": "cara ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "～方",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-034",
+   "term": "まっすぐ",
+   "reading": "まっすぐ",
+   "kanji": "",
+   "meaning_id": "lurus",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "まっすぐ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-035",
+   "term": "ゆっくり",
+   "reading": "ゆっくり",
+   "kanji": "",
+   "meaning_id": "pelan-pelan, istirahat dengan baik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "ゆっくり",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-036",
+   "term": "すぐ",
+   "reading": "すぐ",
+   "kanji": "",
+   "meaning_id": "segera, langsung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "すぐ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-037",
+   "term": "また",
+   "reading": "また",
+   "kanji": "",
+   "meaning_id": "lagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "また",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-038",
+   "term": "あとで",
+   "reading": "あとで",
+   "kanji": "",
+   "meaning_id": "nanti",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "あとで",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-039",
+   "term": "もう <ruby>少<rt>すこ</rt></ruby>し",
+   "reading": "もう すこし",
+   "kanji": "もう 少し",
+   "meaning_id": "sedikit lagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "もう 少し",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-040",
+   "term": "もう ～",
+   "reading": "もう ～",
+   "kanji": "",
+   "meaning_id": "～ lagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "もう ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-041",
+   "term": "さあ",
+   "reading": "さあ",
+   "kanji": "",
+   "meaning_id": "mari (digunakan ketika mengajak atau menyuruh sesuatu kepada lawan bicara)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 58,
+   "src_term": "さあ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-042",
+   "term": "あれ？",
+   "reading": "あれ？",
+   "kanji": "",
+   "meaning_id": "Ah? (digunakan ketika heran atau merasa aneh)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 59,
+   "src_term": "あれ？",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-043",
+   "term": "<ruby>信号<rt>しんごう</rt></ruby>を <ruby>右<rt>みぎ</rt></ruby>へ <ruby>曲<rt>ま</rt></ruby>がって ください。",
+   "reading": "しんごうを みぎへ まがって ください。",
+   "kanji": "",
+   "meaning_id": "Tolong belok ke kanan di lampu lalu lintas.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 65,
+   "src_term": "信号を 右へ 曲がって ください。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-044",
+   "term": "これで お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "reading": "これで おねがいします。",
+   "kanji": "",
+   "meaning_id": "Minta dengan ini.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 66,
+   "src_term": "これで お願いします。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-045",
+   "term": "お<ruby>釣<rt>つ</rt></ruby>り",
+   "reading": "おつり",
+   "kanji": "",
+   "meaning_id": "uang kembalian",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 67,
+   "src_term": "お釣り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-046",
+   "term": "みどり<ruby>町<rt>ちょう</rt></ruby>",
+   "reading": "みどりちょう",
+   "kanji": "",
+   "meaning_id": "kota fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "みどり町",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-047",
+   "term": "<ruby>切符<rt>きっぷ</rt></ruby><ruby>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby>",
+   "reading": "きっぷうりば",
+   "kanji": "",
+   "meaning_id": "loket penjualan karcis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 135,
+   "src_term": "切符売り場",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-048",
+   "term": "<ruby>自動券売機<rt>じどうけんばいき</rt></ruby>",
+   "reading": "じどうけんばいき",
+   "kanji": "",
+   "meaning_id": "mesin karcis otomatis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 136,
+   "src_term": "自動券売機",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-049",
+   "term": "<ruby>精算機<rt>せいさんき</rt></ruby>",
+   "reading": "せいさんき",
+   "kanji": "",
+   "meaning_id": "alat penghitung otomatis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 137,
+   "src_term": "精算機",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-050",
+   "term": "<ruby>改札口<rt>かいさつぐち</rt></ruby>",
+   "reading": "かいさつぐち",
+   "kanji": "",
+   "meaning_id": "pintu pemeriksaan karcis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 138,
+   "src_term": "改札口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-051",
+   "term": "<ruby>出口<rt>でぐち</rt></ruby>",
+   "reading": "でぐち",
+   "kanji": "",
+   "meaning_id": "pintu keluar",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 139,
+   "src_term": "出口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-052",
+   "term": "<ruby>入口<rt>いりぐち</rt></ruby>",
+   "reading": "いりぐち",
+   "kanji": "",
+   "meaning_id": "pintu masuk",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 140,
+   "src_term": "入口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-053",
+   "term": "<ruby>東口<rt>ひがしぐち</rt></ruby>",
+   "reading": "ひがしぐち",
+   "kanji": "",
+   "meaning_id": "pintu Timur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 141,
+   "src_term": "東口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-054",
+   "term": "<ruby>西口<rt>にしぐち</rt></ruby>",
+   "reading": "にしぐち",
+   "kanji": "",
+   "meaning_id": "pintu Barat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 142,
+   "src_term": "西口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-055",
+   "term": "<ruby>南口<rt>みなみぐち</rt></ruby>",
+   "reading": "みなみぐち",
+   "kanji": "",
+   "meaning_id": "pintu Selatan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 143,
+   "src_term": "南口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-056",
+   "term": "<ruby>北口<rt>きたぐち</rt></ruby>",
+   "reading": "きたぐち",
+   "kanji": "",
+   "meaning_id": "pintu Utara",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 144,
+   "src_term": "北口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-057",
+   "term": "<ruby>中央口<rt>ちゅうおうぐち</rt></ruby>",
+   "reading": "ちゅうおうぐち",
+   "kanji": "",
+   "meaning_id": "pintu Tengah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 145,
+   "src_term": "中央口",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-058",
+   "term": "[プラット]ホーム",
+   "reading": "[プラット]ホーム",
+   "kanji": "",
+   "meaning_id": "peron",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 146,
+   "src_term": "[プラット]ホーム",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-059",
+   "term": "<ruby>売店<rt>ばいてん</rt></ruby>",
+   "reading": "ばいてん",
+   "kanji": "",
+   "meaning_id": "kios, kedai",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 147,
+   "src_term": "売店",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-060",
+   "term": "コインロッカー",
+   "reading": "コインロッカー",
+   "kanji": "",
+   "meaning_id": "loker",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 148,
+   "src_term": "コインロッカー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-061",
+   "term": "タクシー<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>",
+   "reading": "タクシーのりば",
+   "kanji": "",
+   "meaning_id": "tempat naik taksi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 149,
+   "src_term": "タクシー乗り場",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-062",
+   "term": "バスターミナル",
+   "reading": "バスターミナル",
+   "kanji": "",
+   "meaning_id": "terminal bis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 150,
+   "src_term": "バスターミナル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-063",
+   "term": "バス<ruby>停<rt>てい</rt></ruby>",
+   "reading": "バスてい",
+   "kanji": "",
+   "meaning_id": "halte bis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 151,
+   "src_term": "バス停",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-064",
+   "term": "<ruby>特急<rt>とっきゅう</rt></ruby>",
+   "reading": "とっきゅう",
+   "kanji": "",
+   "meaning_id": "kereta api super cepat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 152,
+   "src_term": "特急",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-065",
+   "term": "<ruby>急行<rt>きゅうこう</rt></ruby>",
+   "reading": "きゅうこう",
+   "kanji": "",
+   "meaning_id": "kereta api cepat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 153,
+   "src_term": "急行",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-066",
+   "term": "<ruby>快速<rt>かいそく</rt></ruby>",
+   "reading": "かいそく",
+   "kanji": "",
+   "meaning_id": "kereta api cepat yang melewati pinggiran kota",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 154,
+   "src_term": "快速",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-067",
+   "term": "<ruby>準急<rt>じゅんきゅう</rt></ruby>",
+   "reading": "じゅんきゅう",
+   "kanji": "",
+   "meaning_id": "kereta semi cepat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 155,
+   "src_term": "準急",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-068",
+   "term": "<ruby>普通<rt>ふつう</rt></ruby>",
+   "reading": "ふつう",
+   "kanji": "",
+   "meaning_id": "kereta api biasa",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 156,
+   "src_term": "普通",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-069",
+   "term": "<ruby>時刻表<rt>じこくひょう</rt></ruby>",
+   "reading": "じこくひょう",
+   "kanji": "",
+   "meaning_id": "jadwal keberangkatan kereta api, bis, dll",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 157,
+   "src_term": "時刻表",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-070",
+   "term": "～<ruby>発<rt>はつ</rt></ruby>",
+   "reading": "～はつ",
+   "kanji": "",
+   "meaning_id": "berangkat dari ～, berangkat pukul ～",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 158,
+   "src_term": "～発",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-071",
+   "term": "～<ruby>着<rt>ちゃく</rt></ruby>",
+   "reading": "～ちゃく",
+   "kanji": "",
+   "meaning_id": "tiba di ～, tiba pukul ～",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 159,
+   "src_term": "～着",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-072",
+   "term": "[<ruby>東京<rt>とうきょう</rt></ruby>]<ruby>行<rt>ゆ</rt></ruby>き",
+   "reading": "[とうきょう]ゆき",
+   "kanji": "",
+   "meaning_id": "berangkat ke, tujuan [Tokyo]",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 160,
+   "src_term": "[東京]行き",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-073",
+   "term": "<ruby>定期券<rt>ていきけん</rt></ruby>",
+   "reading": "ていきけん",
+   "kanji": "",
+   "meaning_id": "kartu langganan berjangka",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 161,
+   "src_term": "定期券",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-074",
+   "term": "<ruby>回数券<rt>かいすうけん</rt></ruby>",
+   "reading": "かいすうけん",
+   "kanji": "",
+   "meaning_id": "karcis kupon",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 162,
+   "src_term": "回数券",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-075",
+   "term": "<ruby>片道<rt>かたみち</rt></ruby>",
+   "reading": "かたみち",
+   "kanji": "",
+   "meaning_id": "sekali jalan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 163,
+   "src_term": "片道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L14-076",
+   "term": "<ruby>往復<rt>おうふく</rt></ruby>",
+   "reading": "おうふく",
+   "kanji": "",
+   "meaning_id": "pulang pergi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "駅 — Stasiun",
+   "src_line": 164,
+   "src_term": "往復",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 14,
+   "num": 1,
+   "title_md": "Kelompok Kata Kerja",
+   "title_html": "Kelompok Kata Kerja",
+   "title_reading": "Kelompok Kata Kerja",
+   "title_plain": "Kelompok Kata Kerja",
+   "src_line": 173,
+   "body": [
+    {
+     "text": "Kata Kerja bahasa Jepang mengalami perubahan bentuk, kemudian dapat dibuat berbagai maksud kalimat dengan dibubuhkan kata-kata yang mengikutinya pada bentuk konjugasi. Kata Kerja terbagi dalam tiga kelompok sesuai dengan cara konjugasi.",
+     "line": 174
+    },
+    {
+     "text": "1) Kata Kerja Kelompok Ⅰ",
+     "line": 176
+    },
+    {
+     "text": "Kelompok ini, bunyi terakhir bentuk ます berakhir dengan bunyi pada kolom い. Contoh: かきます menulis, menggambar　のみます minum",
+     "line": 178
+    },
+    {
+     "text": "2) Kata Kerja Kelompok Ⅱ",
+     "line": 181
+    },
+    {
+     "text": "Hampir semua kata yang tergolong ke dalam kelompok ini, bunyi terakhir bentuk ます berakhir dengan bunyi pada kolom え, tetapi terdapat pula sebagiannya berakhir dengan bunyi pada kolom い. Contoh: たべます makan　みせます memperlihatkan　みます melihat, menonton",
+     "line": 183
+    },
+    {
+     "text": "3) Kata Kerja Kelompok Ⅲ",
+     "line": 186
+    },
+    {
+     "text": "Kelompok ini します dan Kata Benda yang menunjukkan aksi + します, serta きます.",
+     "line": 188
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 2,
+   "title_md": "Kata Kerja Bentuk て",
+   "title_html": "Kata Kerja Bentuk て",
+   "title_reading": "Kata Kerja Bentuk て",
+   "title_plain": "Kata Kerja Bentuk て",
+   "src_line": 191,
+   "body": [
+    {
+     "text": "Bentuk konjugasi yang berakhir dengan て atau で disebut bentuk て. Cara membuat bentuk て dari bentuk ます tergantung pada kelompok Kata Kerja, dan hasilnya sebagai berikut: (Lihat bagian Latihan A1 pada Pel.14 Buku Induk)",
+     "line": 192
+    },
+    {
+     "text": "1) Kata Kerja Kelompok Ⅰ",
+     "line": 194
+    },
+    {
+     "text": "(1) Jika bunyi terakhir bentuk ます yang い, ち, り, maka い, ち, dan り perlu diganti dengan って. Contoh: かいます → かって membeli まちます → まって menunggu　かえります → かえって pulang",
+     "line": 196
+    },
+    {
+     "text": "(2) Jika bunyi terakhir bentuk ます yang み, び, に, maka み, び, dan に perlu diganti dengan んで. Contoh: のみます → のんで minum よびます → よんで memanggil　しにます → しんで meninggal",
+     "line": 200
+    },
+    {
+     "text": "(3) Jika bunyi terakhir bentuk ます yang き dan ぎ, maka masing-masing perlu diganti dengan いて dan いで. Contoh: かきます → かいて menulis, menggambar いそぎます → いそいで buru-buru",
+     "line": 204
+    },
+    {
+     "text": "Dengan catatan いきます adalah pengecualian, karena itu berubah menjadi いって.",
+     "line": 208
+    },
+    {
+     "text": "(4) Jika bunyi terakhir bentuk ます yang し, dibubuhkan て pada bentuk ます. Contoh: かします → かして meminjamkan",
+     "line": 210
+    },
+    {
+     "text": "2) Kata Kerja Kelompok Ⅱ",
+     "line": 213
+    },
+    {
+     "text": "Bubuhkan て pada bentuk ます. Contoh: たべます → たべて makan みせます → みせて memperlihatkan　みます → みて melihat, menonton",
+     "line": 215
+    },
+    {
+     "text": "3) Kata Kerja Kelompok Ⅲ",
+     "line": 219
+    },
+    {
+     "text": "Bubuhkan て pada bentuk ます. Contoh: きます → きて datang します → して melakukan　さんぽします → さんぽして berjalan-jalan",
+     "line": 221
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 3,
+   "title_md": "Kata Kerja Bentuk て ください — Tolong......",
+   "title_html": "Kata Kerja Bentuk て ください — Tolong......",
+   "title_reading": "Kata Kerja Bentuk て ください — Tolong......",
+   "title_plain": "Kata Kerja Bentuk て ください — Tolong......",
+   "src_line": 226,
+   "body": [
+    {
+     "text": "Pola kalimat ini dipakai untuk memerintah, meminta, dan menawarkan sesuatu kepada lawan bicara. Dengan catatan bahwa, pada umumnya dipakai bersama dengan すみませんが seperti contoh ① di bawah ini, sebab sebagai maksud permintaan dianggap kurang halus.",
+     "line": 227
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "すみませんが、この 漢字(かんじ)の 読(よ)み方(かた)を 教(おし)えて ください。",
+     "lines": [
+      "すみませんが、この 漢字(かんじ)の 読(よ)み方(かた)を 教(おし)えて ください。",
+      "Permisi, tolong ajarkan cara membaca *Kanji* ini. (permintaan)"
+     ],
+     "line": 229,
+     "rest": [
+      "Permisi, tolong ajarkan cara membaca *Kanji* ini. (permintaan)"
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "ボールペンで 名前(なまえ)を 書(か)いて ください。",
+     "lines": [
+      "ボールペンで 名前(なまえ)を 書(か)いて ください。",
+      "Tolong tuliskan nama dengan bolpoin. (perintah)"
+     ],
+     "line": 232,
+     "rest": [
+      "Tolong tuliskan nama dengan bolpoin. (perintah)"
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "どうぞ たくさん 食(た)べて ください。",
+     "lines": [
+      "どうぞ たくさん 食(た)べて ください。",
+      "Silakan makan banyak. (ajakan)"
+     ],
+     "line": 235,
+     "rest": [
+      "Silakan makan banyak. (ajakan)"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 4,
+   "title_md": "Kata Kerja Bentuk て います",
+   "title_html": "Kata Kerja Bentuk て います",
+   "title_reading": "Kata Kerja Bentuk て います",
+   "title_plain": "Kata Kerja Bentuk て います",
+   "src_line": 239,
+   "body": [
+    {
+     "text": "Pola kalimat ini menunjukkan suatu aksi yang sedang berlangsung.",
+     "line": 240
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "ミラーさんは 今(いま) 電話(でんわ)を かけて います。",
+     "lines": [
+      "ミラーさんは 今(いま) 電話(でんわ)を かけて います。",
+      "Sdr. Miller sedang menelepon."
+     ],
+     "line": 242,
+     "rest": [
+      "Sdr. Miller sedang menelepon."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "今(いま) 雨(あめ)が 降(ふ)って いますか。",
+     "lines": [
+      "今(いま) 雨(あめ)が 降(ふ)って いますか。",
+      "Sekarang hujan turun?",
+      "……はい、降(ふ)って います。",
+      "……Ya, hujan turun.",
+      "……いいえ、降(ふ)って いません。",
+      "……Tidak, tidak turun hujan."
+     ],
+     "line": 245,
+     "rest": [
+      "Sekarang hujan turun?",
+      "……はい、降(ふ)って います。",
+      "……Ya, hujan turun.",
+      "……いいえ、降(ふ)って いません。",
+      "……Tidak, tidak turun hujan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 5,
+   "title_md": "Kata Kerja (Bentuk ます) ましょうか — Bagaimana kalau......?",
+   "title_html": "Kata Kerja (Bentuk ます) ましょうか — Bagaimana kalau......?",
+   "title_reading": "Kata Kerja (Bentuk ます) ましょうか — Bagaimana kalau......?",
+   "title_plain": "Kata Kerja (Bentuk ます) ましょうか — Bagaimana kalau......?",
+   "src_line": 253,
+   "body": [
+    {
+     "text": "Ini adalah ekspresi dari si pembicara menawarkan untuk melakukan sesuatu untuk lawan bicara.",
+     "line": 254
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑥",
+     "jp_md": "あしたも 来(き)ましょうか。",
+     "lines": [
+      "あしたも 来(き)ましょうか。",
+      "Bagaimana kalau saya besok juga datang?",
+      "……ええ、10時(じ)に 来(き)て ください。",
+      "……Ya, tolong datang pada pukul sepuluh."
+     ],
+     "line": 256,
+     "rest": [
+      "Bagaimana kalau saya besok juga datang?",
+      "……ええ、10時(じ)に 来(き)て ください。",
+      "……Ya, tolong datang pada pukul sepuluh."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "傘(かさ)を 貸(か)しましょうか。",
+     "lines": [
+      "傘(かさ)を 貸(か)しましょうか。",
+      "Bagaimana kalau saya pinjamkan payung?",
+      "……すみません。お願(ねが)いします。",
+      "……Terima kasih. Tolong pinjamkan."
+     ],
+     "line": 261,
+     "rest": [
+      "Bagaimana kalau saya pinjamkan payung?",
+      "……すみません。お願(ねが)いします。",
+      "……Terima kasih. Tolong pinjamkan."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "荷物(にもつ)を 持(も)ちましょうか。",
+     "lines": [
+      "荷物(にもつ)を 持(も)ちましょうか。",
+      "Bagaimana kalau saya membawa barang?",
+      "……いいえ、けっこうです。",
+      "……Tidak, terima kasih."
+     ],
+     "line": 266,
+     "rest": [
+      "Bagaimana kalau saya membawa barang?",
+      "……いいえ、けっこうです。",
+      "……Tidak, terima kasih."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 6,
+   "title_md": "Kata Benda が Kata Kerja",
+   "title_html": "Kata Benda が Kata Kerja",
+   "title_reading": "Kata Benda が Kata Kerja",
+   "title_plain": "Kata Benda が Kata Kerja",
+   "src_line": 272,
+   "body": [
+    {
+     "text": "Jika menyatakan suatu kejadian alam yang dirasakan dengan panca indera (mata, telinga dan lain-lain), atau menyampaikan peristiwa secara objektivitas, partikel が dipakai untuk subjek.",
+     "line": 273
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑨",
+     "jp_md": "雨(あめ)が 降(ふ)って います。",
+     "lines": [
+      "雨(あめ)が 降(ふ)って います。",
+      "Hujan turun."
+     ],
+     "line": 275,
+     "rest": [
+      "Hujan turun."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "ミラーさんが いませんね。",
+     "lines": [
+      "ミラーさんが いませんね。",
+      "Sdr. Miller tidak ada ya."
+     ],
+     "line": 278,
+     "rest": [
+      "Sdr. Miller tidak ada ya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 14,
+   "num": 7,
+   "title_md": "すみませんが",
+   "title_html": "すみませんが",
+   "title_reading": "すみませんが",
+   "title_plain": "すみませんが",
+   "src_line": 282,
+   "body": [
+    {
+     "text": "Jika が yang dipakai sebagai ekspresi awal pembicaraan seperti すみませんが atau しつれいですが, が tidak berarti paradoks melainkan dipakai sebagai pendahuluan.",
+     "line": 283
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑪",
+     "jp_md": "すみませんが、塩(しお)を 取(と)って ください。",
+     "lines": [
+      "すみませんが、塩(しお)を 取(と)って ください。",
+      "Maaf, tolong ambilkan garam."
+     ],
+     "line": 285,
+     "rest": [
+      "Maaf, tolong ambilkan garam."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "失礼(しつれい)ですが、お名前(なまえ)は？",
+     "lines": [
+      "失礼(しつれい)ですが、お名前(なまえ)は？",
+      "Maaf, siapa namanya?"
+     ],
+     "line": 288,
+     "rest": [
+      "Maaf, siapa namanya?"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

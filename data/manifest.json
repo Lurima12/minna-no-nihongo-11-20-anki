@@ -1,0 +1,493 @@
+{
+ "root_deck": "Minna no Nihongo I (Pelajaran 11 - 20)",
+ "notes_total": 1266,
+ "cards_total": 1839,
+ "counts_by_kind": {
+  "vocab": 586,
+  "latihan_kosakata": 504,
+  "pola": 52,
+  "latihan_grammar": 44,
+  "jlpt": 80
+ },
+ "models": {
+  "kosakata": {
+   "id": 4711285010418102244,
+   "name": "Minna Kosakata (2 arah)"
+  },
+  "kosakata1": {
+   "id": 4861799386589525789,
+   "name": "Minna Kosakata (JP → ID)"
+  },
+  "pola": {
+   "id": 3416406319918648030,
+   "name": "Minna Grammar — Pola"
+  },
+  "jlpt": {
+   "id": 2420553179359398678,
+   "name": "Minna JLPT Simulasi"
+  },
+  "latihan": {
+   "id": 7146847455165685664,
+   "name": "Minna Latihan (Type-in)"
+  }
+ },
+ "deck_ids": {
+  "Minna no Nihongo I (Pelajaran 11 - 20)": 8654095191762826750,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11": 1174843365580428789,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Kosakata": 7890486561114847165,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Grammar": 1960131599821605204,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan": 1201802480100575410,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpo": 6795245897795699824,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Kotoba": 649574485318789337,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Simulasi JLPT": 566743305985861783,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12": 7425888874492690819,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Kosakata": 7071412143393953719,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Grammar": 2922917888519472019,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan": 4500996661371445051,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo": 4120912515398663712,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Kotoba": 7818710461448103416,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Simulasi JLPT": 5122835232301257667,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13": 8335737310918597659,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Kosakata": 584020749519626545,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Grammar": 1121711500680153648,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan": 2082153024804257839,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo": 1954470220695774603,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Kotoba": 4362854038125687546,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Simulasi JLPT": 3789117827088145095,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14": 2193160999356203561,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Kosakata": 5481414492784784720,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Grammar": 1622401315186697366,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan": 2565645323720989591,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo": 6974938734341141963,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Kotoba": 7380637058998801693,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Simulasi JLPT": 4764146782372508395,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15": 1742414848417476082,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Kosakata": 4266867238159302855,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Grammar": 2790526079077425944,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan": 771232798667276329,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo": 6634572241043485651,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Kotoba": 2613541920833448283,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Simulasi JLPT": 6640070911213698119,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16": 8288050138351028773,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Kosakata": 2263493485650103033,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Grammar": 8421052423031112723,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan": 7888014372435439253,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo": 3810305328816995916,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Kotoba": 2186539801755761680,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Simulasi JLPT": 2771037906523140064,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17": 54953762706653411,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Kosakata": 5598089373862156193,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Grammar": 1195050126372874739,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan": 3393531445101870648,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo": 7957254279656527603,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Kotoba": 816163621744852708,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Simulasi JLPT": 532174653144714727,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18": 8617259755749066704,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Kosakata": 4771162478706217301,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Grammar": 937726514341935717,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan": 1808610399782653722,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo": 1327664476536812284,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Kotoba": 4629447806739224399,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Simulasi JLPT": 2942511102897067372,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19": 8649549714517333173,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Kosakata": 8847740718922187013,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Grammar": 5057093052504726792,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan": 1525657308377978356,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpo": 1327021104221808146,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Kotoba": 7226971582237501487,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Simulasi JLPT": 3459305415767270213,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20": 6485321143225182289,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Kosakata": 6183994103363565971,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Grammar": 2903024236993791419,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Latihan": 6263941954722301281,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Latihan::Bunpo": 3341735726136663372,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Latihan::Kotoba": 5676980755737061259,
+  "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Simulasi JLPT": 1532600951484203814
+ },
+ "apkg": "export/minna-11-20.apkg",
+ "apkg_sha256": "6be7abc3f0c5ebdbc887f732dd810d53b2759e86b39a72a1ddd93fba4b59bc97",
+ "csv": [
+  {
+   "file": "csv/kosakata_all.csv",
+   "rows": 586
+  },
+  {
+   "file": "csv/kosakata_L11.csv",
+   "rows": 94
+  },
+  {
+   "file": "csv/kosakata_L12.csv",
+   "rows": 63
+  },
+  {
+   "file": "csv/kosakata_L13.csv",
+   "rows": 67
+  },
+  {
+   "file": "csv/kosakata_L14.csv",
+   "rows": 76
+  },
+  {
+   "file": "csv/kosakata_L15.csv",
+   "rows": 50
+  },
+  {
+   "file": "csv/kosakata_L16.csv",
+   "rows": 64
+  },
+  {
+   "file": "csv/kosakata_L17.csv",
+   "rows": 59
+  },
+  {
+   "file": "csv/kosakata_L18.csv",
+   "rows": 50
+  },
+  {
+   "file": "csv/kosakata_L19.csv",
+   "rows": 41
+  },
+  {
+   "file": "csv/kosakata_L20.csv",
+   "rows": 22
+  },
+  {
+   "file": "csv/pola_all.csv",
+   "rows": 52
+  },
+  {
+   "file": "csv/pola_L11.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/pola_L12.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L13.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/pola_L14.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/pola_L15.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/pola_L16.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L17.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L18.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L19.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/pola_L20.csv",
+   "rows": 3
+  },
+  {
+   "file": "csv/jlpt_all.csv",
+   "rows": 80
+  },
+  {
+   "file": "csv/jlpt_L11.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L12.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L13.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L14.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L15.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L16.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L17.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L18.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L19.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/jlpt_L20.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/latihan_kosakata_all.csv",
+   "rows": 504
+  },
+  {
+   "file": "csv/latihan_kosakata_L11.csv",
+   "rows": 78
+  },
+  {
+   "file": "csv/latihan_kosakata_L12.csv",
+   "rows": 45
+  },
+  {
+   "file": "csv/latihan_kosakata_L13.csv",
+   "rows": 61
+  },
+  {
+   "file": "csv/latihan_kosakata_L14.csv",
+   "rows": 65
+  },
+  {
+   "file": "csv/latihan_kosakata_L15.csv",
+   "rows": 48
+  },
+  {
+   "file": "csv/latihan_kosakata_L16.csv",
+   "rows": 53
+  },
+  {
+   "file": "csv/latihan_kosakata_L17.csv",
+   "rows": 48
+  },
+  {
+   "file": "csv/latihan_kosakata_L18.csv",
+   "rows": 49
+  },
+  {
+   "file": "csv/latihan_kosakata_L19.csv",
+   "rows": 38
+  },
+  {
+   "file": "csv/latihan_kosakata_L20.csv",
+   "rows": 19
+  },
+  {
+   "file": "csv/latihan_grammar_all.csv",
+   "rows": 44
+  },
+  {
+   "file": "csv/latihan_grammar_L11.csv",
+   "rows": 3
+  },
+  {
+   "file": "csv/latihan_grammar_L12.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/latihan_grammar_L13.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/latihan_grammar_L14.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/latihan_grammar_L15.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/latihan_grammar_L16.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/latihan_grammar_L17.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/latihan_grammar_L18.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/latihan_grammar_L19.csv",
+   "rows": 3
+  },
+  {
+   "file": "csv/latihan_grammar_L20.csv",
+   "rows": 1
+  }
+ ],
+ "lessons": {
+  "11": {
+   "vocab": 94,
+   "vocab_two_way": 94,
+   "vocab_one_way": 0,
+   "pola": 4,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 78,
+   "latihan_grammar": 3,
+   "cards": 281,
+   "source_vocab_rows": 94,
+   "source_grammar_sections": 4
+  },
+  "12": {
+   "vocab": 63,
+   "vocab_two_way": 52,
+   "vocab_one_way": 11,
+   "pola": 6,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 45,
+   "latihan_grammar": 6,
+   "cards": 180,
+   "source_vocab_rows": 63,
+   "source_grammar_sections": 6
+  },
+  "13": {
+   "vocab": 67,
+   "vocab_two_way": 67,
+   "vocab_one_way": 0,
+   "pola": 5,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 61,
+   "latihan_grammar": 5,
+   "cards": 213,
+   "source_vocab_rows": 67,
+   "source_grammar_sections": 5
+  },
+  "14": {
+   "vocab": 76,
+   "vocab_two_way": 76,
+   "vocab_one_way": 0,
+   "pola": 7,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 65,
+   "latihan_grammar": 5,
+   "cards": 237,
+   "source_vocab_rows": 76,
+   "source_grammar_sections": 7
+  },
+  "15": {
+   "vocab": 50,
+   "vocab_two_way": 50,
+   "vocab_one_way": 0,
+   "pola": 5,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 48,
+   "latihan_grammar": 5,
+   "cards": 166,
+   "source_vocab_rows": 50,
+   "source_grammar_sections": 5
+  },
+  "16": {
+   "vocab": 64,
+   "vocab_two_way": 64,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 53,
+   "latihan_grammar": 6,
+   "cards": 201,
+   "source_vocab_rows": 64,
+   "source_grammar_sections": 6
+  },
+  "17": {
+   "vocab": 59,
+   "vocab_two_way": 58,
+   "vocab_one_way": 1,
+   "pola": 6,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 48,
+   "latihan_grammar": 5,
+   "cards": 184,
+   "source_vocab_rows": 59,
+   "source_grammar_sections": 6
+  },
+  "18": {
+   "vocab": 50,
+   "vocab_two_way": 50,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 49,
+   "latihan_grammar": 5,
+   "cards": 168,
+   "source_vocab_rows": 50,
+   "source_grammar_sections": 6
+  },
+  "19": {
+   "vocab": 41,
+   "vocab_two_way": 40,
+   "vocab_one_way": 1,
+   "pola": 4,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 38,
+   "latihan_grammar": 3,
+   "cards": 134,
+   "source_vocab_rows": 41,
+   "source_grammar_sections": 4
+  },
+  "20": {
+   "vocab": 22,
+   "vocab_two_way": 22,
+   "vocab_one_way": 0,
+   "pola": 3,
+   "jlpt": 8,
+   "jlpt_bunpou1": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
+   "latihan_kosakata": 19,
+   "latihan_grammar": 1,
+   "cards": 75,
+   "source_vocab_rows": 22,
+   "source_grammar_sections": 3
+  }
+ }
+}

@@ -1,0 +1,1298 @@
+{
+ "lesson": 12,
+ "header": "<p align=\"right\"><sub>Hal. cetak 76-81 · Hal. PDF 98-103</sub></p>",
+ "vocab": [
+  {
+   "id": "L12-001",
+   "term": "<ruby>簡単<rt>かんたん</rt></ruby>[な]",
+   "reading": "かんたん[な]",
+   "kanji": "簡単[な]",
+   "meaning_id": "mudah, gampang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "簡単[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-002",
+   "term": "<ruby>近<rt>ちか</rt></ruby>い",
+   "reading": "ちかい",
+   "kanji": "近い",
+   "meaning_id": "dekat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "近い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-003",
+   "term": "<ruby>遠<rt>とお</rt></ruby>い",
+   "reading": "とおい",
+   "kanji": "遠い",
+   "meaning_id": "jauh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "遠い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-004",
+   "term": "<ruby>速<rt>はや</rt></ruby>い、<ruby>早<rt>はや</rt></ruby>い",
+   "reading": "はやい",
+   "kanji": "速い、早い",
+   "meaning_id": "cepat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "速い、早い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-005",
+   "term": "<ruby>遅<rt>おそ</rt></ruby>い",
+   "reading": "おそい",
+   "kanji": "遅い",
+   "meaning_id": "lambat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "遅い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-006",
+   "term": "<ruby>多<rt>おお</rt></ruby>い [<ruby>人<rt>ひと</rt></ruby>が～]",
+   "reading": "おおい [ひとが～]",
+   "kanji": "多い [人が～]",
+   "meaning_id": "banyak [orang]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "多い [人が～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-007",
+   "term": "<ruby>少<rt>すく</rt></ruby>ない [<ruby>人<rt>ひと</rt></ruby>が～]",
+   "reading": "すくない [ひとが～]",
+   "kanji": "少ない [人が～]",
+   "meaning_id": "sedikit [orang]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "少ない [人が～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-008",
+   "term": "<ruby>暖<rt>あたた</rt></ruby>かい、<ruby>温<rt>あたた</rt></ruby>かい",
+   "reading": "あたたかい",
+   "kanji": "暖かい、温かい",
+   "meaning_id": "hangat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "暖かい、温かい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-009",
+   "term": "<ruby>涼<rt>すず</rt></ruby>しい",
+   "reading": "すずしい",
+   "kanji": "涼しい",
+   "meaning_id": "sejuk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "涼しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-010",
+   "term": "<ruby>甘<rt>あま</rt></ruby>い",
+   "reading": "あまい",
+   "kanji": "甘い",
+   "meaning_id": "manis",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "甘い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-011",
+   "term": "<ruby>辛<rt>から</rt></ruby>い",
+   "reading": "からい",
+   "kanji": "辛い",
+   "meaning_id": "pedas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "辛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-012",
+   "term": "<ruby>重<rt>おも</rt></ruby>い",
+   "reading": "おもい",
+   "kanji": "重い",
+   "meaning_id": "berat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "重い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-013",
+   "term": "<ruby>軽<rt>かる</rt></ruby>い",
+   "reading": "かるい",
+   "kanji": "軽い",
+   "meaning_id": "ringan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "軽い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-014",
+   "term": "いい [コーヒーが～]",
+   "reading": "いい [コーヒーが～]",
+   "kanji": "",
+   "meaning_id": "lebih baik [kopi]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "いい [コーヒーが～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-015",
+   "term": "<ruby>季節<rt>きせつ</rt></ruby>",
+   "reading": "きせつ",
+   "kanji": "季節",
+   "meaning_id": "musim",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "季節",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-016",
+   "term": "<ruby>春<rt>はる</rt></ruby>",
+   "reading": "はる",
+   "kanji": "春",
+   "meaning_id": "musim semi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "春",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-017",
+   "term": "<ruby>夏<rt>なつ</rt></ruby>",
+   "reading": "なつ",
+   "kanji": "夏",
+   "meaning_id": "musim panas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "夏",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-018",
+   "term": "<ruby>秋<rt>あき</rt></ruby>",
+   "reading": "あき",
+   "kanji": "秋",
+   "meaning_id": "musim gugur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "秋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-019",
+   "term": "<ruby>冬<rt>ふゆ</rt></ruby>",
+   "reading": "ふゆ",
+   "kanji": "冬",
+   "meaning_id": "musim dingin",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "冬",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-020",
+   "term": "<ruby>天気<rt>てんき</rt></ruby>",
+   "reading": "てんき",
+   "kanji": "天気",
+   "meaning_id": "cuaca",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "天気",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-021",
+   "term": "<ruby>雨<rt>あめ</rt></ruby>",
+   "reading": "あめ",
+   "kanji": "雨",
+   "meaning_id": "hujan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "雨",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-022",
+   "term": "<ruby>雪<rt>ゆき</rt></ruby>",
+   "reading": "ゆき",
+   "kanji": "雪",
+   "meaning_id": "salju",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "雪",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-023",
+   "term": "<ruby>曇<rt>くも</rt></ruby>り",
+   "reading": "くもり",
+   "kanji": "曇り",
+   "meaning_id": "mendung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "曇り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-024",
+   "term": "ホテル",
+   "reading": "ホテル",
+   "kanji": "",
+   "meaning_id": "hotel",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "ホテル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-025",
+   "term": "<ruby>空港<rt>くうこう</rt></ruby>",
+   "reading": "くうこう",
+   "kanji": "空港",
+   "meaning_id": "bandara",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "空港",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-026",
+   "term": "<ruby>海<rt>うみ</rt></ruby>",
+   "reading": "うみ",
+   "kanji": "海",
+   "meaning_id": "laut",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "海",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-027",
+   "term": "<ruby>世界<rt>せかい</rt></ruby>",
+   "reading": "せかい",
+   "kanji": "世界",
+   "meaning_id": "dunia",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "世界",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-028",
+   "term": "パーティー",
+   "reading": "パーティー",
+   "kanji": "",
+   "meaning_id": "pesta (～を します: berpesta)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "パーティー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-029",
+   "term": "[お]<ruby>祭<rt>まつ</rt></ruby>り",
+   "reading": "[お]まつり",
+   "kanji": "[お]祭り",
+   "meaning_id": "perayaan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "[お]祭り",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-030",
+   "term": "すき<ruby>焼<rt>や</rt></ruby>き",
+   "reading": "すきやき",
+   "kanji": "すき焼き",
+   "meaning_id": "*Sukiyaki* (masakan yang dimasak daging sapi dan sayur dalam panci)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "すき焼き",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-031",
+   "term": "<ruby>刺身<rt>さしみ</rt></ruby>",
+   "reading": "さしみ",
+   "kanji": "刺身",
+   "meaning_id": "*Sashimi* (ikan mentah yang dipotong tipis)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "刺身",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-032",
+   "term": "[お]すし",
+   "reading": "[お]すし",
+   "kanji": "",
+   "meaning_id": "*Sushi* (nasi dicampur cuka yang di atasnya diberi ikan mentah)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "[お]すし",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-033",
+   "term": "てんぷら",
+   "reading": "てんぷら",
+   "kanji": "",
+   "meaning_id": "*Tempura* (gorengan sari laut dan sayur yang dipakai tepung terigu)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "てんぷら",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-034",
+   "term": "<ruby>豚肉<rt>ぶたにく</rt></ruby>",
+   "reading": "ぶたにく",
+   "kanji": "豚肉",
+   "meaning_id": "daging babi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "豚肉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-035",
+   "term": "とり<ruby>肉<rt>にく</rt></ruby>",
+   "reading": "とりにく",
+   "kanji": "とり肉",
+   "meaning_id": "daging ayam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "とり肉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-036",
+   "term": "<ruby>牛肉<rt>ぎゅうにく</rt></ruby>",
+   "reading": "ぎゅうにく",
+   "kanji": "牛肉",
+   "meaning_id": "daging sapi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "牛肉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-037",
+   "term": "レモン",
+   "reading": "レモン",
+   "kanji": "",
+   "meaning_id": "lemon",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "レモン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-038",
+   "term": "<ruby>生<rt>い</rt></ruby>け<ruby>花<rt>ばな</rt></ruby>",
+   "reading": "いけばな",
+   "kanji": "生け花",
+   "meaning_id": "seni merangkai bunga (～を します: merangkai bunga)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "生け花",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-039",
+   "term": "<ruby>紅葉<rt>もみじ</rt></ruby>",
+   "reading": "もみじ",
+   "kanji": "紅葉",
+   "meaning_id": "*maple*, daun yang berubah warna menjadi merah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "紅葉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-040",
+   "term": "どちら",
+   "reading": "どちら",
+   "kanji": "",
+   "meaning_id": "yang mana",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "どちら",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-041",
+   "term": "どちらも",
+   "reading": "どちらも",
+   "kanji": "",
+   "meaning_id": "dua-duanya, yang mana juga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "どちらも",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-042",
+   "term": "いちばん",
+   "reading": "いちばん",
+   "kanji": "",
+   "meaning_id": "paling",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "いちばん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-043",
+   "term": "ずっと",
+   "reading": "ずっと",
+   "kanji": "",
+   "meaning_id": "jauh lebih",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "ずっと",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-044",
+   "term": "<ruby>初<rt>はじ</rt></ruby>めて",
+   "reading": "はじめて",
+   "kanji": "初めて",
+   "meaning_id": "untuk pertama kali",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "初めて",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-045",
+   "term": "ただいま。",
+   "reading": "ただいま。",
+   "kanji": "",
+   "meaning_id": "Saya kembali./Saya pulang.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 60,
+   "src_term": "ただいま。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-046",
+   "term": "お<ruby>帰<rt>かえ</rt></ruby>りなさい。",
+   "reading": "おかえりなさい。",
+   "kanji": "",
+   "meaning_id": "Sudah pulang ya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 61,
+   "src_term": "お帰りなさい。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-047",
+   "term": "わあ、すごい <ruby>人<rt>ひと</rt></ruby>ですね。",
+   "reading": "わあ、すごい ひとですね。",
+   "kanji": "",
+   "meaning_id": "Wah, banyak orang.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 62,
+   "src_term": "わあ、すごい 人ですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-048",
+   "term": "<ruby>疲<rt>つか</rt></ruby>れました。",
+   "reading": "つかれました。",
+   "kanji": "",
+   "meaning_id": "Lelah.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 63,
+   "src_term": "疲れました。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-049",
+   "term": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>",
+   "reading": "ぎおんまつり",
+   "kanji": "",
+   "meaning_id": "Perayaan Gion (perayaan yang paling terkenal di Kyoto)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 69,
+   "src_term": "祇園祭",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-050",
+   "term": "ホンコン",
+   "reading": "ホンコン",
+   "kanji": "",
+   "meaning_id": "Hong Kong (香港)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 70,
+   "src_term": "ホンコン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-051",
+   "term": "シンガポール",
+   "reading": "シンガポール",
+   "kanji": "",
+   "meaning_id": "Singapura",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "シンガポール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-052",
+   "term": "ABC ストア",
+   "reading": "ABC ストア",
+   "kanji": "",
+   "meaning_id": "pasar swalayan fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 72,
+   "src_term": "ABC ストア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L12-053",
+   "term": "ジャパン",
+   "reading": "ジャパン",
+   "kanji": "",
+   "meaning_id": "pasar swalayan fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "ジャパン",
+   "direction": "jp_only",
+   "derived_note": false,
+   "collision_note": "ID front collides: pasar swalayan fiksi"
+  },
+  {
+   "id": "L12-054",
+   "term": "<ruby>鹿苑寺<rt>ろくおんじ</rt></ruby> (<ruby>金閣寺<rt>きんかくじ</rt></ruby>) <ruby>金閣<rt>きんかく</rt></ruby>",
+   "reading": "ろくおんじ (きんかくじ) きんかく",
+   "kanji": "鹿苑寺 (金閣寺) 金閣",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 130,
+   "src_term": "鹿苑寺 (金閣寺) 金閣",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-055",
+   "term": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>",
+   "reading": "ぎおんまつり",
+   "kanji": "祇園祭",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 131,
+   "src_term": "祇園祭",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-056",
+   "term": "<ruby>姫路城<rt>ひめじじょう</rt></ruby>",
+   "reading": "ひめじじょう",
+   "kanji": "姫路城",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 132,
+   "src_term": "姫路城",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-057",
+   "term": "<ruby>原爆<rt>げんばく</rt></ruby>ドーム",
+   "reading": "げんばくドーム",
+   "kanji": "原爆ドーム",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 133,
+   "src_term": "原爆ドーム",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-058",
+   "term": "<ruby>富士山<rt>ふじさん</rt></ruby>",
+   "reading": "ふじさん",
+   "kanji": "富士山",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 134,
+   "src_term": "富士山",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-059",
+   "term": "<ruby>東照宮<rt>とうしょうぐう</rt></ruby>",
+   "reading": "とうしょうぐう",
+   "kanji": "東照宮",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 135,
+   "src_term": "東照宮",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-060",
+   "term": "<ruby>皇居<rt>こうきょ</rt></ruby>",
+   "reading": "こうきょ",
+   "kanji": "皇居",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 136,
+   "src_term": "皇居",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-061",
+   "term": "<ruby>神田祭<rt>かんだまつり</rt></ruby>",
+   "reading": "かんだまつり",
+   "kanji": "神田祭",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 137,
+   "src_term": "神田祭",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-062",
+   "term": "<ruby>天神祭<rt>てんじんまつり</rt></ruby>",
+   "reading": "てんじんまつり",
+   "kanji": "天神祭",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 138,
+   "src_term": "天神祭",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L12-063",
+   "term": "<ruby>東大寺<rt>とうだいじ</rt></ruby>・<ruby>大仏<rt>だいぶつ</rt></ruby>",
+   "reading": "とうだいじ・だいぶつ",
+   "kanji": "東大寺・大仏",
+   "meaning_id": "nama tempat/perayaan (Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "tempat-perayaan",
+   "src_line": 139,
+   "src_term": "東大寺・大仏",
+   "direction": "jp_only",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 12,
+   "num": 1,
+   "title_md": "Waktu Positif/Negatif untuk Kalimat Nominal・Kalimat Adjektival な",
+   "title_html": "Waktu Positif/Negatif untuk Kalimat Nominal・Kalimat Adjektival な",
+   "title_reading": "Waktu Positif/Negatif untuk Kalimat Nominal・Kalimat Adjektival な",
+   "title_plain": "Waktu Positif/Negatif untuk Kalimat Nominal・Kalimat Adjektival な",
+   "src_line": 148,
+   "body": [],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "きのうは 雨(あめ)でした。",
+     "lines": [
+      "きのうは 雨(あめ)でした。",
+      "Kemarin hujan."
+     ],
+     "line": 154,
+     "rest": [
+      "Kemarin hujan."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "きのうの 試験(しけん)は 簡単(かんたん)じゃ ありませんでした。",
+     "lines": [
+      "きのうの 試験(しけん)は 簡単(かんたん)じゃ ありませんでした。",
+      "Ujian kemarin tidak mudah."
+     ],
+     "line": 157,
+     "rest": [
+      "Ujian kemarin tidak mudah."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "",
+      "Waktu non lampau (Sekarang dan masa depan)",
+      "Waktu lampau"
+     ],
+     "rows": [
+      [
+       "Positif",
+       "Kata Benda あめ / Kata Sifat な しずか + です",
+       "Kata Benda あめ / Kata Sifat な しずか + でした"
+      ],
+      [
+       "Negatif",
+       "Kata Benda あめ / Kata Sifat な しずか + じゃ ありません (では)",
+       "Kata Benda あめ / Kata Sifat な しずか + じゃ ありませんでした (では)"
+      ]
+     ],
+     "line": 149
+    }
+   ]
+  },
+  {
+   "lesson": 12,
+   "num": 2,
+   "title_md": "Waktu Positif/Negatif untuk Kalimat Adjektival い",
+   "title_html": "Waktu Positif/Negatif untuk Kalimat Adjektival い",
+   "title_reading": "Waktu Positif/Negatif untuk Kalimat Adjektival い",
+   "title_plain": "Waktu Positif/Negatif untuk Kalimat Adjektival い",
+   "src_line": 161,
+   "body": [],
+   "examples": [
+    {
+     "no": "③",
+     "jp_md": "きのうは 暑(あつ)かったです。",
+     "lines": [
+      "きのうは 暑(あつ)かったです。",
+      "Kemarin panas."
+     ],
+     "line": 167,
+     "rest": [
+      "Kemarin panas."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "きのうの パーティーは あまり 楽(たの)しくなかったです。",
+     "lines": [
+      "きのうの パーティーは あまり 楽(たの)しくなかったです。",
+      "Pesta kemarin tidak begitu menyenangkan."
+     ],
+     "line": 170,
+     "rest": [
+      "Pesta kemarin tidak begitu menyenangkan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "",
+      "Waktu non lampau (Sekarang dan masa depan)",
+      "Waktu lampau"
+     ],
+     "rows": [
+      [
+       "Positif",
+       "あついです",
+       "あつかったです"
+      ],
+      [
+       "Negatif",
+       "あつくないです",
+       "あつくなかったです"
+      ]
+     ],
+     "line": 162
+    }
+   ]
+  },
+  {
+   "lesson": 12,
+   "num": 3,
+   "title_md": "Kata Benda₁ は Kata Benda₂ より Kata Sifat です",
+   "title_html": "Kata Benda₁ は Kata Benda₂ より Kata Sifat です",
+   "title_reading": "Kata Benda₁ は Kata Benda₂ より Kata Sifat です",
+   "title_plain": "Kata Benda₁ は Kata Benda₂ より Kata Sifat です",
+   "src_line": 174,
+   "body": [
+    {
+     "text": "Menyatakan sifat atau kondisi Kata Benda₁ dengan Kata Benda₂ yang dianggap sebagai patokan.",
+     "line": 175
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "この 車(くるま)は あの 車(くるま)より 大(おお)きいです。",
+     "lines": [
+      "この 車(くるま)は あの 車(くるま)より 大(おお)きいです。",
+      "Mobil ini lebih besar daripada mobil itu."
+     ],
+     "line": 177,
+     "rest": [
+      "Mobil ini lebih besar daripada mobil itu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 12,
+   "num": 4,
+   "title_md": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_html": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_reading": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_plain": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "src_line": 182,
+   "body": [
+    {
+     "text": "Jika membandingkan dua benda, digunakan Kata Tanya どちら untuk seluruh benda yang dibandingkan.",
+     "line": 183
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑥",
+     "jp_md": "サッカーと 野球(やきゅう)と どちらが おもしろいですか。",
+     "lines": [
+      "サッカーと 野球(やきゅう)と どちらが おもしろいですか。",
+      "……サッカーの ほうが おもしろいです。",
+      "Yang mana lebih menarik, sepak bola atau *baseball*?",
+      "……Sepak bola yang lebih menarik."
+     ],
+     "line": 185,
+     "rest": [
+      "……サッカーの ほうが おもしろいです。",
+      "Yang mana lebih menarik, sepak bola atau *baseball*?",
+      "……Sepak bola yang lebih menarik."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "ミラーさんと サントスさんと どちらが テニスが 上手(じょうず)ですか。",
+     "lines": [
+      "ミラーさんと サントスさんと どちらが テニスが 上手(じょうず)ですか。",
+      "Yang mana lebih pandai bermain tenis, Sdr. Miller atau Sdr. Santos?"
+     ],
+     "line": 190,
+     "rest": [
+      "Yang mana lebih pandai bermain tenis, Sdr. Miller atau Sdr. Santos?"
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "北海道(ほっかいどう)と 大阪(おおさか)と どちらが 涼(すず)しいですか。",
+     "lines": [
+      "北海道(ほっかいどう)と 大阪(おおさか)と どちらが 涼(すず)しいですか。",
+      "Yang mana lebih sejuk, Hokkaido atau Osaka?"
+     ],
+     "line": 193,
+     "rest": [
+      "Yang mana lebih sejuk, Hokkaido atau Osaka?"
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "春(はる)と 秋(あき)と どちらが 好(す)きですか。",
+     "lines": [
+      "春(はる)と 秋(あき)と どちらが 好(す)きですか。",
+      "Yang mana lebih suka, musim semi atau musim gugur?"
+     ],
+     "line": 196,
+     "rest": [
+      "Yang mana lebih suka, musim semi atau musim gugur?"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 12,
+   "num": 5,
+   "title_md": "Kata Benda₁ [の 中(なか)] で 何(なに)／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
+   "title_html": "Kata Benda₁ [の <ruby>中<rt>なか</rt></ruby>] で <ruby>何<rt>なに</rt></ruby>／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
+   "title_reading": "Kata Benda₁ [の なか] で なに／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
+   "title_plain": "Kata Benda₁ [の 中] で 何／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
+   "src_line": 201,
+   "body": [
+    {
+     "text": "で menunjukkan ruang lingkup. Jika menanyakan benda, tempat, orang atau waktu yang menunjukkan kondisi dan sifat yang tingkatnya maksimal dari ruang lingkup Kata Benda₁, gunakan Kata Tanya sesuai dengan target.",
+     "line": 202
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑩",
+     "jp_md": "日本料理(にほんりょうり)[の 中(なか)]で 何(なに)が いちばん おいしいですか。",
+     "lines": [
+      "日本料理(にほんりょうり)[の 中(なか)]で 何(なに)が いちばん おいしいですか。",
+      "……てんぷらが いちばん おいしいです。",
+      "Apa yang paling enak [di antara] masakan Jepang?",
+      "……*Tempura* yang paling enak."
+     ],
+     "line": 204,
+     "rest": [
+      "……てんぷらが いちばん おいしいです。",
+      "Apa yang paling enak [di antara] masakan Jepang?",
+      "……*Tempura* yang paling enak."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "ヨーロッパで どこが いちばん よかったですか。",
+     "lines": [
+      "ヨーロッパで どこが いちばん よかったですか。",
+      "……スイスが いちばん よかったです。",
+      "Daerah mana yang paling bagus di Eropa?",
+      "……Swiss yang paling bagus."
+     ],
+     "line": 209,
+     "rest": [
+      "……スイスが いちばん よかったです。",
+      "Daerah mana yang paling bagus di Eropa?",
+      "……Swiss yang paling bagus."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "家族(かぞく)で だれが いちばん 背(せ)が 高(たか)いですか。",
+     "lines": [
+      "家族(かぞく)で だれが いちばん 背(せ)が 高(たか)いですか。",
+      "……弟(おとうと)が いちばん 背(せ)が 高(たか)いです。",
+      "Siapa yang paling tinggi di antara keluarga?",
+      "……Adik laki-laki yang paling tinggi. (Pel.16)"
+     ],
+     "line": 214,
+     "rest": [
+      "……弟(おとうと)が いちばん 背(せ)が 高(たか)いです。",
+      "Siapa yang paling tinggi di antara keluarga?",
+      "……Adik laki-laki yang paling tinggi. (Pel.16)"
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "1年(ねん)で いつが いちばん 寒(さむ)いですか。",
+     "lines": [
+      "1年(ねん)で いつが いちばん 寒(さむ)いですか。",
+      "……2月(がつ)が いちばん 寒(さむ)いです。",
+      "Kapan yang paling dingin dalam satu tahun?",
+      "……Bulan Februari yang paling dingin."
+     ],
+     "line": 219,
+     "rest": [
+      "……2月(がつ)が いちばん 寒(さむ)いです。",
+      "Kapan yang paling dingin dalam satu tahun?",
+      "……Bulan Februari yang paling dingin."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Kalimat Tanya yang menggunakan Kata Tanya yang menanyakan subjek dari kalimat adjektival, partikel が digunakan di belakang Kata Tanya (Lihat Pel.10).",
+     "line": 224
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 12,
+   "num": 6,
+   "title_md": "Kata Sifat の (の yang berfungsi sebagai pengganti Kata Benda)",
+   "title_html": "Kata Sifat の (の yang berfungsi sebagai pengganti Kata Benda)",
+   "title_reading": "Kata Sifat の (の yang berfungsi sebagai pengganti Kata Benda)",
+   "title_plain": "Kata Sifat の (の yang berfungsi sebagai pengganti Kata Benda)",
+   "src_line": 227,
+   "body": [
+    {
+     "text": "Pada Pelajaran 2 telah dipelajari の dengan bentuk Kata Benda₁ の yang digunakan sebagai pengganti Kata Benda. Kata yang diberikan pada pelajaran ini, yaitu あついの adalah bentuk Kata Sifat の dan の yang menggantikan Kata Benda seperti sama halnya dengan Kata Benda₁ の.",
+     "line": 228
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "カリナさんの かばんは どれですか。",
+     "lines": [
+      "カリナさんの かばんは どれですか。",
+      "……あの 赤(あか)くて、大(おお)きいのです。",
+      "Yang mana tas Sdr. Karina?",
+      "……Yang merah dan besar itu."
+     ],
+     "line": 230,
+     "rest": [
+      "……あの 赤(あか)くて、大(おお)きいのです。",
+      "Yang mana tas Sdr. Karina?",
+      "……Yang merah dan besar itu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

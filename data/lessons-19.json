@@ -1,0 +1,839 @@
+{
+ "lesson": 19,
+ "header": "<p align=\"right\"><sub>Hal. cetak 118-123 · Hal. PDF 140-145</sub></p>",
+ "vocab": [
+  {
+   "id": "L19-001",
+   "term": "<ruby>登<rt>のぼ</rt></ruby>ります、<ruby>上<rt>のぼ</rt></ruby>りますⅠ",
+   "reading": "のぼります",
+   "kanji": "登ります、上ります",
+   "meaning_id": "naik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "登ります、上ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-002",
+   "term": "<ruby>泊<rt>と</rt></ruby>まりますⅠ [ホテルに～]",
+   "reading": "とまりますⅠ [ホテルに～]",
+   "kanji": "泊まります",
+   "meaning_id": "menginap [di hotel]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "泊まります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-003",
+   "term": "<ruby>掃除<rt>そうじ</rt></ruby>しますⅢ",
+   "reading": "そうじします",
+   "kanji": "掃除します",
+   "meaning_id": "membersihkan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "掃除します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-004",
+   "term": "<ruby>洗濯<rt>せんたく</rt></ruby>しますⅢ",
+   "reading": "せんたくします",
+   "kanji": "洗濯します",
+   "meaning_id": "mencuci pakaian",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "洗濯します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-005",
+   "term": "なりますⅠ",
+   "reading": "なります",
+   "kanji": "",
+   "meaning_id": "menjadi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "なりますⅠ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-006",
+   "term": "<ruby>眠<rt>ねむ</rt></ruby>い",
+   "reading": "ねむい",
+   "kanji": "眠い",
+   "meaning_id": "mengantuk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "眠い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-007",
+   "term": "<ruby>強<rt>つよ</rt></ruby>い",
+   "reading": "つよい",
+   "kanji": "強い",
+   "meaning_id": "kuat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "強い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-008",
+   "term": "<ruby>弱<rt>よわ</rt></ruby>い",
+   "reading": "よわい",
+   "kanji": "弱い",
+   "meaning_id": "lemah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "弱い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-009",
+   "term": "<ruby>練習<rt>れんしゅう</rt></ruby>",
+   "reading": "れんしゅう",
+   "kanji": "練習",
+   "meaning_id": "latihan (～[を] します: berlatih)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "練習",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-010",
+   "term": "ゴルフ",
+   "reading": "ゴルフ",
+   "kanji": "",
+   "meaning_id": "golf (～[を] します: bermain golf)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "ゴルフ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-011",
+   "term": "<ruby>相撲<rt>すもう</rt></ruby>",
+   "reading": "すもう",
+   "kanji": "相撲",
+   "meaning_id": "*sumo* (～[を] します: bermain *sumo*)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "相撲",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-012",
+   "term": "お<ruby>茶<rt>ちゃ</rt></ruby>",
+   "reading": "おちゃ",
+   "kanji": "お茶",
+   "meaning_id": "upacara minum teh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "お茶",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-013",
+   "term": "<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "ひ",
+   "kanji": "日",
+   "meaning_id": "hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-014",
+   "term": "<ruby>調子<rt>ちょうし</rt></ruby>",
+   "reading": "ちょうし",
+   "kanji": "調子",
+   "meaning_id": "kondisi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "調子",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-015",
+   "term": "<ruby>一度<rt>いちど</rt></ruby>",
+   "reading": "いちど",
+   "kanji": "一度",
+   "meaning_id": "sekali",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "一度",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-016",
+   "term": "<ruby>一度<rt>いちど</rt></ruby>も",
+   "reading": "いちども",
+   "kanji": "一度も",
+   "meaning_id": "sekali-kali, satu kali pun (diikuti bentuk negatif)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "一度も",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-017",
+   "term": "だんだん",
+   "reading": "だんだん",
+   "kanji": "",
+   "meaning_id": "berangsur-angsur, lama-kelamaan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "だんだん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-018",
+   "term": "もうすぐ",
+   "reading": "もうすぐ",
+   "kanji": "",
+   "meaning_id": "tidak lama lagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "もうすぐ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-019",
+   "term": "おかげさまで",
+   "reading": "おかげさまで",
+   "kanji": "",
+   "meaning_id": "atas berkat (ucapan yang digunakan ketika menyatakan rasa terima kasih atas bantuan atau kebaikan hati dari orang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "おかげさまで",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-020",
+   "term": "でも",
+   "reading": "でも",
+   "kanji": "",
+   "meaning_id": "tetapi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "でも",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-021",
+   "term": "<ruby>乾杯<rt>かんぱい</rt></ruby>",
+   "reading": "かんぱい",
+   "kanji": "",
+   "meaning_id": "*toast*",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 38,
+   "src_term": "乾杯",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-022",
+   "term": "ダイエット",
+   "reading": "ダイエット",
+   "kanji": "",
+   "meaning_id": "diet (～を します: berdiet)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 39,
+   "src_term": "ダイエット",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-023",
+   "term": "<ruby>無理<rt>むり</rt></ruby>[な]",
+   "reading": "むり[な]",
+   "kanji": "",
+   "meaning_id": "paksa, berlebihan",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 40,
+   "src_term": "無理[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-024",
+   "term": "<ruby>体<rt>からだ</rt></ruby>に いい",
+   "reading": "からだに いい",
+   "kanji": "",
+   "meaning_id": "baik untuk tubuh",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 41,
+   "src_term": "体に いい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-025",
+   "term": "<ruby>東京<rt>とうきょう</rt></ruby>スカイツリー",
+   "reading": "とうきょうスカイツリー",
+   "kanji": "",
+   "meaning_id": "Tokyo Sky Tree (menara gelombang radio yang lengkap dengan pelataran puncak yang ada di Tokyo)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 47,
+   "src_term": "東京スカイツリー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-026",
+   "term": "<ruby>葛飾北斎<rt>かつしかほくさい</rt></ruby>",
+   "reading": "かつしかほくさい",
+   "kanji": "",
+   "meaning_id": "nama pelukis Ukiyoe yang terkenal pada zaman Edo, pelukis (1760～1849)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 48,
+   "src_term": "葛飾北斎",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-027",
+   "term": "<ruby>茶道<rt>さどう</rt></ruby> (お<ruby>茶<rt>ちゃ</rt></ruby>)",
+   "reading": "さどう (おちゃ)",
+   "kanji": "",
+   "meaning_id": "Upacara Minum Teh",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 104,
+   "src_term": "茶道 (お茶)",
+   "direction": "jp_only",
+   "derived_note": false,
+   "collision_note": "ID front collides: upacara minum teh"
+  },
+  {
+   "id": "L19-028",
+   "term": "<ruby>華道<rt>かどう</rt></ruby> (<ruby>生<rt>い</rt></ruby>け<ruby>花<rt>ばな</rt></ruby>)",
+   "reading": "かどう (いけばな)",
+   "kanji": "",
+   "meaning_id": "Seni Merangkai Bunga",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 105,
+   "src_term": "華道 (生け花)",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-029",
+   "term": "<ruby>書道<rt>しょどう</rt></ruby>",
+   "reading": "しょどう",
+   "kanji": "",
+   "meaning_id": "Seni Menulis Huruf Jepang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 106,
+   "src_term": "書道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-030",
+   "term": "<ruby>歌舞伎<rt>かぶき</rt></ruby>",
+   "reading": "かぶき",
+   "kanji": "",
+   "meaning_id": "*Kabuki* (Drama Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 107,
+   "src_term": "歌舞伎",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-031",
+   "term": "<ruby>能<rt>のう</rt></ruby>",
+   "reading": "のう",
+   "kanji": "",
+   "meaning_id": "*Noh* (Drama Topeng Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 108,
+   "src_term": "能",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-032",
+   "term": "<ruby>文楽<rt>ぶんらく</rt></ruby>",
+   "reading": "ぶんらく",
+   "kanji": "",
+   "meaning_id": "*Bunraku* (Wayang Golek Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 109,
+   "src_term": "文楽",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-033",
+   "term": "<ruby>相撲<rt>すもう</rt></ruby>",
+   "reading": "すもう",
+   "kanji": "",
+   "meaning_id": "*Sumo* (Gulat Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 110,
+   "src_term": "相撲",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-034",
+   "term": "<ruby>柔道<rt>じゅうどう</rt></ruby>",
+   "reading": "じゅうどう",
+   "kanji": "",
+   "meaning_id": "*Judo* (Olahraga Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 111,
+   "src_term": "柔道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-035",
+   "term": "<ruby>剣道<rt>けんどう</rt></ruby>",
+   "reading": "けんどう",
+   "kanji": "",
+   "meaning_id": "*Kendo* (Olahraga Tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 112,
+   "src_term": "剣道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-036",
+   "term": "<ruby>空手<rt>からて</rt></ruby>",
+   "reading": "からて",
+   "kanji": "",
+   "meaning_id": "*Karate* (Olahraga Bela Diri Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 113,
+   "src_term": "空手",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-037",
+   "term": "<ruby>漫才<rt>まんざい</rt></ruby>・<ruby>落語<rt>らくご</rt></ruby>",
+   "reading": "まんざい・らくご",
+   "kanji": "",
+   "meaning_id": "Lelucon, Komedi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 114,
+   "src_term": "漫才・落語",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-038",
+   "term": "<ruby>囲碁<rt>いご</rt></ruby>・<ruby>将棋<rt>しょうぎ</rt></ruby>",
+   "reading": "いご・しょうぎ",
+   "kanji": "",
+   "meaning_id": "Catur Jepang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 115,
+   "src_term": "囲碁・将棋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-039",
+   "term": "パチンコ",
+   "reading": "パチンコ",
+   "kanji": "",
+   "meaning_id": "*Pacinko*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 116,
+   "src_term": "パチンコ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-040",
+   "term": "カラオケ",
+   "reading": "カラオケ",
+   "kanji": "",
+   "meaning_id": "Karaoke",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 117,
+   "src_term": "カラオケ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L19-041",
+   "term": "<ruby>盆踊<rt>ぼんおど</rt></ruby>り",
+   "reading": "ぼんおどり",
+   "kanji": "",
+   "meaning_id": "Tarian *Bon*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "伝統文化・娯楽 — Kebudayaan Tradisional, Hiburan",
+   "src_line": 118,
+   "src_term": "盆踊り",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 19,
+   "num": 1,
+   "title_md": "Kata Kerja Bentuk た",
+   "title_html": "Kata Kerja Bentuk た",
+   "title_reading": "Kata Kerja Bentuk た",
+   "title_plain": "Kata Kerja Bentuk た",
+   "src_line": 127,
+   "body": [
+    {
+     "text": "Bentuk konjugasi Kata Kerja yang berakhir dengan た atau だ disebut bentuk た. Cara membuat bentuk た adalah て atau で dari bentuk て diubah menjadi た atau だ (Lihat Buku Induk Pel.19 Latihan A1).",
+     "line": 128
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Bentuk て",
+      "→ Bentuk た"
+     ],
+     "rows": [
+      [
+       "かいて",
+       "かいた"
+      ],
+      [
+       "のんで",
+       "のんだ"
+      ],
+      [
+       "たべて",
+       "たべた"
+      ],
+      [
+       "きて",
+       "きた"
+      ],
+      [
+       "して",
+       "した"
+      ]
+     ],
+     "line": 130
+    }
+   ]
+  },
+  {
+   "lesson": 19,
+   "num": 2,
+   "title_md": "Kata Kerja Bentuk た ことが あります — Pernah......",
+   "title_html": "Kata Kerja Bentuk た ことが あります — Pernah......",
+   "title_reading": "Kata Kerja Bentuk た ことが あります — Pernah......",
+   "title_plain": "Kata Kerja Bentuk た ことが あります — Pernah......",
+   "src_line": 139,
+   "body": [
+    {
+     "text": "Ungkapan ini sesuatu yang dianggap telah dilakukan pada waktu lampau dinyatakan sebagai pengalaman pada saat menceritakannya.",
+     "line": 140
+    },
+    {
+     "text": "Perlu hati-hati bahwa jika hanya menyatakan kenyataan pada waktu lampau sebagaimana pernah dilakukan suatu aksi pada suatu titik waktu lampau, memakai bentuk waktu lampau.",
+     "line": 145
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "馬(うま)に 乗(の)った ことが あります。",
+     "lines": [
+      "馬(うま)に 乗(の)った ことが あります。",
+      "Pernah berkuda."
+     ],
+     "line": 142,
+     "rest": [
+      "Pernah berkuda."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "去年(きょねん) 北海道(ほっかいどう)で 馬(うま)に 乗(の)りました。",
+     "lines": [
+      "去年(きょねん) 北海道(ほっかいどう)で 馬(うま)に 乗(の)りました。",
+      "Tahun lalu berkuda di Hokkaido."
+     ],
+     "line": 147,
+     "rest": [
+      "Tahun lalu berkuda di Hokkaido."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 19,
+   "num": 3,
+   "title_md": "Kata Kerja₁ Bentuk たり、Kata Kerja₂ Bentuk たり します — Melakukan......, melakukan......",
+   "title_html": "Kata Kerja₁ Bentuk たり、Kata Kerja₂ Bentuk たり します — Melakukan......, melakukan......",
+   "title_reading": "Kata Kerja₁ Bentuk たり、Kata Kerja₂ Bentuk たり します — Melakukan......, melakukan......",
+   "title_plain": "Kata Kerja₁ Bentuk たり、Kata Kerja₂ Bentuk たり します — Melakukan......, melakukan......",
+   "src_line": 151,
+   "body": [
+    {
+     "text": "Jika mengangkat beberapa Kata Benda (lebih dari dua) yang mewakilinya secara paralel pada umumnya memakai partikel や, tetapi menyatakan dengan mengangkat beberapa aksi yang mewakilinya maka digunakan pola kalimat ini. Waktu ditunjukan pada akhir kalimat.",
+     "line": 152
+    },
+    {
+     "text": "Akan tetapi, tidak ada hubungan tentang waktu di antara aksi yang diangkat dengan Kata Kerja₁ Bentuk たり、Kata Kerja₂ Bentuk たり します. Dengan pola kalimat ini mengangkat aksi yang mewakilinya, maka tidak wajar untuk mengatakan hal-hal yang dilakukan setiap hari (bangun pagi, makan, tidur malam, dan lain-lain).",
+     "line": 165
+    }
+   ],
+   "examples": [
+    {
+     "no": "③",
+     "jp_md": "日曜日(にちようび)は テニスを したり、映画(えいが)を 見(み)たり します。",
+     "lines": [
+      "日曜日(にちようび)は テニスを したり、映画(えいが)を 見(み)たり します。",
+      "Pada hari Minggu bermain tenis, dan menonton film."
+     ],
+     "line": 154,
+     "rest": [
+      "Pada hari Minggu bermain tenis, dan menonton film."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "日曜日(にちようび)は テニスを したり、映画(えいが)を 見(み)たり しました。",
+     "lines": [
+      "日曜日(にちようび)は テニスを したり、映画(えいが)を 見(み)たり しました。",
+      "Pada hari Minggu yang lalu bermain tenis, dan menonton film."
+     ],
+     "line": 157,
+     "rest": [
+      "Pada hari Minggu yang lalu bermain tenis, dan menonton film."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "日曜日(にちようび)は テニスを して、映画(えいが)を 見(み)ました。",
+     "lines": [
+      "日曜日(にちようび)は テニスを して、映画(えいが)を 見(み)ました。",
+      "Pada hari Minggu yang lalu, bermain tenis, kemudian menonton film."
+     ],
+     "line": 162,
+     "rest": [
+      "Pada hari Minggu yang lalu, bermain tenis, kemudian menonton film."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Perlu hati-hati bahwa cara penggunaannya berbeda dengan Kata Kerja₁ Bentuk て、[Kata Kerja₂ Bentuk て、] Kata Kerja₃ yang telah dipelajari di Pelajaran 16. Kata Kerja₁ Bentuk て、[Kata Kerja₂ Bentuk て、] Kata Kerja₃ menyatakan aksi yang lebih dari dua yang terjadi secara berturut-turut sesuai dengan urutannya.",
+     "line": 160
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 19,
+   "num": 4,
+   "title_md": "Kata Sifat い(～~~い~~) → ～く／Kata Sifat な[~~な~~] → ～に／Kata Benda に なります — Menjadi......",
+   "title_html": "Kata Sifat い(～~~い~~) → ～く／Kata Sifat な[~~な~~] → ～に／Kata Benda に なります — Menjadi......",
+   "title_reading": "Kata Sifat い(～~~い~~) → ～く／Kata Sifat な[~~な~~] → ～に／Kata Benda に なります — Menjadi......",
+   "title_plain": "Kata Sifat い(～~~い~~) → ～く／Kata Sifat な[~~な~~] → ～に／Kata Benda に なります — Menjadi......",
+   "src_line": 168,
+   "body": [
+    {
+     "text": "なります menunjuk perubahan kondisi.",
+     "line": 169
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑥",
+     "jp_md": "寒(さむ)い → 寒(さむ)く なります",
+     "lines": [
+      "寒(さむ)い → 寒(さむ)く なります",
+      "menjadi dingin"
+     ],
+     "line": 171,
+     "rest": [
+      "menjadi dingin"
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "元気(げんき)[な] → 元気(げんき)に なります",
+     "lines": [
+      "元気(げんき)[な] → 元気(げんき)に なります",
+      "menjadi sehat"
+     ],
+     "line": 174,
+     "rest": [
+      "menjadi sehat"
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "25歳(さい) → 25歳(さい)に なります",
+     "lines": [
+      "25歳(さい) → 25歳(さい)に なります",
+      "menjadi (umur) dua puluh lima tahun"
+     ],
+     "line": 177,
+     "rest": [
+      "menjadi (umur) dua puluh lima tahun"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

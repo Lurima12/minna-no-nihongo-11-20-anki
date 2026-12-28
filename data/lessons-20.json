@@ -1,0 +1,625 @@
+{
+ "lesson": 20,
+ "header": "<p align=\"right\"><sub>Hal. cetak 124-129 · Hal. PDF 146-151</sub></p>",
+ "vocab": [
+  {
+   "id": "L20-001",
+   "term": "<ruby>要<rt>い</rt></ruby>りますⅠ [ビザが～]",
+   "reading": "いりますⅠ [ビザが～]",
+   "kanji": "要ります",
+   "meaning_id": "memerlukan [VISA]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "要ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-002",
+   "term": "<ruby>調<rt>しら</rt></ruby>べますⅡ",
+   "reading": "しらべます",
+   "kanji": "調べます",
+   "meaning_id": "memeriksa, meneliti, mengecek",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "調べます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-003",
+   "term": "<ruby>修理<rt>しゅうり</rt></ruby>しますⅢ",
+   "reading": "しゅうりします",
+   "kanji": "修理します",
+   "meaning_id": "memperbaiki",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "修理します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-004",
+   "term": "<ruby>僕<rt>ぼく</rt></ruby>",
+   "reading": "ぼく",
+   "kanji": "僕",
+   "meaning_id": "aku (dipakai oleh laki-laki, kata ganti informal dari わたし)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "僕",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-005",
+   "term": "<ruby>君<rt>きみ</rt></ruby>",
+   "reading": "きみ",
+   "kanji": "君",
+   "meaning_id": "kamu (bentuk informal untuk あなた, digunakan terhadap orang yang setaraf atau di bawah si pembicara)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "君",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-006",
+   "term": "～<ruby>君<rt>くん</rt></ruby>",
+   "reading": "～くん",
+   "kanji": "～君",
+   "meaning_id": "Sdr. ～ (bentuk informal untuk さん, digunakan terhadap orang yang setaraf atau di bawah si pembicara, sering digunakan untuk nama anak laki-laki)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "～君",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-007",
+   "term": "うん",
+   "reading": "うん",
+   "kanji": "",
+   "meaning_id": "ya (bentuk informal dari はい)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "うん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-008",
+   "term": "ううん",
+   "reading": "ううん",
+   "kanji": "",
+   "meaning_id": "tidak, bukan (bentuk informal dari いいえ)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "ううん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-009",
+   "term": "ことば",
+   "reading": "ことば",
+   "kanji": "",
+   "meaning_id": "kata, bahasa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "ことば",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-010",
+   "term": "<ruby>着物<rt>きもの</rt></ruby>",
+   "reading": "きもの",
+   "kanji": "着物",
+   "meaning_id": "*kimono* (pakaian tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "着物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-011",
+   "term": "ビザ",
+   "reading": "ビザ",
+   "kanji": "",
+   "meaning_id": "VISA",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "ビザ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-012",
+   "term": "<ruby>初<rt>はじ</rt></ruby>め",
+   "reading": "はじめ",
+   "kanji": "初め",
+   "meaning_id": "awal, mula-mula",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "初め",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-013",
+   "term": "<ruby>終<rt>お</rt></ruby>わり",
+   "reading": "おわり",
+   "kanji": "終わり",
+   "meaning_id": "akhir",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "終わり",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-014",
+   "term": "こっち",
+   "reading": "こっち",
+   "kanji": "",
+   "meaning_id": "sini (ungkapan informal dari kata こちら)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "こっち",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-015",
+   "term": "そっち",
+   "reading": "そっち",
+   "kanji": "",
+   "meaning_id": "situ (ungkapan informal dari kata そちら)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "そっち",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-016",
+   "term": "あっち",
+   "reading": "あっち",
+   "kanji": "",
+   "meaning_id": "sana (ungkapan informal dari kata あちら)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "あっち",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-017",
+   "term": "どっち",
+   "reading": "どっち",
+   "kanji": "",
+   "meaning_id": "mana (ungkapan informal untuk kata どちら)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "どっち",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-018",
+   "term": "みんなで",
+   "reading": "みんなで",
+   "kanji": "",
+   "meaning_id": "kita semua, kita sama-sama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "みんなで",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-019",
+   "term": "～けど",
+   "reading": "～けど",
+   "kanji": "",
+   "meaning_id": "～ tetapi (ungkapan informal dari が)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "～けど",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-020",
+   "term": "おなかが いっぱいです",
+   "reading": "おなかが いっぱいです",
+   "kanji": "",
+   "meaning_id": "sudah kenyang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "おなかが いっぱいです",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-021",
+   "term": "よかったら",
+   "reading": "よかったら",
+   "kanji": "",
+   "meaning_id": "kalau mau, kalau suka",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 38,
+   "src_term": "よかったら",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L20-022",
+   "term": "いろいろ",
+   "reading": "いろいろ",
+   "kanji": "",
+   "meaning_id": "macam-macam",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 39,
+   "src_term": "いろいろ",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 20,
+   "num": 1,
+   "title_md": "Bentuk Sopan dan Bentuk Biasa",
+   "title_html": "Bentuk Sopan dan Bentuk Biasa",
+   "title_reading": "Bentuk Sopan dan Bentuk Biasa",
+   "title_plain": "Bentuk Sopan dan Bentuk Biasa",
+   "src_line": 118,
+   "body": [
+    {
+     "text": "Dalam bentuk kalimat bahasa Jepang terdapat dua jenis bentuk kalimat, yaitu bentuk halus dan bentuk biasa.",
+     "line": 119
+    },
+    {
+     "text": "Bentuk yang diikuti です, ます disebut bentuk sopan, dan bentuk yang dipakai pada kalimat biasa disebut bentuk biasa (Lihat Buku Induk Pel.20 Latihan A1).",
+     "line": 129
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Bentuk Sopan",
+      "Bentuk Biasa"
+     ],
+     "rows": [
+      [
+       "あした 東京(とうきょう)へ 行(い)きます。<br>Besok pergi ke Tokyo.",
+       "あした 東京(とうきょう)へ 行(い)く。<br>Besok pergi ke Tokyo."
+      ],
+      [
+       "毎日(まいにち) 忙(いそが)しいです。<br>Setiap hari sibuk.",
+       "毎日(まいにち) 忙(いそが)しい。<br>Setiap hari sibuk."
+      ],
+      [
+       "相撲(すもう)が 好(す)きです。<br>Suka *sumo*.",
+       "相撲(すもう)が 好(す)きだ。<br>Suka *sumo*."
+      ],
+      [
+       "富士山(ふじさん)に 登(のぼ)りたいです。<br>Ingin mendaki gunung Fuji.",
+       "富士山(ふじさん)に 登(のぼ)りたい。<br>Ingin mendaki gunung Fuji."
+      ],
+      [
+       "ドイツへ 行(い)った ことが ありません。<br>Belum pernah pergi ke Jerman.",
+       "ドイツへ 行(い)った ことが ない。<br>Belum pernah pergi ke Jerman."
+      ]
+     ],
+     "line": 121
+    }
+   ]
+  },
+  {
+   "lesson": 20,
+   "num": 2,
+   "title_md": "Pembagian cara pemakaian Bentuk Sopan dan Bentuk Biasa",
+   "title_html": "Pembagian cara pemakaian Bentuk Sopan dan Bentuk Biasa",
+   "title_reading": "Pembagian cara pemakaian Bentuk Sopan dan Bentuk Biasa",
+   "title_plain": "Pembagian cara pemakaian Bentuk Sopan dan Bentuk Biasa",
+   "src_line": 132,
+   "body": [
+    {
+     "text": "1) Percakapan",
+     "line": 133
+    },
+    {
+     "text": "Bentuk sopan dipakai untuk orang yang baru saja dikenal, atasan, atau orang yang tidak begitu akrab walaupun orang itu generasi yang sama. Sedangkan bentuk biasa dipakai untuk teman akrab, rekan, atau percakapan antara keluarga. Jika memakai bentuk biasa kepada lawan bicara yang tidak tepat maka dianggap tidak sopan, karena itu perlu hati-hati kepada lawan bicara yang boleh atau tidak untuk memakai bentuk biasa.",
+     "line": 135
+    },
+    {
+     "text": "2) Ketika menulis",
+     "line": 138
+    },
+    {
+     "text": "Pada umumnya, surat tertulis dalam bentuk sopan. Untuk makalah, laporan, catatan harian dan lain-lainnya dipakai bentuk biasa.",
+     "line": 140
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 20,
+   "num": 3,
+   "title_md": "Percakapan dalam Bentuk Biasa",
+   "title_html": "Percakapan dalam Bentuk Biasa",
+   "title_reading": "Percakapan dalam Bentuk Biasa",
+   "title_plain": "Percakapan dalam Bentuk Biasa",
+   "src_line": 143,
+   "body": [
+    {
+     "text": "1) Dalam kalimat tanya dengan bentuk biasa, pada umumnya partikel か tidak dibubuhkan pada akhir kalimat, tetapi diungkapkan dengan nada yang naik seperti のむ(↗) atau のんだ(↗).",
+     "line": 144
+    },
+    {
+     "text": "2) Dalam kalimat tanya dari Kata Benda atau Kata Sifat Bentuk な, bentuk biasa だ dari です dihilangkan. Untuk jawaban positif, kalau dijawab dengan bentuk だ memberi kesan yang kasar dan keras maka だ dihilangkan atau membubuhkan partikel penutup demi menghaluskan nada ungkapan.",
+     "line": 151
+    },
+    {
+     "text": "3) Dalam kalimat bentuk biasa, jika sudah dapat mengerti hubungan dari konteks kalimat sebelum dan sesudahnya, maka adakalanya partikel dihilangkan.",
+     "line": 162
+    },
+    {
+     "text": "Akan tetapi, partikel で, に, から, まで, と, dan sebagainya tidak dihilangkan sebab konteksnya menjadi tidak jelas.",
+     "line": 176
+    },
+    {
+     "text": "4) Dalam kalimat bentuk biasa, い dari Kata Kerja Bentuk て いる juga sering dihilangkan.",
+     "line": 178
+    },
+    {
+     "text": "5) けど",
+     "line": 187
+    },
+    {
+     "text": "けど mempunyai fungsi yang sama dengan が, dan sering digunakan dalam percakapan.",
+     "line": 189
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "コーヒーを 飲(の)む？(↗)",
+     "lines": [
+      "コーヒーを 飲(の)む？(↗)",
+      "Mau minum kopi?",
+      "……うん、飲(の)む。(↘)",
+      "……Ya, mau minum."
+     ],
+     "line": 146,
+     "rest": [
+      "Mau minum kopi?",
+      "……うん、飲(の)む。(↘)",
+      "……Ya, mau minum."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "今晩(こんばん) 暇(ひま)？",
+     "lines": [
+      "今晩(こんばん) 暇(ひま)？",
+      "Nanti malam luang?",
+      "……うん、暇(ひま)／暇(ひま)だ／暇(ひま)だよ。",
+      "……Ya, luang. (digunakan oleh pria)",
+      "……うん、暇(ひま)／暇(ひま)よ／暇(ひま)だよ。",
+      "……Ya, luang. (digunakan oleh wanita)",
+      "……ううん、暇(ひま)じゃ ない。",
+      "……Tidak, tidak luang."
+     ],
+     "line": 153,
+     "rest": [
+      "Nanti malam luang?",
+      "……うん、暇(ひま)／暇(ひま)だ／暇(ひま)だよ。",
+      "……Ya, luang. (digunakan oleh pria)",
+      "……うん、暇(ひま)／暇(ひま)よ／暇(ひま)だよ。",
+      "……Ya, luang. (digunakan oleh wanita)",
+      "……ううん、暇(ひま)じゃ ない。",
+      "……Tidak, tidak luang."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "ごはん[を] 食(た)べる？",
+     "lines": [
+      "ごはん[を] 食(た)べる？",
+      "Mau makan?"
+     ],
+     "line": 164,
+     "rest": [
+      "Mau makan?"
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "あした 京都(きょうと)[へ] 行(い)かない？",
+     "lines": [
+      "あした 京都(きょうと)[へ] 行(い)かない？",
+      "Bagaimana kalau besok ke Kyoto?"
+     ],
+     "line": 167,
+     "rest": [
+      "Bagaimana kalau besok ke Kyoto?"
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "この りんご[は] おいしいね。",
+     "lines": [
+      "この りんご[は] おいしいね。",
+      "Apel ini enak ya."
+     ],
+     "line": 170,
+     "rest": [
+      "Apel ini enak ya."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "そこに はさみ[が] ある？",
+     "lines": [
+      "そこに はさみ[が] ある？",
+      "Di situ ada gunting?"
+     ],
+     "line": 173,
+     "rest": [
+      "Di situ ada gunting?"
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "辞書(じしょ)、持(も)って [い]る？",
+     "lines": [
+      "辞書(じしょ)、持(も)って [い]る？",
+      "Punya kamus?",
+      "……うん、持(も)って [い]る。",
+      "……Ya, punya.",
+      "……ううん、持(も)って [い]ない。",
+      "……Tidak, tidak punya."
+     ],
+     "line": 180,
+     "rest": [
+      "Punya kamus?",
+      "……うん、持(も)って [い]る。",
+      "……Ya, punya.",
+      "……ううん、持(も)って [い]ない。",
+      "……Tidak, tidak punya."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "その カレー[は] おいしい？",
+     "lines": [
+      "その カレー[は] おいしい？",
+      "Kare itu enak?",
+      "……うん、辛(から)いけど、おいしい。",
+      "Ya, pedas, tetapi enak."
+     ],
+     "line": 191,
+     "rest": [
+      "Kare itu enak?",
+      "……うん、辛(から)いけど、おいしい。",
+      "Ya, pedas, tetapi enak."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "相撲(すもう)の チケット[が] あるけど、いっしょに 行(い)かない？",
+     "lines": [
+      "相撲(すもう)の チケット[が] あるけど、いっしょに 行(い)かない？",
+      "Punya tiket *sumo*, bagaimana kalau kita pergi sama-sama?",
+      "……いいね。",
+      "……Bagus ya."
+     ],
+     "line": 196,
+     "rest": [
+      "Punya tiket *sumo*, bagaimana kalau kita pergi sama-sama?",
+      "……いいね。",
+      "……Bagus ya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": [
+  {
+   "type": "skipped_reference",
+   "line": 96,
+   "h3": "人(ひと)の 呼(よ)び方(かた) — Cara Memanggil Orang",
+   "header": [
+    "Ucapan dalam gambar",
+    "Keterangan di buku"
+   ],
+   "rows": 2
+  },
+  {
+   "type": "skipped_reference",
+   "line": 105,
+   "h3": "人(ひと)の 呼(よ)び方(かた) — Cara Memanggil Orang",
+   "header": [
+    "Ucapan dalam gambar",
+    "Keterangan di buku"
+   ],
+   "rows": 3
+  }
+ ]
+}

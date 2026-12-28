@@ -1,0 +1,86 @@
+{
+ "generated_at": "2026-12-28T04:56:04+00:00",
+ "passed": 11,
+ "total": 11,
+ "all_pass": true,
+ "results": [
+  {
+   "id": "C1",
+   "name": "Crosscheck sign-off 10/10 lessons",
+   "pass": true,
+   "detail": "rows=10 done=10"
+  },
+  {
+   "id": "C2",
+   "name": "Fix accuracy (21 changed lines documented)",
+   "pass": true,
+   "detail": "changed_lines=21 finding_rows=21"
+  },
+  {
+   "id": "C3",
+   "name": "Source fidelity (every vocab term & grammar example verbatim in corrected md)",
+   "pass": true,
+   "detail": "bad=0 "
+  },
+  {
+   "id": "C4",
+   "name": "Coverage: every parsed in-scope vocab row has a note",
+   "pass": true,
+   "detail": "source_vocab=586 vocab_notes=586 "
+  },
+  {
+   "id": "C5",
+   "name": "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 8 CR-1 exceptions)",
+   "pass": true,
+   "detail": "sections=52 pola=52 latihan_grammar=44 rumpang_in_grammar=0 exceptions=[(11, 1), (14, 1), (14, 2), (17, 1), (18, 1), (19, 1), (20, 1), (20, 2)] "
+  },
+  {
+   "id": "C6",
+   "name": "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 8; ★ can sit in any blank; clickable options, answer + explanation, derived tag)",
+   "pass": true,
+   "detail": "items=80 star_positions={1: 5, 2: 5, 3: 5, 4: 5} "
+  },
+  {
+   "id": "C7",
+   "name": "Deck integrity + CSV mirror",
+   "pass": true,
+   "detail": "zip_ok notes=1266 cards=1839 decks=72 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_native=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=586, pola_all.csv=52, jlpt_all.csv=80, latihan_kosakata_all.csv=504, latihan_grammar_all.csv=44 | csv_files=55"
+  },
+  {
+   "id": "C8",
+   "name": "No duplicate GUIDs / ID-front collisions",
+   "pass": true,
+   "detail": "dup_guids=0 dup_id_fronts_2way=0 dup_id_fronts_all=0"
+  },
+  {
+   "id": "C9",
+   "name": "Language rules (no romaji in Japanese fields; all kanji in ruby; kana-only reading)",
+   "pass": true,
+   "detail": "bad=0 "
+  },
+  {
+   "id": "C10",
+   "name": "Docs pack present + PROGRESS STATE block",
+   "pass": true,
+   "detail": "missing=[] state_block=True"
+  },
+  {
+   "id": "C11",
+   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty; no answer leak in Kotoba prompt)",
+   "pass": true,
+   "detail": "latihan_kosakata=504 latihan_grammar=44 leaks=0 bad=0 "
+  }
+ ],
+ "headline": {
+  "notes": 1266,
+  "cards": 1839,
+  "counts_by_kind": {
+   "vocab": 586,
+   "latihan_kosakata": 504,
+   "pola": 52,
+   "latihan_grammar": 44,
+   "jlpt": 80
+  },
+  "apkg_bytes": 1110234
+ }
+}

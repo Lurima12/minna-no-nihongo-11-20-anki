@@ -1,0 +1,1764 @@
+{
+ "lesson": 11,
+ "header": "<p align=\"right\"><sub>Hal. cetak 70-75 · Hal. PDF 92-97</sub></p>",
+ "vocab": [
+  {
+   "id": "L11-001",
+   "term": "います [<ruby>子<rt>こ</rt></ruby>どもが～]",
+   "reading": "います [こどもが～]",
+   "kanji": "[子どもが～]",
+   "meaning_id": "ada, mempunyai [anak]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "[子どもが～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-002",
+   "term": "います [<ruby>日本<rt>にほん</rt></ruby>に～]",
+   "reading": "います [にほんに～]",
+   "kanji": "[日本に～]",
+   "meaning_id": "ada [di Jepang]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "[日本に～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-003",
+   "term": "かかります",
+   "reading": "かかります",
+   "kanji": "",
+   "meaning_id": "memakan, perlu (digunakan untuk waktu dan uang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "かかります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-004",
+   "term": "<ruby>休<rt>やす</rt></ruby>みます [<ruby>会社<rt>かいしゃ</rt></ruby>を～]",
+   "reading": "やすみます [かいしゃを～]",
+   "kanji": "休みます [会社を～]",
+   "meaning_id": "tidak masuk [kerja]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "休みます [会社を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-005",
+   "term": "ひとつ",
+   "reading": "ひとつ",
+   "kanji": "1つ",
+   "meaning_id": "satu (kata bantu bilangan yang digunakan untuk menghitung barang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "1つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-006",
+   "term": "ふたつ",
+   "reading": "ふたつ",
+   "kanji": "2つ",
+   "meaning_id": "dua",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "2つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-007",
+   "term": "みっつ",
+   "reading": "みっつ",
+   "kanji": "3つ",
+   "meaning_id": "tiga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "3つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-008",
+   "term": "よっつ",
+   "reading": "よっつ",
+   "kanji": "4つ",
+   "meaning_id": "empat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "4つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-009",
+   "term": "いつつ",
+   "reading": "いつつ",
+   "kanji": "5つ",
+   "meaning_id": "lima",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "5つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-010",
+   "term": "むっつ",
+   "reading": "むっつ",
+   "kanji": "6つ",
+   "meaning_id": "enam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "6つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-011",
+   "term": "ななつ",
+   "reading": "ななつ",
+   "kanji": "7つ",
+   "meaning_id": "tujuh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "7つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-012",
+   "term": "やっつ",
+   "reading": "やっつ",
+   "kanji": "8つ",
+   "meaning_id": "delapan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "8つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-013",
+   "term": "ここのつ",
+   "reading": "ここのつ",
+   "kanji": "9つ",
+   "meaning_id": "sembilan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "9つ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-014",
+   "term": "とお",
+   "reading": "とお",
+   "kanji": "10",
+   "meaning_id": "sepuluh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "10",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-015",
+   "term": "いくつ",
+   "reading": "いくつ",
+   "kanji": "",
+   "meaning_id": "berapa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "いくつ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-016",
+   "term": "1<ruby>人<rt>ひとり</rt></ruby>",
+   "reading": "ひとり",
+   "kanji": "1人",
+   "meaning_id": "seorang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "1人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-017",
+   "term": "2<ruby>人<rt>ふたり</rt></ruby>",
+   "reading": "ふたり",
+   "kanji": "2人",
+   "meaning_id": "dua orang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "2人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-018",
+   "term": "―<ruby>人<rt>にん</rt></ruby>",
+   "reading": "―にん",
+   "kanji": "―人",
+   "meaning_id": "― orang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "―人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-019",
+   "term": "―<ruby>台<rt>だい</rt></ruby>",
+   "reading": "―だい",
+   "kanji": "―台",
+   "meaning_id": "buah (kata bantu bilangan yang digunakan untuk menghitung mesin dan mobil)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "―台",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-020",
+   "term": "―<ruby>枚<rt>まい</rt></ruby>",
+   "reading": "―まい",
+   "kanji": "―枚",
+   "meaning_id": "lembar, helai (kata bantu bilangan yang digunakan untuk menghitung kertas dan perangko)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "―枚",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-021",
+   "term": "―<ruby>回<rt>かい</rt></ruby>",
+   "reading": "―かい",
+   "kanji": "―回",
+   "meaning_id": "― kali",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "―回",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-022",
+   "term": "りんご",
+   "reading": "りんご",
+   "kanji": "",
+   "meaning_id": "apel",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "りんご",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-023",
+   "term": "みかん",
+   "reading": "みかん",
+   "kanji": "",
+   "meaning_id": "jeruk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "みかん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-024",
+   "term": "サンドイッチ",
+   "reading": "サンドイッチ",
+   "kanji": "",
+   "meaning_id": "*sandwich*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "サンドイッチ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-025",
+   "term": "カレー[ライス]",
+   "reading": "カレー[ライス]",
+   "kanji": "",
+   "meaning_id": "[nasi dan] kare",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "カレー[ライス]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-026",
+   "term": "アイスクリーム",
+   "reading": "アイスクリーム",
+   "kanji": "",
+   "meaning_id": "es krim",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "アイスクリーム",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-027",
+   "term": "<ruby>切手<rt>きって</rt></ruby>",
+   "reading": "きって",
+   "kanji": "切手",
+   "meaning_id": "perangko",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "切手",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-028",
+   "term": "はがき",
+   "reading": "はがき",
+   "kanji": "",
+   "meaning_id": "kartu pos",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "はがき",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-029",
+   "term": "<ruby>封筒<rt>ふうとう</rt></ruby>",
+   "reading": "ふうとう",
+   "kanji": "封筒",
+   "meaning_id": "amplop",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "封筒",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-030",
+   "term": "<ruby>両親<rt>りょうしん</rt></ruby>",
+   "reading": "りょうしん",
+   "kanji": "両親",
+   "meaning_id": "orang tua",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "両親",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-031",
+   "term": "<ruby>兄弟<rt>きょうだい</rt></ruby>",
+   "reading": "きょうだい",
+   "kanji": "兄弟",
+   "meaning_id": "saudara, saudari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "兄弟",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-032",
+   "term": "<ruby>兄<rt>あに</rt></ruby>",
+   "reading": "あに",
+   "kanji": "兄",
+   "meaning_id": "kakak laki-laki (untuk menyebutkan kakak sendiri)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "兄",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-033",
+   "term": "お<ruby>兄<rt>にい</rt></ruby>さん",
+   "reading": "おにいさん",
+   "kanji": "お兄さん",
+   "meaning_id": "kakak laki-laki (untuk menyebutkan kakak laki-laki orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "お兄さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-034",
+   "term": "<ruby>姉<rt>あね</rt></ruby>",
+   "reading": "あね",
+   "kanji": "姉",
+   "meaning_id": "kakak perempuan (untuk menyebutkan kakak sendiri)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "姉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-035",
+   "term": "お<ruby>姉<rt>ねえ</rt></ruby>さん",
+   "reading": "おねえさん",
+   "kanji": "お姉さん",
+   "meaning_id": "kakak perempuan (untuk menyebutkan kakak perempuan orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "お姉さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-036",
+   "term": "<ruby>弟<rt>おとうと</rt></ruby>",
+   "reading": "おとうと",
+   "kanji": "弟",
+   "meaning_id": "adik laki-laki (untuk menyebutkan adik sendiri)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "弟",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-037",
+   "term": "<ruby>弟<rt>おとうと</rt></ruby>さん",
+   "reading": "おとうとさん",
+   "kanji": "弟さん",
+   "meaning_id": "adik laki-laki (untuk menyebutkan adik laki-laki orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "弟さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-038",
+   "term": "<ruby>妹<rt>いもうと</rt></ruby>",
+   "reading": "いもうと",
+   "kanji": "妹",
+   "meaning_id": "adik perempuan (untuk menyebutkan adik sendiri)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "妹",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-039",
+   "term": "<ruby>妹<rt>いもうと</rt></ruby>さん",
+   "reading": "いもうとさん",
+   "kanji": "妹さん",
+   "meaning_id": "adik perempuan (untuk menyebutkan adik perempuan orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "妹さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-040",
+   "term": "<ruby>外国<rt>がいこく</rt></ruby>",
+   "reading": "がいこく",
+   "kanji": "外国",
+   "meaning_id": "luar negeri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "外国",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-041",
+   "term": "<ruby>留学生<rt>りゅうがくせい</rt></ruby>",
+   "reading": "りゅうがくせい",
+   "kanji": "留学生",
+   "meaning_id": "pelajar asing",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "留学生",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-042",
+   "term": "クラス",
+   "reading": "クラス",
+   "kanji": "",
+   "meaning_id": "kelas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "クラス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-043",
+   "term": "―<ruby>時間<rt>じかん</rt></ruby>",
+   "reading": "―じかん",
+   "kanji": "―時間",
+   "meaning_id": "― jam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "―時間",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-044",
+   "term": "―<ruby>週間<rt>しゅうかん</rt></ruby>",
+   "reading": "―しゅうかん",
+   "kanji": "―週間",
+   "meaning_id": "― minggu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "―週間",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-045",
+   "term": "―か<ruby>月<rt>げつ</rt></ruby>",
+   "reading": "―かげつ",
+   "kanji": "―か月",
+   "meaning_id": "― bulan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 55,
+   "src_term": "―か月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-046",
+   "term": "―<ruby>年<rt>ねん</rt></ruby>",
+   "reading": "―ねん",
+   "kanji": "―年",
+   "meaning_id": "― tahun",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 56,
+   "src_term": "―年",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-047",
+   "term": "～ぐらい",
+   "reading": "～ぐらい",
+   "kanji": "",
+   "meaning_id": "kira-kira ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 57,
+   "src_term": "～ぐらい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-048",
+   "term": "どのくらい",
+   "reading": "どのくらい",
+   "kanji": "",
+   "meaning_id": "berapa lama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 58,
+   "src_term": "どのくらい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-049",
+   "term": "<ruby>全部<rt>ぜんぶ</rt></ruby>で",
+   "reading": "ぜんぶで",
+   "kanji": "全部で",
+   "meaning_id": "semuanya",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 59,
+   "src_term": "全部で",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-050",
+   "term": "みんな",
+   "reading": "みんな",
+   "kanji": "",
+   "meaning_id": "semua",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 60,
+   "src_term": "みんな",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-051",
+   "term": "～だけ",
+   "reading": "～だけ",
+   "kanji": "",
+   "meaning_id": "hanya ～, ～ saja",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 61,
+   "src_term": "～だけ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-052",
+   "term": "かしこまりました。",
+   "reading": "かしこまりました。",
+   "kanji": "",
+   "meaning_id": "Baik.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 67,
+   "src_term": "かしこまりました。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-053",
+   "term": "いい [お]<ruby>天気<rt>てんき</rt></ruby>ですね。",
+   "reading": "いい [お]てんきですね。",
+   "kanji": "",
+   "meaning_id": "Cuacanya bagus ya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "いい [お]天気ですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-054",
+   "term": "お<ruby>出<rt>で</rt></ruby>かけですか。",
+   "reading": "おでかけですか。",
+   "kanji": "",
+   "meaning_id": "Mau keluar?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 74,
+   "src_term": "お出かけですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-055",
+   "term": "ちょっと ～まで。",
+   "reading": "ちょっと ～まで。",
+   "kanji": "",
+   "meaning_id": "Ke ～ sebentar.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 75,
+   "src_term": "ちょっと ～まで。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-056",
+   "term": "<ruby>行<rt>い</rt></ruby>ってらっしゃい。",
+   "reading": "いってらっしゃい。",
+   "kanji": "",
+   "meaning_id": "Hati-hati.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 76,
+   "src_term": "行ってらっしゃい。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-057",
+   "term": "<ruby>行<rt>い</rt></ruby>って きます。",
+   "reading": "いって きます。",
+   "kanji": "",
+   "meaning_id": "Saya berangkat.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 77,
+   "src_term": "行って きます。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-058",
+   "term": "<ruby>船便<rt>ふなびん</rt></ruby>",
+   "reading": "ふなびん",
+   "kanji": "",
+   "meaning_id": "pos laut",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 78,
+   "src_term": "船便",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-059",
+   "term": "<ruby>航空便<rt>こうくうびん</rt></ruby> (エアメール)",
+   "reading": "こうくうびん (エアメール)",
+   "kanji": "",
+   "meaning_id": "pos udara",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 79,
+   "src_term": "航空便 (エアメール)",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-060",
+   "term": "お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "reading": "おねがいします。",
+   "kanji": "",
+   "meaning_id": "Tolong.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 80,
+   "src_term": "お願いします。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-061",
+   "term": "オーストラリア",
+   "reading": "オーストラリア",
+   "kanji": "",
+   "meaning_id": "Australia",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 86,
+   "src_term": "オーストラリア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-062",
+   "term": "<ruby>定食<rt>ていしょく</rt></ruby>",
+   "reading": "ていしょく",
+   "kanji": "",
+   "meaning_id": "makanan paket",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 144,
+   "src_term": "定食",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-063",
+   "term": "ランチ",
+   "reading": "ランチ",
+   "kanji": "",
+   "meaning_id": "paket makan siang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 145,
+   "src_term": "ランチ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-064",
+   "term": "<ruby>天<rt>てん</rt></ruby>どん",
+   "reading": "てんどん",
+   "kanji": "",
+   "meaning_id": "semangkuk nasi dengan *tempura* dan sayuran di atasnya",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 146,
+   "src_term": "天どん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-065",
+   "term": "<ruby>親子<rt>おやこ</rt></ruby>どん",
+   "reading": "おやこどん",
+   "kanji": "",
+   "meaning_id": "semangkuk nasi dengan daging ayam dan telur di atasnya",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 147,
+   "src_term": "親子どん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-066",
+   "term": "<ruby>牛<rt>ぎゅう</rt></ruby>どん",
+   "reading": "ぎゅうどん",
+   "kanji": "",
+   "meaning_id": "semangkuk nasi dengan daging sapi di atasnya",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 148,
+   "src_term": "牛どん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-067",
+   "term": "<ruby>焼<rt>や</rt></ruby>き<ruby>肉<rt>にく</rt></ruby>",
+   "reading": "やきにく",
+   "kanji": "",
+   "meaning_id": "daging panggang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 149,
+   "src_term": "焼き肉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-068",
+   "term": "<ruby>野菜<rt>やさい</rt></ruby>いため",
+   "reading": "やさいいため",
+   "kanji": "",
+   "meaning_id": "sayur goreng",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 150,
+   "src_term": "野菜いため",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-069",
+   "term": "<ruby>漬物<rt>つけもの</rt></ruby>",
+   "reading": "つけもの",
+   "kanji": "",
+   "meaning_id": "asinan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 151,
+   "src_term": "漬物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-070",
+   "term": "みそ<ruby>汁<rt>しる</rt></ruby>",
+   "reading": "みそしる",
+   "kanji": "",
+   "meaning_id": "sup *Miso*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 152,
+   "src_term": "みそ汁",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-071",
+   "term": "おにぎり",
+   "reading": "おにぎり",
+   "kanji": "",
+   "meaning_id": "nasi bola (nasi kepal)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 153,
+   "src_term": "おにぎり",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-072",
+   "term": "てんぷら",
+   "reading": "てんぷら",
+   "kanji": "",
+   "meaning_id": "*tempura*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 154,
+   "src_term": "てんぷら",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-073",
+   "term": "すし",
+   "reading": "すし",
+   "kanji": "",
+   "meaning_id": "nasi yang dicampur cuka dan diberi ikan mentah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 155,
+   "src_term": "すし",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-074",
+   "term": "うどん",
+   "reading": "うどん",
+   "kanji": "",
+   "meaning_id": "mie Jepang yang terbuat dari tepung terigu yang memiliki ukuran lebih besar dari mie biasa",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 156,
+   "src_term": "うどん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-075",
+   "term": "そば",
+   "reading": "そば",
+   "kanji": "",
+   "meaning_id": "mie Jepang yang berwarna agak kehitaman (abu-abu)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 157,
+   "src_term": "そば",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-076",
+   "term": "ラーメン",
+   "reading": "ラーメン",
+   "kanji": "",
+   "meaning_id": "mie Jepang yang terbuat dari tepung terigu dan telur dan ukurannya seperti mie biasa",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 158,
+   "src_term": "ラーメン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-077",
+   "term": "<ruby>焼<rt>や</rt></ruby>きそば",
+   "reading": "やきそば",
+   "kanji": "",
+   "meaning_id": "mie goreng Jepang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 159,
+   "src_term": "焼きそば",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-078",
+   "term": "お<ruby>好<rt>この</rt></ruby>み<ruby>焼<rt>や</rt></ruby>き",
+   "reading": "おこのみやき",
+   "kanji": "",
+   "meaning_id": "makanan gorengan tepung dengan sayuran dan daging yang dimasak di atas loyang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 160,
+   "src_term": "お好み焼き",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-079",
+   "term": "カレーライス",
+   "reading": "カレーライス",
+   "kanji": "",
+   "meaning_id": "nasi kare",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 161,
+   "src_term": "カレーライス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-080",
+   "term": "ハンバーグ",
+   "reading": "ハンバーグ",
+   "kanji": "",
+   "meaning_id": "*hamburg*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 162,
+   "src_term": "ハンバーグ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-081",
+   "term": "コロッケ",
+   "reading": "コロッケ",
+   "kanji": "",
+   "meaning_id": "kroket",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 163,
+   "src_term": "コロッケ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-082",
+   "term": "えびフライ",
+   "reading": "えびフライ",
+   "kanji": "",
+   "meaning_id": "udang goreng tepung roti",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 164,
+   "src_term": "えびフライ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-083",
+   "term": "フライドチキン",
+   "reading": "フライドチキン",
+   "kanji": "",
+   "meaning_id": "ayam goreng",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 165,
+   "src_term": "フライドチキン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-084",
+   "term": "サラダ",
+   "reading": "サラダ",
+   "kanji": "",
+   "meaning_id": "salad",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 166,
+   "src_term": "サラダ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-085",
+   "term": "スープ",
+   "reading": "スープ",
+   "kanji": "",
+   "meaning_id": "sup",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 167,
+   "src_term": "スープ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-086",
+   "term": "スパゲッティ",
+   "reading": "スパゲッティ",
+   "kanji": "",
+   "meaning_id": "*spaghetti*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 168,
+   "src_term": "スパゲッティ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-087",
+   "term": "ピザ",
+   "reading": "ピザ",
+   "kanji": "",
+   "meaning_id": "*pizza*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 169,
+   "src_term": "ピザ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-088",
+   "term": "ハンバーガー",
+   "reading": "ハンバーガー",
+   "kanji": "",
+   "meaning_id": "*burger*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 170,
+   "src_term": "ハンバーガー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-090",
+   "term": "トースト",
+   "reading": "トースト",
+   "kanji": "",
+   "meaning_id": "roti panggang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 172,
+   "src_term": "トースト",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-091",
+   "term": "コーヒー",
+   "reading": "コーヒー",
+   "kanji": "",
+   "meaning_id": "kopi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 173,
+   "src_term": "コーヒー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-092",
+   "term": "<ruby>紅茶<rt>こうちゃ</rt></ruby>",
+   "reading": "こうちゃ",
+   "kanji": "",
+   "meaning_id": "teh",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 174,
+   "src_term": "紅茶",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-093",
+   "term": "ココア",
+   "reading": "ココア",
+   "kanji": "",
+   "meaning_id": "minuman coklat",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 175,
+   "src_term": "ココア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-094",
+   "term": "ジュース",
+   "reading": "ジュース",
+   "kanji": "",
+   "meaning_id": "jus",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 176,
+   "src_term": "ジュース",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L11-095",
+   "term": "コーラ",
+   "reading": "コーラ",
+   "kanji": "",
+   "meaning_id": "coca cola",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "メニュー — Menu",
+   "src_line": 177,
+   "src_term": "コーラ",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 11,
+   "num": 1,
+   "title_md": "Cara menghitung kuantitas",
+   "title_html": "Cara menghitung kuantitas",
+   "title_reading": "Cara menghitung kuantitas",
+   "title_plain": "Cara menghitung kuantitas",
+   "src_line": 186,
+   "body": [
+    {
+     "text": "1) Cara menghitung 1 sampai dengan 10 ひとつ, ふたつ, ……とお Cara menghitung di atas ini adalah cara untuk menghitung benda. Untuk 11 ke atas digunakan angka itu sendiri.",
+     "line": 187
+    },
+    {
+     "text": "2) Berbagai Kata Bantu Bilangan",
+     "line": 189
+    },
+    {
+     "text": "Waktu menghitung orang, benda atau menunjukkan kwantitas digunakan Kata Bantu Bilangan yang berbeda-beda sesuai dengan benda yang dihitung. Kata Bantu Bilangan dibubuhkan di belakang angka.",
+     "line": 191
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Kata Bantu Bilangan",
+      "Keterangan"
+     ],
+     "rows": [
+      [
+       "―人(にん)",
+       "jumlah orang (dengan catatan untuk seorang dibaca dengan ひとり (1人), dua orang dibaca dengan ふたり (2人), 4人 dibacanya よにん)"
+      ],
+      [
+       "―台(だい)",
+       "mesin, kendaraan"
+      ],
+      [
+       "―枚(まい)",
+       "benda yang tipis dan datar (kertas, baju kaos, piring, CD dll.)"
+      ],
+      [
+       "―回(かい)",
+       "kali"
+      ],
+      [
+       "―分(ふん)",
+       "menit"
+      ],
+      [
+       "―時間(じかん)",
+       "jam"
+      ],
+      [
+       "―日(にち)",
+       "hari (Sama dengan cara membaca tanggal, tetapi 1日 tidak dibaca ついたち melainkan いちにち.)"
+      ],
+      [
+       "―週間(しゅうかん)",
+       "minggu"
+      ],
+      [
+       "―か月(げつ)",
+       "bulan"
+      ],
+      [
+       "―年(ねん)",
+       "tahun"
+      ]
+     ],
+     "line": 193
+    }
+   ]
+  },
+  {
+   "lesson": 11,
+   "num": 2,
+   "title_md": "Cara penggunaan Kata Keterangan Bilangan",
+   "title_html": "Cara penggunaan Kata Keterangan Bilangan",
+   "title_reading": "Cara penggunaan Kata Keterangan Bilangan",
+   "title_plain": "Cara penggunaan Kata Keterangan Bilangan",
+   "src_line": 207,
+   "body": [
+    {
+     "text": "1) Kata Keterangan Bilangan (angka yang dibubuhkan Kata Bantu Bilangan) pada dasarnya diletakkan langsung di belakang Kata Benda yang menentukan jenis Kata Keterangan Bilangan + partikel. Kecuali untuk Kata Keterangan Bilangan yang menunjukkan lama waktu tidak harus mengikuti aturan susunan kata ini.",
+     "line": 208
+    },
+    {
+     "text": "2) Cara menanyakan kuantitas",
+     "line": 219
+    },
+    {
+     "text": "(1) いくつ",
+     "line": 221
+    },
+    {
+     "text": "いくつ digunakan untuk menghitung kuantitas benda dengan menggunakan cara menghitung 1-1).",
+     "line": 223
+    },
+    {
+     "text": "(2) なん＋Kata Bantu Bilangan",
+     "line": 230
+    },
+    {
+     "text": "なん＋Kata Bantu Bilangan digunakan untuk menghitung kuantitas benda yang dibubuhkan Kata Bantu Bilangan seperti 1-2).",
+     "line": 232
+    },
+    {
+     "text": "(3) どのくらい",
+     "line": 244
+    },
+    {
+     "text": "どのくらい digunakan untuk menanyakan lama waktu.",
+     "line": 246
+    },
+    {
+     "text": "3) ～ぐらい",
+     "line": 258
+    },
+    {
+     "text": "ぐらい mengikuti Kata Keterangan Bilangan dan menunjukkan perkiraan jumlah.",
+     "line": 260
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "りんごを 4(よっ)つ 買(か)いました。",
+     "lines": [
+      "りんごを 4(よっ)つ 買(か)いました。",
+      "Membeli empat buah apel."
+     ],
+     "line": 210,
+     "rest": [
+      "Membeli empat buah apel."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "外国人(がいこくじん)の 学生(がくせい)が 2人(ふたり) います。",
+     "lines": [
+      "外国人(がいこくじん)の 学生(がくせい)が 2人(ふたり) います。",
+      "Ada dua orang mahasiswa asing."
+     ],
+     "line": 213,
+     "rest": [
+      "Ada dua orang mahasiswa asing."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "国(くに)で 2か月(げつ) 日本語(にほんご)を 勉強(べんきょう)しました。",
+     "lines": [
+      "国(くに)で 2か月(げつ) 日本語(にほんご)を 勉強(べんきょう)しました。",
+      "Belajar bahasa Jepang di negara saya selama dua bulan."
+     ],
+     "line": 216,
+     "rest": [
+      "Belajar bahasa Jepang di negara saya selama dua bulan."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "みかんを いくつ 買(か)いましたか。",
+     "lines": [
+      "みかんを いくつ 買(か)いましたか。",
+      "Membeli berapa buah jeruk?",
+      "……8(やっ)つ 買(か)いました。",
+      "……Membeli delapan buah."
+     ],
+     "line": 225,
+     "rest": [
+      "Membeli berapa buah jeruk?",
+      "……8(やっ)つ 買(か)いました。",
+      "……Membeli delapan buah."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "この 会社(かいしゃ)に 外国人(がいこくじん)が 何人(なんにん) いますか。",
+     "lines": [
+      "この 会社(かいしゃ)に 外国人(がいこくじん)が 何人(なんにん) いますか。",
+      "……5人(にん) います。",
+      "Di perusahaan ini ada berapa orang asing?",
+      "……Ada lima orang."
+     ],
+     "line": 234,
+     "rest": [
+      "……5人(にん) います。",
+      "Di perusahaan ini ada berapa orang asing?",
+      "……Ada lima orang."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "毎晩(まいばん) 何時間(なんじかん) 日本語(にほんご)を 勉強(べんきょう)しますか。",
+     "lines": [
+      "毎晩(まいばん) 何時間(なんじかん) 日本語(にほんご)を 勉強(べんきょう)しますか。",
+      "……2時間(じかん) 勉強(べんきょう)します。",
+      "Setiap malam berapa jam belajar bahasa Jepang?",
+      "……Belajar dua jam."
+     ],
+     "line": 239,
+     "rest": [
+      "……2時間(じかん) 勉強(べんきょう)します。",
+      "Setiap malam berapa jam belajar bahasa Jepang?",
+      "……Belajar dua jam."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "どのくらい 日本語(にほんご)を 勉強(べんきょう)しましたか。",
+     "lines": [
+      "どのくらい 日本語(にほんご)を 勉強(べんきょう)しましたか。",
+      "……3年(ねん) 勉強(べんきょう)しました。",
+      "Berapa lama belajar bahasa Jepang?",
+      "……Belajar selama tiga tahun."
+     ],
+     "line": 248,
+     "rest": [
+      "……3年(ねん) 勉強(べんきょう)しました。",
+      "Berapa lama belajar bahasa Jepang?",
+      "……Belajar selama tiga tahun."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "大阪(おおさか)から 東京(とうきょう)まで どのくらい かかりますか。",
+     "lines": [
+      "大阪(おおさか)から 東京(とうきょう)まで どのくらい かかりますか。",
+      "……新幹線(しんかんせん)で 2時間半(じかんはん) かかります。",
+      "Memerlukan waktu berapa lama dari Osaka sampai dengan Tokyo?",
+      "……Memerlukan waktu dua setengah jam dengan *Shinkansen*."
+     ],
+     "line": 253,
+     "rest": [
+      "……新幹線(しんかんせん)で 2時間半(じかんはん) かかります。",
+      "Memerlukan waktu berapa lama dari Osaka sampai dengan Tokyo?",
+      "……Memerlukan waktu dua setengah jam dengan *Shinkansen*."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "学校(がっこう)に 先生(せんせい)が 30人(にん)ぐらい います。",
+     "lines": [
+      "学校(がっこう)に 先生(せんせい)が 30人(にん)ぐらい います。",
+      "Di sekolah ada kira-kira tiga puluh orang guru."
+     ],
+     "line": 262,
+     "rest": [
+      "Di sekolah ada kira-kira tiga puluh orang guru."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "15分(ふん)ぐらい かかります。",
+     "lines": [
+      "15分(ふん)ぐらい かかります。",
+      "Memerlukan waktu kira-kira lima belas menit."
+     ],
+     "line": 265,
+     "rest": [
+      "Memerlukan waktu kira-kira lima belas menit."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 11,
+   "num": 3,
+   "title_md": "Kata Keterangan Bilangan (jangka waktu) に ―回(かい) Kata Kerja",
+   "title_html": "Kata Keterangan Bilangan (jangka waktu) に ―<ruby>回<rt>かい</rt></ruby> Kata Kerja",
+   "title_reading": "Kata Keterangan Bilangan (jangka waktu) に ―かい Kata Kerja",
+   "title_plain": "Kata Keterangan Bilangan (jangka waktu) に ―回 Kata Kerja",
+   "src_line": 269,
+   "body": [
+    {
+     "text": "Ekspresi untuk menunjukkan frekuensi.",
+     "line": 270
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑪",
+     "jp_md": "1か月(げつ)に 2回(かい) 映画(えいが)を 見(み)ます。",
+     "lines": [
+      "1か月(げつ)に 2回(かい) 映画(えいが)を 見(み)ます。",
+      "Sebulan dua kali menonton film."
+     ],
+     "line": 272,
+     "rest": [
+      "Sebulan dua kali menonton film."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 11,
+   "num": 4,
+   "title_md": "Kata Keterangan Bilangan だけ／Kata Benda だけ",
+   "title_html": "Kata Keterangan Bilangan だけ／Kata Benda だけ",
+   "title_reading": "Kata Keterangan Bilangan だけ／Kata Benda だけ",
+   "title_plain": "Kata Keterangan Bilangan だけ／Kata Benda だけ",
+   "src_line": 276,
+   "body": [
+    {
+     "text": "だけ diletakkan di belakang Kata Keterangan Bilangan atau Kata Benda, yang mempunyai arti tidak ada yang lebih dari itu atau tidak ada selain itu.",
+     "line": 277
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "パワー電気(でんき)に 外国人(がいこくじん)の 社員(しゃいん)が 1人(ひとり)だけ います。",
+     "lines": [
+      "パワー電気(でんき)に 外国人(がいこくじん)の 社員(しゃいん)が 1人(ひとり)だけ います。",
+      "Di Power Elektronik hanya ada seorang pegawai orang asing."
+     ],
+     "line": 279,
+     "rest": [
+      "Di Power Elektronik hanya ada seorang pegawai orang asing."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "休(やす)みは 日曜日(にちようび)だけです。",
+     "lines": [
+      "休(やす)みは 日曜日(にちようび)だけです。",
+      "Hari libur hanya hari Minggu saja."
+     ],
+     "line": 282,
+     "rest": [
+      "Hari libur hanya hari Minggu saja."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}
