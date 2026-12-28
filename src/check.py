@@ -99,7 +99,7 @@ def main():
         gbad.append(f"rumpang notes still present: {stale_rumpang}")
     add("C5", "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 8 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in LESSONS)} pola={sum(1 for x in notes if x['kind']=='pola')} latihan_grammar={sum(1 for x in notes if x['kind']=='latihan_grammar')} rumpang_in_grammar={stale_rumpang} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
 
-    # C6 JLPT simulation (Bun no Bunpou 1 + Yomi + Hyoki + Bun no Bunpou 2 ★)
+    # C6 JLPT simulation (Bun no Bunpou 1 + Yomi + Hyoki + Bun no Bunpou 2)
     jbad = []
     jtotal = 0
     star_positions = {}
@@ -108,7 +108,7 @@ def main():
         vc = {}
         for it in items:
             vc[it["fields"][1]] = vc.get(it["fields"][1], 0) + 1
-        for v, want in (("Bun no Bunpou 1", 4), ("Yomi", 1), ("Hyoki", 1), ("Bun no Bunpou 2 ★", 2)):
+        for v, want in (("Bun no Bunpou 1", 4), ("Yomi", 1), ("Hyoki", 1), ("Bun no Bunpou 2", 2)):
             if vc.get(v, 0) != want:
                 jbad.append(f"L{n}: {v}={vc.get(v, 0)} (expected {want})")
         for it in items:
@@ -124,12 +124,12 @@ def main():
                 jbad.append(f"{it['key']}: answer/explanation missing")
             if variant == "Bun no Bunpou 1" and "＿＿" not in qfield:
                 jbad.append(f"{it['key']}: no blank in question")
-            if variant == "Bun no Bunpou 2 ★":
-                if qfield.count('class="blank') != 4 or qfield.count('class="blank star"') != 1:
-                    jbad.append(f"{it['key']}: star question must have 4 blanks incl. exactly one ★")
+            if variant == "Bun no Bunpou 2":
+                if qfield.count('class="blank') != 4 or qfield.count('class="blank target"') != 1:
+                    jbad.append(f"{it['key']}: target question must have 4 blanks incl. exactly one ？")
                 else:
                     # star position (1-based) and answer must equal the highlighted fragment in Full
-                    before = qfield.split('class="blank star"')[0]
+                    before = qfield.split('class="blank target"')[0]
                     pos = before.count('class="blank') + 1
                     star_positions[pos] = star_positions.get(pos, 0) + 1
                     m = re.search(r'<span class="ans">(.*?)</span>', it["fields"][7], flags=re.S)
@@ -141,7 +141,7 @@ def main():
                 jbad.append(f"{it['key']}: missing derived tag")
     if len(star_positions) < 2:
         jbad.append(f"bunpou2 star position not varied: {star_positions}")
-    add("C6", "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 ★ = 8; ★ can sit in any blank; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} star_positions={dict(sorted(star_positions.items()))} " + "; ".join(jbad[:8]))
+    add("C6", "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} star_positions={dict(sorted(star_positions.items()))} " + "; ".join(jbad[:8]))
 
     # C7 deck integrity
     apkg = os.path.join(EXPORT, "minna-11-20.apkg")

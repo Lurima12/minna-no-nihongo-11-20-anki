@@ -86,7 +86,7 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .line.reply::before { content:"→ "; color:var(--accent); font-weight:700; }
 .line.inst { font-size:16px; color:var(--muted); margin-top:6px; }
 .q-target { font-weight:700; border-bottom:2px solid var(--accent); padding:0 2px; }
-.blank.star { border-style:solid; border-width:2px; background:var(--accent); color:#fff; }
+.blank.target { border-style:solid; border-width:2px; background:var(--accent); color:#fff; }
 .blank { display:inline-block; min-width:2.6em; padding:0 .5em; border-radius:9px; border:1.5px dashed var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:700; line-height:1.5; }
 .ans { font-weight:700; color:var(--accent); background:var(--accent-soft); border-radius:7px; padding:0 .28em; }
 .explain { display:inline-block; max-width:640px; margin:16px auto 0; font-size:16.5px; line-height:1.75; color:var(--ink); background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:12px; padding:10px 18px; text-align:center; }
@@ -592,7 +592,7 @@ def render_hyoki_sentence(sentence_md):
 
 
 def render_bunpou2(sentence_md, opts_md, seq, star):
-    """Star ordering: sentence has four ＿＿ blanks; star (0..3) marks the ★ blank;
+    """Star ordering: sentence has four ＿＿ blanks; star (0..3) marks the target blank (shown as ？);
     seq = option indices in blank order. Answer = opts[seq[star]]."""
     parts = sentence_md.split("＿＿")
     if len(parts) != 5:
@@ -601,7 +601,7 @@ def render_bunpou2(sentence_md, opts_md, seq, star):
         raise ValueError(f"bunpou2 star index out of range: {star!r}")
     q = ""
     for k in range(4):
-        span = '<span class="blank star">★</span>' if k == star else '<span class="blank">＿</span>'
+        span = '<span class="blank target">？</span>' if k == star else '<span class="blank">＿</span>'
         q += ruby_keep(parts[k]) + span
     q += ruby_keep(parts[4])
     full = ""
@@ -705,7 +705,7 @@ def main():
             if not any(g["num"] == sec for g in d["grammar"]):
                 problems.append(f"L{n}: cloze spec for missing section {sec}")
 
-        # ---- JLPT simulation: Bun no Bunpou 1 (4) + Yomi/Hyoki (2) + Bun no Bunpou 2 ★ (2) ----
+        # ---- JLPT simulation: Bun no Bunpou 1 (4) + Yomi/Hyoki (2) + Bun no Bunpou 2 (2) ----
         items = JLPT.get(n, [])
         if len(items) != 4:
             problems.append(f"L{n}: JLPT Bun no Bunpou 1 items = {len(items)} (expected 4)")
@@ -774,13 +774,13 @@ def main():
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
                 for j, o in enumerate(it["opts"]))
             ans_text = to_ruby_html(it["opts"][ans_idx])
-            exp_clean = re.sub(r"\s*★ = .*$", "", it["exp"]).rstrip()
-            exp_text = f"{exp_clean} ★ = {strip_ruby_md(it['opts'][ans_idx])}."
-            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 2 ★", "Bun no Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
+            exp_clean = re.sub(r"\s*？ = .*$", "", it["exp"]).rstrip()
+            exp_text = f"{exp_clean} ？ = {strip_ruby_md(it['opts'][ans_idx])}."
+            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 2", "Bun no Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-bunpou2-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou2"],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-bunpou2-{k}", "cards": 1, "ans": ans_idx, "variant": "Bun no Bunpou 2 ★",
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-bunpou2-{k}", "cards": 1, "ans": ans_idx, "variant": "Bun no Bunpou 2",
             })
 
     if problems:
@@ -877,7 +877,7 @@ def main():
             "jlpt_bunpou1": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 1"),
             "jlpt_yomi": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Yomi"),
             "jlpt_hyoki": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Hyoki"),
-            "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 2 ★"),
+            "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 2"),
             "latihan_kosakata": sum(1 for x in lnotes if x["kind"] == "latihan_kosakata"),
             "latihan_grammar": sum(1 for x in lnotes if x["kind"] == "latihan_grammar"),
             "cards": sum(x["cards"] for x in lnotes),

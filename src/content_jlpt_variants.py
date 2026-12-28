@@ -4,8 +4,8 @@ HYOKI — 表記/読み: 1 Yomi (bold kanji -> choose hiragana) + 1 Hyoki (bold 
         choose kanji) per lesson. 20 items. Target word wrapped in [[...]];
         non-target kanji carry furigana `漢字(かな)`; writing-item options are kanji
         WITHOUT furigana on purpose.
-BUNPOU2 — 文の文法2 / soal bintang (★): sentence with 4 blanks (＿＿ x4); star = 0-based
-        index of the ★ blank (varies); fragments in `ordered` = correct blank order;
+BUNPOU2 — 文の文法2 / soal bintang (？): sentence with 4 blanks (＿＿ x4); star = 0-based
+        index of the ？ blank (varies); fragments in `ordered` = correct blank order;
         `opts` = shuffled display order; seq is computed so that opts[seq[k]] is the
         fragment for blank k, answer = opts[seq[star]].
 """

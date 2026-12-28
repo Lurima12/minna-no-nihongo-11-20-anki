@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:26+00:00",
+ "generated_at": "2026-12-28T05:17:08+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -36,7 +36,7 @@
   },
   {
    "id": "C6",
-   "name": "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 ★ = 8; ★ can sit in any blank; clickable options, answer + explanation, derived tag)",
+   "name": "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)",
    "pass": true,
    "detail": "items=80 star_positions={1: 5, 2: 5, 3: 5, 4: 5} "
   },

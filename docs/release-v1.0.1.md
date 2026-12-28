@@ -4,8 +4,8 @@ Rilis perbaikan penamaan agar konsisten dengan istilah resmi JLPT.
 
 ## Perubahan
 - Tulisan **"Bunpo" → "Bunpou"**: subdeck `Latihan::Bunpo` → `Latihan::Bunpou`, chip kartu `Latihan Bunpou`, tag `latihan-bunpo` → `latihan-bunpou`.
-- Varian JLPT **"Bunpou 2 ★" → "Bun no Bunpou 2 ★"** (chip kartu: `Pelajaran NN · Simulasi JLPT · Bun no Bunpou 2 ★`).
-- Jumlah dan isi kartu tidak berubah: **1.266 catatan · 1.839 kartu** (80 soal Simulasi JLPT: 40 Bun no Bunpou 1, 10 Yomi, 10 Hyoki, 20 Bun no Bunpou 2 ★).
+- Varian JLPT **"Bunpou 2" → "Bun no Bunpou 2"** (chip kartu: `Pelajaran NN · Simulasi JLPT · Bun no Bunpou 2`).
+- Jumlah dan isi kartu tidak berubah: **1.266 catatan · 1.839 kartu** (80 soal Simulasi JLPT: 40 Bun no Bunpou 1, 10 Yomi, 10 Hyoki, 20 Bun no Bunpou 2).
 
 ## Cara memperbarui
 1. Unduh `minna-11-20.apkg` di bawah.

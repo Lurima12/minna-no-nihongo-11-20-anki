@@ -53,7 +53,7 @@ data + derived content (content_en.py, content_cloze.py, content_jlpt.py, conten
 | D1 | Separate project & deck: root `Minna no Nihongo I (Pelajaran 11 - 20)`, GUID seed `minna11-20`, apkg `minna-11-20.apkg`; existing 1–10 project untouched; importable side by side. |
 | D2 | Same note types/templates/CSS as the 1–10 deck (Kosakata 2 arah, Kosakata JP→ID, Grammar Pola, Latihan Type-in, JLPT Simulasi with field `Variant`). |
 | D3 | CR-1 (this project): 8 grammar sections without numbered source examples get Pola only (no Latihan Bunpou): L11 §1, L14 §1, L14 §2, L17 §1, L18 §1, L19 §1, L20 §1, L20 §2. |
-| D4 | English gloss authored (586), tag `derived-en`; JLPT 80 items derived (`Bun no Bunpou 1` 40, `Yomi` 10, `Hyoki` 10, `Bun no Bunpou 2 ★` 20), tag `derived`. |
+| D4 | English gloss authored (586), tag `derived-en`; JLPT 80 items derived (`Bun no Bunpou 1` 40, `Yomi` 10, `Hyoki` 10, `Bun no Bunpou 2` 20), tag `derived`. |
 | D5 | Latihan uses native `{{type:Typed}}` / `#typeans`; no Periksa button; `Accepted` + `typein.js` kept as reference data only. |
 | D6 | Crosscheck fixes: 2 md-errors + 19 book typos corrected in `source/` (logged in `CROSSCHECK.md`); baseline in `source/original/`. |
 | D7 | Pel. 12 place/festival table → one-way JP→reading cards (generic meaning "nama tempat/perayaan (Jepang)"); Pel. 20 `Ucapan dalam gambar` not carded (reference text). |
