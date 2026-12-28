@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; content stages use dated labels (UTC+7).
 
+## [1.0.4] - 2026-12-28
+
+### Diubah
+- **Singkatan peran di pola grammar:** `[Kata Benda₁]` → `[KB₁]`, `[Kata Sifat]` → `[KS]`, `[Kata Kerja]` → `[KK]`, `[Kata Kerja Transitif]` → `[KK Transitif]`, `[Kata Tanya]` → `[KT]`, `[Kata Keterangan]` → `[KKet]`, `[Kata Keterangan Bilangan]` → `[KKet Bilangan]`, `[Kata Bantu Bilangan]` → `[KBil]`; subskrip/keterangan dipertahankan (mis. `[KB₁]`, `[KB (waktu)]`). Berlaku di judul Pola, Meta Latihan Bunpou, aturan, catatan, dan sel tabel.
+- **Footnote singkatan** `.abbr-legend` di bawah judul pola menjelaskan singkatan yang dipakai (mis. `KB = Kata Benda · KS = Kata Sifat`).
+- **Titik-titik `……` dihapus dari judul pola** (L12 §4 & §5): sebelumnya hanya tampil literal tanpa fungsi; di baris dialog `……` tetap berfungsi sebagai penanda balasan (`→`).
+- Jumlah tetap **1.266 catatan · 1.839 kartu**; pemeriksaan **11/11 PASS** (C5 kini memeriksa singkatan + footnote).
+
 ## [1.0.3] - 2026-12-28
 
 ### Ditambahkan

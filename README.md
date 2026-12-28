@@ -10,6 +10,7 @@ Deck Anki **terpisah** untuk melanjutkan belajar **Minna no Nihongo I (Edisi ke-
 - **4 deck per pelajaran** dengan peran jelas: baca teori → hafalkan kata → latihan ketik → uji gaya JLPT.
 - **Furigana klik** — furigana tersembunyi secara default; klik kanji untuk memunculkan/menyembunyikannya.
 - **Latihan type-in** memakai kolom ketik native Anki — keyboard HP (AnkiDroid / AnkiMobile) muncul otomatis; jawaban boleh ditulis hiragana, katakana, atau romaji, lalu tekan **Tampilkan Jawaban**.
+- **Pola grammar** memakai singkatan peran (`KB` = Kata Benda, `KS` = Kata Sifat, `KK` = Kata Kerja, dst.) dengan footnote penjelas di setiap kartu.
 - **Simulasi JLPT** gaya N5/N4 awal: opsi A–D bisa diklik, pembahasan bahasa Indonesia, 4 varian soal (Bun no Bunpou 1, Yomi, Hyoki, Bun no Bunpou 2).
 - **Tampilan modern** — mode terang & gelap mengikuti aplikasi Anki, warna aksen berbeda tiap jenis deck, rapi di HP.
 

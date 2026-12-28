@@ -388,6 +388,9 @@ class LessonParser:
         par = re.match(r"^(\d+)\.\s*(.+)$", h3.strip())
         num = int(par.group(1)) if par else 0
         title = par.group(2).strip() if par else h3.strip()
+        # The book prefixes continuation headings with '……' (reply marker);
+        # inside a pattern title it is just noise, so drop it.
+        title = re.sub(r"^[\s\u3000]*……[\s\u3000]*", "", title).strip()
         if num == 0 and self.grammar and title_override is None:
             # continuation sub-heading inside the previous numbered section (e.g. L9 §1)
             prev = self.grammar.pop()

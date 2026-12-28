@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:44:47+00:00",
+ "generated_at": "2026-12-28T05:51:31+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -30,9 +30,9 @@
   },
   {
    "id": "C5",
-   "name": "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 8 CR-1 exceptions)",
+   "name": "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; role labels abbreviated KB/KS/KK with legend; 8 CR-1 exceptions)",
    "pass": true,
-   "detail": "sections=52 pola=52 latihan_grammar=44 rumpang_in_grammar=0 exceptions=[(11, 1), (14, 1), (14, 2), (17, 1), (18, 1), (19, 1), (20, 1), (20, 2)] "
+   "detail": "sections=52 pola=52 latihan_grammar=44 rumpang_in_grammar=0 exceptions=[(11, 1), (14, 1), (14, 2), (17, 1), (18, 1), (19, 1), (20, 1), (20, 2)] abbr_cards=43 "
   },
   {
    "id": "C6",
@@ -81,6 +81,6 @@
    "latihan_grammar": 44,
    "jlpt": 80
   },
-  "apkg_bytes": 1130714
+  "apkg_bytes": 1143002
  }
 }

@@ -1102,10 +1102,10 @@
   {
    "lesson": 12,
    "num": 4,
-   "title_md": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
-   "title_html": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
-   "title_reading": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
-   "title_plain": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／……Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_md": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_html": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_reading": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
+   "title_plain": "Kata Benda₁ と Kata Benda₂ と どちらが Kata Sifat ですか／Kata Benda₁／Kata Benda₂ の ほうが Kata Sifat です",
    "src_line": 182,
    "body": [
     {
@@ -1173,10 +1173,10 @@
   {
    "lesson": 12,
    "num": 5,
-   "title_md": "Kata Benda₁ [の 中(なか)] で 何(なに)／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
-   "title_html": "Kata Benda₁ [の <ruby>中<rt>なか</rt></ruby>] で <ruby>何<rt>なに</rt></ruby>／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
-   "title_reading": "Kata Benda₁ [の なか] で なに／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
-   "title_plain": "Kata Benda₁ [の 中] で 何／どこ／だれ／いつ が いちばん Kata Sifat ですか／……Kata Benda₂ が いちばん Kata Sifat です",
+   "title_md": "Kata Benda₁ [の 中(なか)] で 何(なに)／どこ／だれ／いつ が いちばん Kata Sifat ですか／Kata Benda₂ が いちばん Kata Sifat です",
+   "title_html": "Kata Benda₁ [の <ruby>中<rt>なか</rt></ruby>] で <ruby>何<rt>なに</rt></ruby>／どこ／だれ／いつ が いちばん Kata Sifat ですか／Kata Benda₂ が いちばん Kata Sifat です",
+   "title_reading": "Kata Benda₁ [の なか] で なに／どこ／だれ／いつ が いちばん Kata Sifat ですか／Kata Benda₂ が いちばん Kata Sifat です",
+   "title_plain": "Kata Benda₁ [の 中] で 何／どこ／だれ／いつ が いちばん Kata Sifat ですか／Kata Benda₂ が いちばん Kata Sifat です",
    "src_line": 201,
    "body": [
     {

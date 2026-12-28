@@ -61,6 +61,8 @@ ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; col
 hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px auto; background:linear-gradient(90deg, transparent, var(--line) 15%, var(--line) 85%, transparent); }
 .pattern { font-size:27px; font-weight:700; line-height:1.7; }
 .pattern.small { font-size:18px; font-weight:600; color:var(--muted); margin-bottom:10px; line-height:1.65; }
+.abbr-legend { font-size:12.5px; font-weight:500; color:var(--muted); line-height:1.65; margin-top:8px; letter-spacing:.01em; }
+.pattern.small .abbr-legend { font-size:11.5px; margin-top:5px; }
 .prompt { font-size:15px; color:var(--muted); margin-top:10px; }
 .prompt-block { margin:4px auto; }
 .rule { max-width:660px; margin:0 auto; }
@@ -129,6 +131,7 @@ html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs
   .chip { font-size:11px; padding:2px 11px; margin-bottom:12px; }
   .pattern { font-size:22px; }
   .pattern.small { font-size:16px; }
+  .abbr-legend { font-size:11.5px; }
   .rule p { font-size:17px; line-height:1.85; }
   .sentence { font-size:23px; line-height:2.1; }
   .prompt-block .line, .answer-block .line { font-size:21px; line-height:2.05; }
@@ -165,15 +168,57 @@ def guid_for(key):
 
 
 # ---------------- text helpers ----------------
-PLACEHOLDER_LABELS = r"Kata Benda(?:₁|₂)?(?:\s*\([^)]*\))?|Kata Kerja(?: Transitif)?|Kata Sifat|Kata Tanya|Kata Keterangan|Kata Bantu Bilangan"
+PLACEHOLDER_LABELS = (r"Kata Keterangan Bilangan(?:\s*\([^)]*\))?"
+                      r"|Kata Bantu Bilangan(?:\s*\([^)]*\))?"
+                      r"|Kata Kerja(?:₁|₂|₃)?(?: Transitif)?"
+                      r"|Kata Benda(?:₁|₂)?(?:\s*\([^)]*\))?"
+                      r"|Kata Sifat|Kata Tanya|Kata Keterangan")
+ABBR_DEFS = [("KB", "Kata Benda"), ("KS", "Kata Sifat"), ("KK", "Kata Kerja"),
+             ("KT", "Kata Tanya"), ("KKet", "Kata Keterangan"), ("KBil", "Kata Bantu Bilangan")]
+
+
+def abbr_role_label(label):
+    """Abbreviate a grammar role label: Kata Benda₁ -> KB₁, Kata Kerja Transitif -> KK Transitif."""
+    out = label
+    for full, abbr in (("Kata Keterangan Bilangan", "KKet Bilangan"),
+                       ("Kata Bantu Bilangan", "KBil"),
+                       ("Kata Kerja Transitif", "KK Transitif"),
+                       ("Kata Keterangan", "KKet"),
+                       ("Kata Benda", "KB"),
+                       ("Kata Sifat", "KS"),
+                       ("Kata Kerja", "KK"),
+                       ("Kata Tanya", "KT")):
+        out = out.replace(full, abbr)
+    return out
 
 
 def bracket_terms_md(text, title=False):
-    """Wrap grammar role labels in square brackets, e.g. Kata Benda₁ -> [Kata Benda₁].
-    In pattern titles, standalone 'tempat'/'Tempat' placeholders are wrapped too."""
+    """Wrap + abbreviate grammar role labels in square brackets, e.g.
+    Kata Benda₁ -> [KB₁], Kata Sifat -> [KS], Kata Kerja -> [KK].
+    Labels already inside pre-existing [...] are abbreviated in place; in pattern
+    titles standalone 'tempat'/'Tempat' placeholders are wrapped too."""
+    def _inside(m):
+        inner = m.group(1)
+        return "[" + re.sub(PLACEHOLDER_LABELS, lambda mm: abbr_role_label(mm.group(0)), inner) + "]"
+    text = re.sub(r"\[([^\[\]]+)\]", _inside, text)
     labels = PLACEHOLDER_LABELS + ("|Tempat|tempat" if title else "")
-    pat = re.compile(r"(?<!\[)(" + labels + r")")
-    return pat.sub(lambda m: f"[{m.group(1)}]", text)
+    pat = re.compile(r"(" + labels + r")")
+    return pat.sub(lambda m: f"[{abbr_role_label(m.group(1))}]", text)
+
+
+def abbr_used(text):
+    """Return ordered (abbr, meaning) pairs used inside [...] in rendered HTML."""
+    out = []
+    for abbr, meaning in ABBR_DEFS:
+        if re.search(r"\[" + re.escape(abbr) + r"(?![A-Za-z])", text):
+            out.append((abbr, meaning))
+    return out
+
+
+def abbr_legend_html(used):
+    if not used:
+        return ""
+    return '<div class="abbr-legend">' + " · ".join(f"{a} = {b}" for a, b in used) + "</div>"
 
 
 _KATA = {c: c - 0x60 for c in range(0x30A1, 0x30F7)}
@@ -762,12 +807,20 @@ def main():
         cloze_specs = {c["sec"]: c for c in CLOZE.get(n, [])}
         for g in d["grammar"]:
             sec = g["num"]
-            t_html = bracket_title(g)
+            title_base = bracket_title(g)
+            rule_html = render_rule_html(g)
+            tables_html = "".join(render_table_html(t) for t in g["tables"])
+            examples_html = render_examples_html(g, limit=2)
+            notes_html = "".join(f"<p>{to_ruby_html(bracket_terms_md(x['text']))}</p>" for x in g["notes"])
+            # Legend for abbreviations used anywhere in the grammar card; Meta
+            # (shown on Latihan Bunpou back) only needs the title's abbreviations.
+            t_meta = title_base + abbr_legend_html(abbr_used(title_base))
+            t_html = title_base + abbr_legend_html(abbr_used(title_base + rule_html + tables_html + notes_html))
             pola_fields = [
-                f"Pelajaran {n:02d}", f"Pola {sec}", t_html, render_rule_html(g),
-                "".join(render_table_html(t) for t in g["tables"]),
-                render_examples_html(g, limit=2),
-                "".join(f"<p>{to_ruby_html(bracket_terms_md(x['text']))}</p>" for x in g["notes"]),
+                f"Pelajaran {n:02d}", f"Pola {sec}", t_html, rule_html,
+                tables_html,
+                examples_html,
+                notes_html,
             ]
             notes.append({
                 "guid": guid_for(f"pola-L{n:02d}-{sec}"), "model": "pola", "fields": pola_fields,
@@ -788,7 +841,7 @@ def main():
                     lat_back = back + f'<div class="romaji">Romaji jawaban: {blank_romaji(spec["blank"])}</div>' + f'<div class="explain">{spec["exp"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
-                        "fields": [f"Pelajaran {n:02d}", "Latihan Bunpou", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Bunpou", t_meta, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
                         "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-bunpou", "grammar"],
                         "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan::Bunpou", "kind": "latihan_grammar", "lesson": n,
                         "key": f"latihan-grammar-L{n:02d}-{sec}", "cards": 1, "accepted": acc_list,

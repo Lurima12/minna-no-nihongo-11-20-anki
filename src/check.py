@@ -84,6 +84,13 @@ def main():
 
     # C5 grammar coverage (Grammar deck = Pola theory only; type-in is in Latihan::Grammar)
     gbad = []
+    ABBR_WANT = {"KB": "Kata Benda", "KS": "Kata Sifat", "KK": "Kata Kerja",
+                 "KT": "Kata Tanya", "KKet": "Kata Keterangan", "KBil": "Kata Bantu Bilangan"}
+
+    def _used_abbrs(text):
+        return [a for a in ABBR_WANT if re.search(r"\[" + re.escape(a) + r"(?![A-Za-z])", text)]
+
+    legend_cards = 0
     for n in LESSONS:
         for g in lessons[n]["grammar"]:
             sec = g["num"]
@@ -95,10 +102,33 @@ def main():
                 gbad.append(f"L{n} §{sec}: latihan_grammar={len(latg)} (has {len(g['examples'])} examples)")
             if not g["examples"] and ((n, sec) not in NO_CLOZE):
                 gbad.append(f"L{n} §{sec}: no examples but not in CR-1 exception list")
+            if len(pola) == 1:
+                x = pola[0]
+                all_html = "".join(x["fields"][2:7])
+                if re.search(r"\[Kata ", all_html):
+                    gbad.append(f"L{n} §{sec}: unabbreviated role label in pola fields")
+                used = _used_abbrs(all_html)
+                if used:
+                    legend_cards += 1
+                    tfield = x["fields"][2]
+                    if 'class="abbr-legend"' not in tfield:
+                        gbad.append(f"L{n} §{sec}: missing abbreviation legend")
+                    for a in used:
+                        if f"{a} = {ABBR_WANT[a]}" not in tfield:
+                            gbad.append(f"L{n} §{sec}: legend missing {a}")
+                if "……" in x["fields"][2]:
+                    gbad.append(f"L{n} §{sec}: '……' left in Pola title")
+            if g["examples"] and len(latg) == 1:
+                meta = latg[0]["fields"][2]
+                if re.search(r"\[Kata ", meta):
+                    gbad.append(f"L{n} §{sec}: unabbreviated role label in Latihan meta")
+                usedm = _used_abbrs(meta)
+                if usedm and ('class="abbr-legend"' not in meta or any(f"{a} = {ABBR_WANT[a]}" not in meta for a in usedm)):
+                    gbad.append(f"L{n} §{sec}: Latihan meta legend incomplete")
     stale_rumpang = sum(1 for x in notes if x["kind"] == "rumpang")
     if stale_rumpang:
         gbad.append(f"rumpang notes still present: {stale_rumpang}")
-    add("C5", "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 8 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in LESSONS)} pola={sum(1 for x in notes if x['kind']=='pola')} latihan_grammar={sum(1 for x in notes if x['kind']=='latihan_grammar')} rumpang_in_grammar={stale_rumpang} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
+    add("C5", "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; role labels abbreviated KB/KS/KK with legend; 8 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in LESSONS)} pola={sum(1 for x in notes if x['kind']=='pola')} latihan_grammar={sum(1 for x in notes if x['kind']=='latihan_grammar')} rumpang_in_grammar={stale_rumpang} exceptions={sorted(NO_CLOZE)} abbr_cards={legend_cards} " + "; ".join(gbad))
 
     # C6 JLPT simulation (Bun no Bunpou 1 + Yomi + Hyoki + Bun no Bunpou 2)
     jbad = []
