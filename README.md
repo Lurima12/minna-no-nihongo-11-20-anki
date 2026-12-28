@@ -20,8 +20,8 @@ Deck Anki **terpisah** untuk melanjutkan belajar **Minna no Nihongo I (Edisi ke-
 | Kosakata (dua arah JP↔ID) | 573 catatan · 1.146 kartu | Menghafal arti dan mengingat kembali kata Jepang (+ English gloss) |
 | Kosakata (satu arah JP→ID) | 13 kartu | Nama tempat/perayaan Pel. 12 & beberapa kata dengan petunjuk sama |
 | Grammar — Pola | 52 kartu | Ringkasan teori tata bahasa + tabel bentuk + contoh dari buku |
-| Latihan — Bunpou (type-in) | 44 kartu | Mengisi rumpang kalimat contoh buku dengan mengetik |
-| Latihan — Kotoba (type-in) | 504 kartu | Mengetik kata Jepang dari artinya |
+| Latihan — Bunpou (type-in) | 44 kartu | Mengisi rumpang kalimat contoh buku dengan mengetik (romaji jawaban tampil di belakang) |
+| Latihan — Kotoba (type-in) | 504 kartu | Mengetik kata Jepang dari artinya (romaji jawaban tampil di belakang) |
 | Simulasi JLPT | 80 soal | 8 soal/pelajaran: 4 Bun no Bunpou 1, 1 Yomi, 1 Hyoki, 2 Bun no Bunpou 2 |
 | **Total** | **1.266 catatan · 1.839 kartu** | |
 

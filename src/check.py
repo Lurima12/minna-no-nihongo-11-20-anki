@@ -5,6 +5,7 @@ import csv
 import datetime
 import glob
 import hashlib
+import html
 import json
 import os
 import re
@@ -103,6 +104,14 @@ def main():
     jbad = []
     jtotal = 0
     star_positions = {}
+    jletters = {}
+    opt_issues = []
+
+    def _plain_opt(h):
+        h2 = re.sub(r"<rt>.*?</rt>", "", h, flags=re.S)
+        h2 = re.sub(r"<[^>]+>", "", h2)
+        return html.unescape(h2)
+
     for n in LESSONS:
         items = [x for x in notes if x["kind"] == "jlpt" and x["lesson"] == n]
         vc = {}
@@ -139,9 +148,29 @@ def main():
                 jbad.append(f"{it['key']}: hyoki/yomi question missing q-target")
             if "derived" not in it["tags"]:
                 jbad.append(f"{it['key']}: missing derived tag")
+            if ans in "ABCD":
+                d = jletters.setdefault(variant, {})
+                d[ans] = d.get(ans, 0) + 1
+            for letter, inner in opts:
+                plain = _plain_opt(inner)
+                if re.search(r"[\(（][ぁ-んァ-ヶー][\)）]", plain):
+                    opt_issues.append(f"{it['key']}: literal reading parentheses in option {plain!r}")
+            if variant == "Bun no Bunpou 1" and ans in "ABCD":
+                kj = [bool(re.search(r"[\u4e00-\u9fff]", _plain_opt(inner))) for _, inner in opts]
+                aidx = "ABCD".index(ans)
+                if all(kj[j] != kj[aidx] for j in range(4) if j != aidx):
+                    opt_issues.append(f"{it['key']}: answer is the only option with/without kanji")
+        bun1_letters = sorted(x["fields"][5] for x in items if x["fields"][1] == "Bun no Bunpou 1")
+        if bun1_letters != ["A", "B", "C", "D"]:
+            jbad.append(f"L{n}: Bun no Bunpou 1 answer letters not one each A-D: {bun1_letters}")
     if len(star_positions) < 2:
         jbad.append(f"bunpou2 star position not varied: {star_positions}")
-    add("C6", "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} star_positions={dict(sorted(star_positions.items()))} " + "; ".join(jbad[:8]))
+    for variant, counts in jletters.items():
+        total_v = sum(counts.values())
+        if total_v >= 8 and max(counts.values()) > 0.45 * total_v:
+            jbad.append(f"{variant}: answer letters skewed {counts}")
+    jbad.extend(opt_issues)
+    add("C6", "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; answer letters balanced, no giveaway format; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} star_positions={dict(sorted(star_positions.items()))} answer_letters={ {k: dict(sorted(v.items())) for k, v in sorted(jletters.items())} } " + "; ".join(jbad[:8]))
 
     # C7 deck integrity
     apkg = os.path.join(EXPORT, "minna-11-20.apkg")
@@ -300,6 +329,11 @@ def main():
             lat_bad.append(f"{x['key']}: accepted invalid")
         if not x["fields"][3].strip() or not x["fields"][4].strip():
             lat_bad.append(f"{x['key']}: front/back empty")
+        rm = re.search(r'<div class="romaji">(?:Romaji jawaban: |Romaji: )?(.*?)</div>', x["fields"][4])
+        if "Romaji" not in x["fields"][4] or not rm:
+            lat_bad.append(f"{x['key']}: missing romaji on back")
+        elif re.search(r"[^\x00-\x7f]", html.unescape(rm.group(1))) or not rm.group(1).strip():
+            lat_bad.append(f"{x['key']}: romaji missing/non-ASCII: {html.unescape(rm.group(1))!r}")
         if "latihan" not in x["tags"]:
             lat_bad.append(f"{x['key']}: missing latihan tag")
         want_tag = "latihan-kotoba" if x["kind"] == "latihan_kosakata" else "latihan-bunpou"
@@ -326,7 +360,7 @@ def main():
                 leak_k.append(f"{x['key']}: answer {a!r} visible in prompt")
     if leak_k:
         lat_bad.extend(leak_k[:5])
-    add("C11", "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty; no answer leak in Kotoba prompt)", not lat_bad, f"latihan_kosakata={len(lat_k)} latihan_grammar={len(lat_g)} leaks={len(leak_k)} bad={len(lat_bad)} " + "; ".join(lat_bad[:6]))
+    add("C11", "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, romaji on back (ASCII), non-empty; no answer leak in Kotoba prompt)", not lat_bad, f"latihan_kosakata={len(lat_k)} latihan_grammar={len(lat_g)} leaks={len(leak_k)} bad={len(lat_bad)} " + "; ".join(lat_bad[:6]))
 
     passed = sum(1 for r in results if r["pass"])
     out = {

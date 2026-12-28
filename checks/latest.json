@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:17:08+00:00",
+ "generated_at": "2026-12-28T05:44:47+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -36,9 +36,9 @@
   },
   {
    "id": "C6",
-   "name": "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)",
+   "name": "JLPT simulation (per lesson: 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 = 8; answer letters balanced, no giveaway format; target blank (？) can sit in any blank; clickable options, answer + explanation, derived tag)",
    "pass": true,
-   "detail": "items=80 star_positions={1: 5, 2: 5, 3: 5, 4: 5} "
+   "detail": "items=80 star_positions={1: 5, 2: 5, 3: 5, 4: 5} answer_letters={'Bun no Bunpou 1': {'A': 10, 'B': 10, 'C': 10, 'D': 10}, 'Bun no Bunpou 2': {'A': 5, 'B': 5, 'C': 5, 'D': 5}, 'Hyoki': {'A': 2, 'B': 3, 'C': 3, 'D': 2}, 'Yomi': {'A': 3, 'B': 2, 'C': 2, 'D': 3}} "
   },
   {
    "id": "C7",
@@ -66,7 +66,7 @@
   },
   {
    "id": "C11",
-   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty; no answer leak in Kotoba prompt)",
+   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, romaji on back (ASCII), non-empty; no answer leak in Kotoba prompt)",
    "pass": true,
    "detail": "latihan_kosakata=504 latihan_grammar=44 leaks=0 bad=0 "
   }
@@ -81,6 +81,6 @@
    "latihan_grammar": 44,
    "jlpt": 80
   },
-  "apkg_bytes": 1110234
+  "apkg_bytes": 1130714
  }
 }

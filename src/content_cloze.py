@@ -10,7 +10,7 @@ exp   = Indonesian explanation shown on the back
 
 CLOZE = {
 11: [
- dict(sec=2, ex=0, blank="4(よっ)つ", exp="Kata bantu bilangan ～つ dipakai untuk menghitung benda secara umum: 4(よっ)つ = empat buah (dibaca よっつ)."),
+ dict(sec=2, ex=0, blank="4(よっ)つ", exp="Kata bantu bilangan ～つ dipakai untuk menghitung benda secara umum: 4つ (dibaca よっつ) = empat buah."),
  dict(sec=3, ex=0, blank="に", exp="Pola Kata Keterangan Bilangan (jangka waktu) に ～回 Kata Kerja: partikel に menandai periode/frekuensi (1か月に 2回 = dua kali sebulan)."),
  dict(sec=4, ex=0, blank="だけ", exp="だけ berarti 'hanya' dan diletakkan setelah kata benda/kata keterangan bilangan: 1人だけ = hanya satu orang."),
 ],

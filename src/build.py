@@ -14,7 +14,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from parse_md import to_ruby_html, base_reading, strip_ruby_md, RE_RUBY  # noqa: E402
+from parse_md import to_ruby_html, base_reading, strip_ruby_md, RE_RUBY, RE_RUBY_DIGIT  # noqa: E402
 from content_en import EN  # noqa: E402
 from content_cloze import CLOZE  # noqa: E402
 from content_jlpt import JLPT  # noqa: E402
@@ -106,6 +106,8 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 input#typeans { display:block; width:100%; font:inherit; font-size:24px; text-align:center; padding:9px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
 input#typeans:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
 .typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
+.romaji { font-size:16px; color:var(--muted); font-style:italic; letter-spacing:.02em; margin:-4px 0 8px; }
+.answer-block .romaji { margin-top:10px; margin-bottom:2px; }
 .answer-block { margin-top:4px; }
 .nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card,
 html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs-theme="dark"] .card, html[data-bs-theme="dark"] .mn {
@@ -575,6 +577,7 @@ def bracket_title(g):
 
 def ruby_keep(s):
     """Like to_ruby_html but keeps leading/trailing spaces (needed when joining sentence fragments)."""
+    s = RE_RUBY_DIGIT.sub(lambda m: f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>", s)
     return RE_RUBY.sub(lambda m: f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>", s)
 
 
@@ -612,6 +615,96 @@ def render_bunpou2(sentence_md, opts_md, seq, star):
         full += ruby_keep(parts[k]) + frag
     full += ruby_keep(parts[4])
     return f'<div class="line">{q}</div>', f'<div class="line">{full}</div>', seq[star]
+
+
+
+# ---------------- kana -> romaji (Hepburn / wapuro style) ----------------
+_R_HIRA = {
+ "あ":"a","い":"i","う":"u","え":"e","お":"o",
+ "か":"ka","き":"ki","く":"ku","け":"ke","こ":"ko",
+ "さ":"sa","し":"shi","す":"su","せ":"se","そ":"so",
+ "た":"ta","ち":"chi","つ":"tsu","て":"te","と":"to",
+ "な":"na","に":"ni","ぬ":"nu","ね":"ne","の":"no",
+ "は":"ha","ひ":"hi","ふ":"fu","へ":"he","ほ":"ho",
+ "ま":"ma","み":"mi","む":"mu","め":"me","も":"mo",
+ "や":"ya","ゆ":"yu","よ":"yo",
+ "ら":"ra","り":"ri","る":"ru","れ":"re","ろ":"ro",
+ "わ":"wa","を":"wo","ん":"n",
+ "が":"ga","ぎ":"gi","ぐ":"gu","げ":"ge","ご":"go",
+ "ざ":"za","じ":"ji","ず":"zu","ぜ":"ze","ぞ":"zo",
+ "だ":"da","ぢ":"ji","づ":"zu","で":"de","ど":"do",
+ "ば":"ba","び":"bi","ぶ":"bu","べ":"be","ぼ":"bo",
+ "ぱ":"pa","ぴ":"pi","ぷ":"pu","ぺ":"pe","ぽ":"po",
+ "ゔ":"vu","ゃ":"ya","ゅ":"yu","ょ":"yo","ぁ":"a","ぃ":"i","ぅ":"u","ぇ":"e","ぉ":"o","ゎ":"wa",
+}
+_R_DIG = {
+ "きゃ":"kya","きゅ":"kyu","きょ":"kyo","しゃ":"sha","しゅ":"shu","しょ":"sho",
+ "ちゃ":"cha","ちゅ":"chu","ちょ":"cho","にゃ":"nya","にゅ":"nyu","にょ":"nyo",
+ "ひゃ":"hya","ひゅ":"hyu","ひょ":"hyo","みゃ":"mya","みゅ":"myu","みょ":"myo",
+ "りゃ":"rya","りゅ":"ryu","りょ":"ryo","ぎゃ":"gya","ぎゅ":"gyu","ぎょ":"gyo",
+ "じゃ":"ja","じゅ":"ju","じょ":"jo","びゃ":"bya","びゅ":"byu","びょ":"byo",
+ "ぴゃ":"pya","ぴゅ":"pyu","ぴょ":"pyo",
+ "ふぁ":"fa","ふぃ":"fi","ふぇ":"fe","ふぉ":"fo","てぃ":"ti","でぃ":"di",
+ "うぃ":"wi","うぇ":"we","うぉ":"wo","しぇ":"she","じぇ":"je","ちぇ":"che",
+ "ゔぁ":"va","ゔぃ":"vi","ゔぇ":"ve","ゔぉ":"vo","ゔゅ":"vyu",
+}
+
+def kana_to_romaji(s):
+    """Convert kana (hiragana/katakana) to Hepburn/wapuro-style romaji.
+    Long vowels follow wapuro spelling (おう→ou, ー repeats the vowel)."""
+    hira = "".join(chr(ord(c) - 0x60) if 0x30A1 <= ord(c) <= 0x30F6 else c for c in s)
+    out, i, n = [], 0, len(hira)
+    while i < n:
+        c = hira[i]
+        if c == "っ":
+            step, nxt = 0, None
+            if i + 2 < n and hira[i + 1:i + 3] in _R_DIG:
+                nxt, step = _R_DIG[hira[i + 1:i + 3]], 2
+            elif i + 1 < n and hira[i + 1] in _R_HIRA and hira[i + 1] not in "ゃゅょ":
+                nxt, step = _R_HIRA[hira[i + 1]], 1
+            if nxt:
+                out.append(("t" + nxt) if nxt.startswith("ch") else nxt[0] + nxt)
+            i += 1 + step
+            continue
+        if c == "ー":
+            for ch in reversed("".join(out)):
+                if ch in "aiueo":
+                    out.append(ch)
+                    break
+            i += 1
+            continue
+        if i + 1 < n and hira[i:i + 2] in _R_DIG:
+            out.append(_R_DIG[hira[i:i + 2]]); i += 2; continue
+        if c in _R_HIRA:
+            out.append(_R_HIRA[c]); i += 1; continue
+        out.append(c); i += 1
+    res = "".join(out)
+    for a, b in (("。", "."), ("、", ", "), ("？", "?"), ("！", "!"), ("・", ", "),
+                 ("…", "..."), ("～", "~"), ("―", "-"), ("「", "\""), ("」", "\"")):
+        res = res.replace(a, b)
+    res = res.replace("[", "(").replace("]", ")")
+    res = re.sub(r"\s+", " ", res)
+    res = re.sub(r"\s+([.,?!])", r"\1", res)
+    return res.strip()
+
+
+def blank_romaji(blank):
+    """Romaji for a cloze blank (expands 漢字(かな), keeps spaces)."""
+    b = blank
+    if "じゃ(では)" in b:
+        b = b.replace("じゃ(では)", "じゃ")
+    b = re.sub(r"(?:[\u4e00-\u9fff々]+|[0-9]+)\(([\u3041-\u309f\u30a0-\u30ffー]+)\)", r"\1", b)
+    b = b.replace("[", "").replace("]", "")
+    return kana_to_romaji(b).strip()
+
+
+
+def place_answer(opts, ans, target):
+    """Move the correct option to index `target` (0=A..3=D), keeping the other
+    options in their relative order. Returns (new_opts, new_ans_index)."""
+    correct = opts[ans]
+    rest = [o for j, o in enumerate(opts) if j != ans]
+    return rest[:target] + [correct] + rest[target:], target
 
 
 def main():
@@ -653,7 +746,8 @@ def main():
                     hint_html = f' <span class="hint">({v["hint"]})</span>' if v.get("hint") else ""
                     prompt_id = mask_answer_text(v["meaning_id"], [acc])
                     lat_front = f'<div class="meaning big">{prompt_id}{hint_html}</div><div class="en">{en}</div>'
-                    lat_back = f'<div class="term">{v["term"]}</div><div class="reading">{v["reading"]}</div><div class="meaning">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
+                    romaji_k = kana_to_romaji(re.sub(r"[\s\u3000]", " ", v["reading"]).strip())
+                    lat_back = f'<div class="term">{v["term"]}</div><div class="reading">{v["reading"]}</div><div class="romaji">Romaji: {romaji_k}</div><div class="meaning">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
                     if v["note"]:
                         lat_back += f'<div class="note">{v["note"]}</div>'
                     notes.append({
@@ -691,7 +785,7 @@ def main():
                 if not acc_list or any(not KANA_ONLY_RE.match(a) for a in acc_list):
                     problems.append(f"L{n} §{sec}: invalid latihan accepted answers {acc_list!r}")
                 else:
-                    lat_back = back + f'<div class="explain">{spec["exp"]}</div>'
+                    lat_back = back + f'<div class="romaji">Romaji jawaban: {blank_romaji(spec["blank"])}</div>' + f'<div class="explain">{spec["exp"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
                         "fields": [f"Pelajaran {n:02d}", "Latihan Bunpou", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
@@ -713,17 +807,18 @@ def main():
             if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or not (0 <= it["ans"] < 4):
                 problems.append(f"L{n} JLPT {k}: invalid options/answer")
             letters = "ABCD"
+            opts, ans_idx = place_answer(it["opts"], it["ans"], ((k - 1) + n) % 4)
             opts_html = "".join(
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
-                for j, o in enumerate(it["opts"]))
-            ans_text = to_ruby_html(it["opts"][it["ans"]])
+                for j, o in enumerate(opts))
+            ans_text = to_ruby_html(opts[ans_idx])
             q_html = format_dialogue_html(it["q"])
             full = format_dialogue_html(it["q"], f'<span class="ans">{ans_text}</span>')
-            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 1", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 1", f"Pola {it['ref']}", q_html, opts_html, letters[ans_idx], ans_text, full, it["exp"]]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou1"],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": it["ans"], "variant": "Bun no Bunpou 1",
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": ans_idx, "variant": "Bun no Bunpou 1",
             })
 
         hy = HYOKI.get(n, [])
@@ -738,21 +833,23 @@ def main():
             sent_html, target = render_hyoki_sentence(it["sentence"])
             instr = "＿＿の ことばの よみかたは どれですか。" if variant == "Yomi" else "＿＿の ことばは どう かきますか。"
             q_html = f'<div class="line">{sent_html}</div><div class="line inst">{instr}</div>'
+            ans_pos = (n + (0 if it["kind"] == "reading" else 2)) % 4
+            opts, ans_idx = place_answer(it["opts"], it["ans"], ans_pos)
             opts_html = "".join(
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
-                for j, o in enumerate(it["opts"]))
+                for j, o in enumerate(opts))
             if variant == "Hyoki":
                 # whole-word ruby works for kanji + okurigana (e.g. 静か(しずか))
-                ans_text = f'<ruby>{it["opts"][it["ans"]]}<rt>{target}</rt></ruby>'
+                ans_text = f'<ruby>{opts[ans_idx]}<rt>{target}</rt></ruby>'
                 full = f'<div class="line">{sent_html}</div><div class="line reply">{target} → {ans_text}</div>'
             else:
-                ans_text = to_ruby_html(it["opts"][it["ans"]])
+                ans_text = to_ruby_html(opts[ans_idx])
                 full = f'<div class="line">{sent_html}</div><div class="line reply"><span class="q-target">{to_ruby_html(target)}</span> → {ans_text}</div>'
-            fields = [f"Pelajaran {n:02d}", variant, "Hyoki/Yomi", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            fields = [f"Pelajaran {n:02d}", variant, "Hyoki/Yomi", q_html, opts_html, letters[ans_idx], ans_text, full, it["exp"]]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-hyoki-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "hyoki-yomi", variant.lower()],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-hyoki-{k}", "cards": 1, "ans": it["ans"], "variant": variant,
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-hyoki-{k}", "cards": 1, "ans": ans_idx, "variant": variant,
             })
 
         bp = BUNPOU2.get(n, [])
@@ -765,17 +862,26 @@ def main():
                 problems.append(f"L{n} BUNPOU2 {k}: invalid options/sequence/star")
                 continue
             letters = "ABCD"
+            # Balance answer letters across the deck (5 each A-D) by permuting display
+            # order while remapping seq; star position (blank) is unchanged.
+            ans_pos = (n + 2 * (k - 1)) % 4
+            old_ans = seq[star]
+            rest = [j for j in range(4) if j != old_ans]
+            new_order = rest[:ans_pos] + [old_ans] + rest[ans_pos:]
+            opts = [it["opts"][j] for j in new_order]
+            old_to_new = {old: new for new, old in enumerate(new_order)}
+            seq = [old_to_new[j] for j in seq]
             try:
-                q_html, full_html, ans_idx = render_bunpou2(it["sentence"], it["opts"], seq, star)
+                q_html, full_html, ans_idx = render_bunpou2(it["sentence"], opts, seq, star)
             except ValueError as e:
                 problems.append(f"L{n} BUNPOU2 {k}: {e}")
                 continue
             opts_html = "".join(
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
-                for j, o in enumerate(it["opts"]))
-            ans_text = to_ruby_html(it["opts"][ans_idx])
+                for j, o in enumerate(opts))
+            ans_text = to_ruby_html(opts[ans_idx])
             exp_clean = re.sub(r"\s*？ = .*$", "", it["exp"]).rstrip()
-            exp_text = f"{exp_clean} ？ = {strip_ruby_md(it['opts'][ans_idx])}."
+            exp_text = f"{exp_clean} ？ = {strip_ruby_md(opts[ans_idx])}."
             fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 2", "Bun no Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-bunpou2-{k}"), "model": "jlpt", "fields": fields,

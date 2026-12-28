@@ -17,6 +17,7 @@ DATA = os.path.join(ROOT, "data")
 KANJI = r"\u4e00-\u9fff々〆ヶ"
 KANA = r"\u3041-\u309f\u30a0-\u30ff\u30fc"
 RE_RUBY = re.compile(rf"([{KANJI}]+)\(([{KANA}]+)\)")
+RE_RUBY_DIGIT = re.compile(rf"([0-9０-９])\(([{KANA}]+)\)")
 RE_KANJI = re.compile(rf"[{KANJI}]")
 RE_SEP = re.compile(r"^\|[\s\-:|]+\|$")
 CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕"
@@ -36,8 +37,10 @@ def strip_ruby_md(s):
 
 
 def to_ruby_html(s):
-    """Convert md inline furigana 漢字(かんじ) to <ruby>. Escapes nothing else."""
+    """Convert md inline furigana 漢字(かんじ) to <ruby>. Escapes nothing else.
+    Digit+counter forms like 4(よっ)つ also become ruby (over the digit)."""
     s = s.strip()
+    s = RE_RUBY_DIGIT.sub(lambda m: f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>", s)
     return RE_RUBY.sub(lambda m: f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>", s)
 
 

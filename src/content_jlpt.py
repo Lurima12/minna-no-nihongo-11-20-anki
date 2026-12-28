@@ -7,8 +7,8 @@ ref = grammar section number in the same lesson.
 
 JLPT = {
 11: [
- dict(q="りんごを ＿＿ 買(か)いました。", opts=["4つ(よっつ)", "4人(よにん)", "4台(よだい)", "4枚(よまい)"], ans=0, ref=2,
-      exp="Kata bantu bilangan ～つ menghitung benda umum: りんごを 4つ = empat buah apel."),
+ dict(q="りんごを ＿＿ 買(か)いました。", opts=["よっつ", "よにん", "よだい", "よまい"], ans=0, ref=2,
+      exp="Kata bantu bilangan ～つ menghitung benda umum: りんごを 4つ (よっつ) = empat buah apel."),
  dict(q="1か月(げつ) ＿＿ 2回(かい) 映画(えいが)を 見(み)ます。", opts=["に", "で", "を", "へ"], ans=0, ref=3,
       exp="Pola jangka waktu に ～回: partikel に menandai periode (1か月に 2回 = dua kali sebulan)."),
  dict(q="休(やす)みは 日曜日(にちようび) ＿＿ です。", opts=["だけ", "ぐらい", "どのくらい", "いちばん"], ans=0, ref=4,
@@ -23,8 +23,8 @@ JLPT = {
       exp="あまり + bentuk lampau negatif: 簡単じゃ ありませんでした = (kemarin) tidak begitu mudah."),
  dict(q="この 車(くるま)は あの 車(くるま) ＿＿ 大(おお)きいです。", opts=["より", "ほうが", "いちばん", "ずっと"], ans=0, ref=3,
       exp="Pola A は B より Kata Sifat: より menandai pembanding (lebih besar daripada mobil itu)."),
- dict(q="日本料理(にほんりょうり) ＿＿ 何(なに)が いちばん おいしいですか。", opts=["の 中(なか)で", "で", "より", "ほど"], ans=0, ref=5,
-      exp="Pola [～の 中] で 何が いちばん Kata Sifat: の 中で membatasi kelompok pembanding."),
+ dict(q="日本料理(にほんりょうり) ＿＿ 何(なに)が いちばん おいしいですか。", opts=["の なかで", "で", "より", "ほど"], ans=0, ref=5,
+      exp="Pola [～の 中] で 何が いちばん Kata Sifat: の なかで membatasi kelompok pembanding."),
 ],
 13: [
  dict(q="わたしは パソコン ＿＿ 欲(ほ)しいです。", opts=["が", "を", "に", "で"], ans=0, ref=1,
@@ -33,8 +33,8 @@ JLPT = {
       exp="Bentuk ます (tanpa ます) + たいです: 行きます → 行きたいです (ingin pergi)."),
  dict(q="神戸(こうべ)へ インド料理(りょうり)を ＿＿ 行(い)きます。", opts=["食(た)べに", "食(た)べて", "食(た)べた", "食(た)べる"], ans=0, ref=3,
       exp="Bentuk ます tanpa ます + に 行きます: 食べに 行きます = pergi untuk makan."),
- dict(q="のどが かわきましたから、＿＿ 飲(の)みたいです。", opts=["何(なに)か", "どこか", "だれか", "いつか"], ans=0, ref=4,
-      exp="何か = 'sesuatu' (hal yang tidak ditentukan): 何か 飲みたいです = ingin minum sesuatu."),
+ dict(q="のどが かわきましたから、＿＿ 飲(の)みたいです。", opts=["なにか", "どこか", "だれか", "いつか"], ans=0, ref=4,
+      exp="何か (なにか) = 'sesuatu' (hal yang tidak ditentukan): なにか 飲みたいです = ingin minum sesuatu."),
 ],
 14: [
  dict(q="ここに 名前(なまえ)を ＿＿ ください。", opts=["書(か)いて", "書(か)く", "書(か)いた", "書(か)き"], ans=0, ref=3,
