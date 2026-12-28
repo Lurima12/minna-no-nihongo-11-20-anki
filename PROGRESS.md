@@ -12,7 +12,7 @@ blocked by:     none; GUI import / screenshot not run (no display in shell)
 
 ## Summary
 
-Deck Anki **terpisah** untuk Minna no Nihongo I **Pelajaran 11–20** (file baru, root deck `Minna no Nihongo I (Pelajaran 11 - 20)`), tanpa mengubah deck 1–10. Empat tujuan: Kosakata (hafalan), Grammar (teori Pola), Latihan type-in (Bunpo + Kotoba), Simulasi JLPT (pilihan ganda klik-able; varian Bun no Bunpou 1, Yomi, Hyoki, Bunpou 2 ★).
+Deck Anki **terpisah** untuk Minna no Nihongo I **Pelajaran 11–20** (file baru, root deck `Minna no Nihongo I (Pelajaran 11 - 20)`), tanpa mengubah deck 1–10. Empat tujuan: Kosakata (hafalan), Grammar (teori Pola), Latihan type-in (Bunpou + Kotoba), Simulasi JLPT (pilihan ganda klik-able; varian Bun no Bunpou 1, Yomi, Hyoki, Bun no Bunpou 2 ★).
 
 ## Milestones
 
@@ -26,7 +26,7 @@ Deck Anki **terpisah** untuk Minna no Nihongo I **Pelajaran 11–20** (file baru
 
 ## Coverage per lesson (`data/coverage.json`)
 
-| Pel. | Vocab | 2 arah | 1 arah | Pola | JLPT | Latihan Kotoba | Latihan Bunpo | Kartu |
+| Pel. | Vocab | 2 arah | 1 arah | Pola | JLPT | Latihan Kotoba | Latihan Bunpou | Kartu |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 11 | 94 | 94 | 0 | 4 | 8 | 78 | 3 | 281 |
 | 12 | 63 | 52 | 11 | 6 | 8 | 45 | 6 | 180 |
@@ -40,13 +40,13 @@ Deck Anki **terpisah** untuk Minna no Nihongo I **Pelajaran 11–20** (file baru
 | 20 | 22 | 22 | 0 | 3 | 8 | 19 | 1 | 75 |
 | **Total** | **586** | **573** | **13** | **52** | **80** | **504** | **44** | **1839** |
 
-Notes: `Latihan Bunpo` = 44 bagian IV yang punya contoh bernomor; 8 bagian tanpa contoh = CR-1 (hanya Pola): L11 §1, L14 §1, L14 §2, L17 §1, L18 §1, L19 §1, L20 §1, L20 §2. `Latihan Kotoba` = 504 dari 573 note dua arah (bacaan kana bersih; sisanya mengandung Latin/angka). `1 arah` = 11 referensi Pel. 12 (10 nama tempat/perayaan + ジャパン) + 熱が あります (L17) + 茶道 (L19). `JLPT` = per pelajaran 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★.
+Notes: `Latihan Bunpou` = 44 bagian IV yang punya contoh bernomor; 8 bagian tanpa contoh = CR-1 (hanya Pola): L11 §1, L14 §1, L14 §2, L17 §1, L18 §1, L19 §1, L20 §1, L20 §2. `Latihan Kotoba` = 504 dari 573 note dua arah (bacaan kana bersih; sisanya mengandung Latin/angka). `1 arah` = 11 referensi Pel. 12 (10 nama tempat/perayaan + ジャパン) + 熱が あります (L17) + 茶道 (L19). `JLPT` = per pelajaran 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bun no Bunpou 2 ★.
 
 ## Key decisions
 
 - 2026-12-28 — Project terpisah `minna-11-20-anki`; root deck `Minna no Nihongo I (Pelajaran 11 - 20)`; GUID seed `minna11-20`; apkg `export/minna-11-20.apkg`; deck 1–10 tidak disentuh.
-- 2026-12-28 — Pipeline, note type, template, CSS, tema terang/gelap, furigana klik, Latihan native `{{type:Typed}}` (tanpa tombol Periksa), JLPT klik-able + varian Bun no Bunpou 1 / Yomi / Hyoki / Bunpou 2 ★ diadopsi dari project 1–10 (sesuai keputusan user sebelumnya).
-- 2026-12-28 — CR-1(11–20): 8 bagian tanpa contoh bernomor → tanpa Latihan Bunpo.
+- 2026-12-28 — Pipeline, note type, template, CSS, tema terang/gelap, furigana klik, Latihan native `{{type:Typed}}` (tanpa tombol Periksa), JLPT klik-able + varian Bun no Bunpou 1 / Yomi / Hyoki / Bun no Bunpou 2 ★ diadopsi dari project 1–10 (sesuai keputusan user sebelumnya).
+- 2026-12-28 — CR-1(11–20): 8 bagian tanpa contoh bernomor → tanpa Latihan Bunpou.
 - 2026-12-28 — Pel. 20 tabel `Ucapan dalam gambar` (5 baris) = teks referensi budaya, tidak dijadikan kartu; Pel. 12 tabel `Nama tempat/perayaan (Jepang)` (10 baris) → kartu satu arah JP→bacaan; contoh L18 §2 `(frase Kata Benda: …)` dipisah ke baris terjemahan + furigana editorial.
 - 2026-12-28 — Crosscheck: 21 temuan (2 md-error: L13 `makasan`, L14 `切符売(きっぷう)り場(ば)`; 19 typo buku) diperbaiki di `source/`; baseline di `source/original/`.
 - 2026-12-28 — `KANJI_RUN_RE` menerima angka sebelum furigana (`4(よっ)つ` → `よっつ`) untuk Latihan accepted.
@@ -82,7 +82,7 @@ Notes: `Latihan Bunpo` = 44 bagian IV yang punya contoh bernomor; 8 bagian tanpa
 
 ## Known issues
 
-- None failing. Catatan: 8 bagian grammar tanpa contoh tidak punya kartu Latihan Bunpo (hanya Pola).
+- None failing. Catatan: 8 bagian grammar tanpa contoh tidak punya kartu Latihan Bunpou (hanya Pola).
 - Interaksi JS (klik opsi JLPT, furigana klik) paling andal di aplikasi Anki; AnkiWeb dukungan JS terbatas.
 
 ## Build / run / review

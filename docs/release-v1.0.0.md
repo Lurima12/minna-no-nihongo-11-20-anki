@@ -8,10 +8,10 @@ Rilis pertama deck Anki interaktif untuk **Minna no Nihongo I Pelajaran 11–20*
 ## Yang ada di versi ini (1.266 catatan · 1.839 kartu)
 - **Kosakata**: 586 catatan — 573 dua arah JP↔ID + English gloss, 13 satu arah (11 referensi Pel. 12, `熱が あります`, `茶道`).
 - **Grammar (Pola)**: 52 kartu teori tata bahasa; label peran dalam kurung siku (`[Kata Benda₁]`, `[Kata Kerja]`), tanda `+` pada judul pola, garis pemisah antar sub-poin, contoh dialog dengan panah `→`.
-- **Latihan (type-in)**: `Latihan::Bunpo` 44 kartu (isi rumpang) + `Latihan::Kotoba` 504 kartu (arti → kata Jepang). Kolom ketik native Anki (`{{type:Typed}}`) — keyboard HP muncul otomatis; ketik hiragana/katakana/romaji lalu tekan **Tampilkan Jawaban**.
-- **Simulasi JLPT**: 80 soal (8/pelajaran) — 4 Bun no Bunpou 1, 1 Yomi (baca kanji), 1 Hyoki (tulis kanji), 2 Bunpou 2 ★ (susun kalimat; posisi ★ bervariasi). Opsi A–D bisa diklik, pembahasan Indonesia, kanji ber-ruby.
+- **Latihan (type-in)**: `Latihan::Bunpou` 44 kartu (isi rumpang) + `Latihan::Kotoba` 504 kartu (arti → kata Jepang). Kolom ketik native Anki (`{{type:Typed}}`) — keyboard HP muncul otomatis; ketik hiragana/katakana/romaji lalu tekan **Tampilkan Jawaban**.
+- **Simulasi JLPT**: 80 soal (8/pelajaran) — 4 Bun no Bunpou 1, 1 Yomi (baca kanji), 1 Hyoki (tulis kanji), 2 Bun no Bunpou 2 ★ (susun kalimat; posisi ★ bervariasi). Opsi A–D bisa diklik, pembahasan Indonesia, kanji ber-ruby.
 - **Tampilan**: panel centered, aksen warna per kategori (Kosakata terakota, Grammar teal, JLPT indigo, Latihan plum), mengikuti tema terang/gelap aplikasi Anki, responsif di HP, furigana klik (default tersembunyi).
-- **Struktur per pelajaran**: `Grammar`, `Kosakata`, `Latihan` (→ `Bunpo`, `Kotoba`), `Simulasi JLPT`.
+- **Struktur per pelajaran**: `Grammar`, `Kosakata`, `Latihan` (→ `Bunpou`, `Kotoba`), `Simulasi JLPT`.
 - Sumber sudah di-crosscheck baris-per-baris terhadap PDF buku: 21 temuan diperbaiki (2 md-error + 19 typo buku; `CROSSCHECK.md`).
 
 ## Cara pasang

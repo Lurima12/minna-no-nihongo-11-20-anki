@@ -1,4 +1,4 @@
-"""Cloze (Latihan Bunpo) definitions for Pelajaran 11–20: one per grammar section
+"""Cloze (Latihan Bunpou) definitions for Pelajaran 11–20: one per grammar section
 that has at least one numbered example (44 of 52; CR-1 exceptions: L11 §1,
 L14 §1, L14 §2, L17 §1, L18 §1, L19 §1, L20 §1, L20 §2 carry no example sentence).
 

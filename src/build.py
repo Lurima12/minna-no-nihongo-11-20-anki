@@ -694,9 +694,9 @@ def main():
                     lat_back = back + f'<div class="explain">{spec["exp"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
-                        "fields": [f"Pelajaran {n:02d}", "Latihan Bunpo", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
-                        "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-bunpo", "grammar"],
-                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan::Bunpo", "kind": "latihan_grammar", "lesson": n,
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Bunpou", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
+                        "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-bunpou", "grammar"],
+                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan::Bunpou", "kind": "latihan_grammar", "lesson": n,
                         "key": f"latihan-grammar-L{n:02d}-{sec}", "cards": 1, "accepted": acc_list,
                     })
             elif (n, sec) not in NO_CLOZE_SECTIONS:
@@ -705,7 +705,7 @@ def main():
             if not any(g["num"] == sec for g in d["grammar"]):
                 problems.append(f"L{n}: cloze spec for missing section {sec}")
 
-        # ---- JLPT simulation: Bun no Bunpou 1 (4) + Yomi/Hyoki (2) + Bunpou 2 ★ (2) ----
+        # ---- JLPT simulation: Bun no Bunpou 1 (4) + Yomi/Hyoki (2) + Bun no Bunpou 2 ★ (2) ----
         items = JLPT.get(n, [])
         if len(items) != 4:
             problems.append(f"L{n}: JLPT Bun no Bunpou 1 items = {len(items)} (expected 4)")
@@ -776,11 +776,11 @@ def main():
             ans_text = to_ruby_html(it["opts"][ans_idx])
             exp_clean = re.sub(r"\s*★ = .*$", "", it["exp"]).rstrip()
             exp_text = f"{exp_clean} ★ = {strip_ruby_md(it['opts'][ans_idx])}."
-            fields = [f"Pelajaran {n:02d}", "Bunpou 2 ★", "Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
+            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 2 ★", "Bun no Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-bunpou2-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou2"],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-bunpou2-{k}", "cards": 1, "ans": ans_idx, "variant": "Bunpou 2 ★",
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-bunpou2-{k}", "cards": 1, "ans": ans_idx, "variant": "Bun no Bunpou 2 ★",
             })
 
     if problems:
@@ -832,8 +832,8 @@ def main():
         deck_objs[pel] = d_pel
         for sub, desc in (("Kosakata", f"Pelajaran {n:02d} — Kosakata & ungkapan & tabel referensi (dua arah, JP↔ID, + English)."),
                           ("Grammar", f"Pelajaran {n:02d} — penjelasan/teori pola tata bahasa (Pola); kartu isian ada di Latihan."),
-                          ("Latihan", f"Pelajaran {n:02d} — latihan type-in gabungan: Bunpo + Kotoba (klik untuk campur, atau pilih subdeck Bunpo/Kotoba untuk fokus)."),
-                          ("Latihan::Bunpo", f"Pelajaran {n:02d} — latihan type-in grammar: isi bagian rumpang ［ ］; jawaban hiragana/katakana/romaji."),
+                          ("Latihan", f"Pelajaran {n:02d} — latihan type-in gabungan: Bunpou + Kotoba (klik untuk campur, atau pilih subdeck Bunpou/Kotoba untuk fokus)."),
+                          ("Latihan::Bunpou", f"Pelajaran {n:02d} — latihan type-in grammar: isi bagian rumpang ［ ］; jawaban hiragana/katakana/romaji."),
                           ("Latihan::Kotoba", f"Pelajaran {n:02d} — latihan type-in kosakata: arti → ketik kata Jepang; jawaban hiragana/katakana/romaji."),
                           ("Simulasi JLPT", f"Pelajaran {n:02d} — soal pilihan ganda gaya JLPT N5; opsi A–D bisa diklik (turunan, bukan soal asli).")):
             name = f"{pel}::{sub}"
@@ -877,7 +877,7 @@ def main():
             "jlpt_bunpou1": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 1"),
             "jlpt_yomi": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Yomi"),
             "jlpt_hyoki": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Hyoki"),
-            "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bunpou 2 ★"),
+            "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 2 ★"),
             "latihan_kosakata": sum(1 for x in lnotes if x["kind"] == "latihan_kosakata"),
             "latihan_grammar": sum(1 for x in lnotes if x["kind"] == "latihan_grammar"),
             "cards": sum(x["cards"] for x in lnotes),

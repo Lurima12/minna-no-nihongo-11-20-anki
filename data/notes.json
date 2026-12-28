@@ -4882,7 +4882,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 11",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Cara penggunaan [Kata Keterangan] Bilangan",
    "<div class=\"line\">りんごを <span class=\"blank\">［ ］</span> <ruby>買<rt>か</rt></ruby>いました。</div>",
    "<div class=\"line\">りんごを <span class=\"ans\">4(よっ)つ</span> <ruby>買<rt>か</rt></ruby>いました。</div><div class=\"line id\">Membeli empat buah apel.</div><div class=\"explain\">Kata bantu bilangan ～つ dipakai untuk menghitung benda secara umum: 4(よっ)つ = empat buah (dibaca よっつ).</div>",
@@ -4892,10 +4892,10 @@
   "tags": [
    "pelajaran-11",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 11,
   "key": "latihan-grammar-L11-2",
@@ -4932,7 +4932,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 11",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Keterangan] Bilangan (jangka waktu) に ―<ruby>回<rt>かい</rt></ruby> + [Kata Kerja]",
    "<div class=\"line\">1か<ruby>月<rt>げつ</rt></ruby><span class=\"blank\">［ ］</span> 2<ruby>回<rt>かい</rt></ruby> <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。</div>",
    "<div class=\"line\">1か<ruby>月<rt>げつ</rt></ruby><span class=\"ans\">に</span> 2<ruby>回<rt>かい</rt></ruby> <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。</div><div class=\"line id\">Sebulan dua kali menonton film.</div><div class=\"explain\">Pola Kata Keterangan Bilangan (jangka waktu) に ～回 Kata Kerja: partikel に menandai periode/frekuensi (1か月に 2回 = dua kali sebulan).</div>",
@@ -4942,10 +4942,10 @@
   "tags": [
    "pelajaran-11",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 11,
   "key": "latihan-grammar-L11-3",
@@ -4982,7 +4982,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 11",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Keterangan] Bilangan だけ／[Kata Benda] + だけ",
    "<div class=\"line\">パワー<ruby>電気<rt>でんき</rt></ruby>に <ruby>外国人<rt>がいこくじん</rt></ruby>の <ruby>社員<rt>しゃいん</rt></ruby>が 1<ruby>人<rt>ひとり</rt></ruby><span class=\"blank\">［ ］</span> います。</div>",
    "<div class=\"line\">パワー<ruby>電気<rt>でんき</rt></ruby>に <ruby>外国人<rt>がいこくじん</rt></ruby>の <ruby>社員<rt>しゃいん</rt></ruby>が 1<ruby>人<rt>ひとり</rt></ruby><span class=\"ans\">だけ</span> います。</div><div class=\"line id\">Di Power Elektronik hanya ada seorang pegawai orang asing.</div><div class=\"explain\">だけ berarti 'hanya' dan diletakkan setelah kata benda/kata keterangan bilangan: 1人だけ = hanya satu orang.</div>",
@@ -4992,10 +4992,10 @@
   "tags": [
    "pelajaran-11",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 11::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 11,
   "key": "latihan-grammar-L11-4",
@@ -5179,8 +5179,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 11",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">スーパーで <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>買<rt>か</rt></ruby>いました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. と</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. みかんを</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. りんごを</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. 4つ(よっつ)</button>",
    "D",
@@ -5200,15 +5200,15 @@
   "key": "jlpt-L11-bunpou2-1",
   "cards": 1,
   "ans": 3,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "w:$F)|LO2x",
   "model": "jlpt",
   "fields": [
    "Pelajaran 11",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">パワー<ruby>電気<rt>でんき</rt></ruby>に <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. います</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. 1<ruby>人<rt>ひとり</rt></ruby>だけ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>外国人<rt>がいこくじん</rt></ruby>の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>社員<rt>しゃいん</rt></ruby>が</button>",
    "A",
@@ -5228,7 +5228,7 @@
   "key": "jlpt-L11-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "l+t~IYf:JO",
@@ -8300,7 +8300,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Waktu Positif/Negatif untuk Kalimat Nominal・Kalimat Adjektival な",
    "<div class=\"line\">きのうの <ruby>試験<rt>しけん</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">きのうの <ruby>試験<rt>しけん</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby><span class=\"ans\">じゃ ありませんでした</span>。</div><div class=\"line id\">Ujian kemarin tidak mudah.</div><div class=\"explain\">Bentuk lampau negatif kalimat nominal/adjektiva な: ～でした → ～じゃ ありませんでした (tidak ... kemarin).</div>",
@@ -8310,10 +8310,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-1",
@@ -8350,7 +8350,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Waktu Positif/Negatif untuk Kalimat Adjektival い",
    "<div class=\"line\">きのうの パーティーは あまり <ruby>楽<rt>たの</rt></ruby>しく<span class=\"blank\">［ ］</span>です。</div>",
    "<div class=\"line\">きのうの パーティーは あまり <ruby>楽<rt>たの</rt></ruby>しく<span class=\"ans\">なかった</span>です。</div><div class=\"line id\">Pesta kemarin tidak begitu menyenangkan.</div><div class=\"explain\">Bentuk lampau negatif kata sifat い: buang い lalu ～くなかったです (楽しくない → 楽しくなかったです).</div>",
@@ -8360,10 +8360,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-2",
@@ -8400,7 +8400,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda₁] + は + [Kata Benda₂] + より + [Kata Sifat] + です",
    "<div class=\"line\">この <ruby>車<rt>くるま</rt></ruby>は あの <ruby>車<rt>くるま</rt></ruby><span class=\"blank\">［ ］</span> <ruby>大<rt>おお</rt></ruby>きいです。</div>",
    "<div class=\"line\">この <ruby>車<rt>くるま</rt></ruby>は あの <ruby>車<rt>くるま</rt></ruby><span class=\"ans\">より</span> <ruby>大<rt>おお</rt></ruby>きいです。</div><div class=\"line id\">Mobil ini lebih besar daripada mobil itu.</div><div class=\"explain\">Pola Kata Benda₁ は Kata Benda₂ より Kata Sifat です: より menandai pembanding ('lebih ... daripada').</div>",
@@ -8410,10 +8410,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-3",
@@ -8450,7 +8450,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda₁] + と + [Kata Benda₂] + と どちらが + [Kata Sifat] + ですか／……[Kata Benda₁]／[Kata Benda₂] + の ほうが + [Kata Sifat] + です",
    "<div class=\"line\">サッカーと <ruby>野球<rt>やきゅう</rt></ruby>と <span class=\"blank\">［ ］</span>が おもしろいですか。</div>",
    "<div class=\"line\">サッカーと <ruby>野球<rt>やきゅう</rt></ruby>と <span class=\"ans\">どちら</span>が おもしろいですか。</div><div class=\"line reply\">サッカーの ほうが おもしろいです。</div><div class=\"line id\">Yang mana lebih menarik, sepak bola atau *baseball*?</div><div class=\"line id\">Sepak bola yang lebih menarik.</div><div class=\"explain\">Pola ～と ～と どちらが Kata Sifat ですか menanyakan mana yang lebih ... di antara dua pilihan; jawabannya ～の ほうが.</div>",
@@ -8460,10 +8460,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-4",
@@ -8500,7 +8500,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda₁] + [の <ruby>中<rt>なか</rt></ruby>] + で <ruby>何<rt>なに</rt></ruby>／どこ／だれ／いつ が いちばん + [Kata Sifat] + ですか／……[Kata Benda₂] + が いちばん + [Kata Sifat] + です",
    "<div class=\"line\"><ruby>日本料理<rt>にほんりょうり</rt></ruby>[の <ruby>中<rt>なか</rt></ruby>]で <ruby>何<rt>なに</rt></ruby>が <span class=\"blank\">［ ］</span> おいしいですか。</div>",
    "<div class=\"line\"><ruby>日本料理<rt>にほんりょうり</rt></ruby>[の <ruby>中<rt>なか</rt></ruby>]で <ruby>何<rt>なに</rt></ruby>が <span class=\"ans\">いちばん</span> おいしいですか。</div><div class=\"line reply\">てんぷらが いちばん おいしいです。</div><div class=\"line id\">Apa yang paling enak [di antara] masakan Jepang?</div><div class=\"line id\">*Tempura* yang paling enak.</div><div class=\"explain\">いちばん + Kata Sifat menyatakan tingkat paling (superlatif) dalam kelompok: [の 中] で 何が いちばん おいしいですか.</div>",
@@ -8510,10 +8510,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-5",
@@ -8550,7 +8550,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 12",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Sifat] + の (の yang berfungsi sebagai pengganti [Kata Benda])",
    "<div class=\"line\">カリナさん<span class=\"blank\">［ ］</span> かばんは どれですか。</div>",
    "<div class=\"line\">カリナさん<span class=\"ans\">の</span> かばんは どれですか。</div><div class=\"line reply\">あの <ruby>赤<rt>あか</rt></ruby>くて、<ruby>大<rt>おお</rt></ruby>きいのです。</div><div class=\"line id\">Yang mana tas Sdr. Karina?</div><div class=\"line id\">Yang merah dan besar itu.</div><div class=\"explain\">Kata Sifat の: の menggantikan kata benda yang sudah disebut (カリナさんの かばん → カリナさんのです).</div>",
@@ -8560,10 +8560,10 @@
   "tags": [
    "pelajaran-12",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 12::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 12,
   "key": "latihan-grammar-L12-6",
@@ -8747,8 +8747,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 12",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>春<rt>はる</rt></ruby>は <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>暖<rt>あたた</rt></ruby>かい</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>秋<rt>あき</rt></ruby>より</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. です</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ずっと</button>",
    "B",
@@ -8768,15 +8768,15 @@
   "key": "jlpt-L12-bunpou2-1",
   "cards": 1,
   "ans": 1,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "e8+EQ&BKpz",
   "model": "jlpt",
   "fields": [
    "Pelajaran 12",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">サッカーと <ruby>野球<rt>やきゅう</rt></ruby>と <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. か</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どちらが</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. おもしろい</button>",
    "A",
@@ -8796,7 +8796,7 @@
   "key": "jlpt-L12-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "B~)ms@Oa[1",
@@ -12416,7 +12416,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 13",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda] + が <ruby>欲<rt>ほ</rt></ruby>しいです",
    "<div class=\"line\">わたしは <ruby>友達<rt>ともだち</rt></ruby><span class=\"blank\">［ ］</span> <ruby>欲<rt>ほ</rt></ruby>しいです。</div>",
    "<div class=\"line\">わたしは <ruby>友達<rt>ともだち</rt></ruby><span class=\"ans\">が</span> <ruby>欲<rt>ほ</rt></ruby>しいです。</div><div class=\"line id\">Saya ingin punya teman.</div><div class=\"explain\">Kata Benda が 欲しいです: objek yang diinginkan ditandai partikel が (bukan を).</div>",
@@ -12426,10 +12426,10 @@
   "tags": [
    "pelajaran-13",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 13,
   "key": "latihan-grammar-L13-1",
@@ -12466,7 +12466,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 13",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] (Bentuk ます) たいです",
    "<div class=\"line\">わたしは <ruby>沖縄<rt>おきなわ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"blank\">［ ］</span>です。</div>",
    "<div class=\"line\">わたしは <ruby>沖縄<rt>おきなわ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"ans\">たい</span>です。</div><div class=\"line id\">Saya ingin pergi ke Okinawa.</div><div class=\"explain\">Kata Kerja Bentuk ます (tanpa ます) + たいです = ingin melakukan sesuatu (行きます → 行きたいです).</div>",
@@ -12476,10 +12476,10 @@
   "tags": [
    "pelajaran-13",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 13,
   "key": "latihan-grammar-L13-2",
@@ -12516,7 +12516,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 13",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda (tempat)] + へ + [Kata Kerja] (Bentuk ます)／[Kata Benda] + に <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<div class=\"line\"><ruby>神戸<rt>こうべ</rt></ruby>へ インド<ruby>料理<rt>りょうり</rt></ruby>を <ruby>食<rt>た</rt></ruby>べ<span class=\"blank\">［ ］</span> <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<div class=\"line\"><ruby>神戸<rt>こうべ</rt></ruby>へ インド<ruby>料理<rt>りょうり</rt></ruby>を <ruby>食<rt>た</rt></ruby>べ<span class=\"ans\">に</span> <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line id\">Pergi makan masakan India ke Kobe.</div><div class=\"explain\">Kata Kerja Bentuk ます (tanpa ます) + に 行きます/来ます/帰ります: に menyatakan tujuan aktivitas (食べに 行きます = pergi untuk makan).</div>",
@@ -12526,10 +12526,10 @@
   "tags": [
    "pelajaran-13",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 13,
   "key": "latihan-grammar-L13-3",
@@ -12566,7 +12566,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 13",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "どこか／<ruby>何<rt>なに</rt></ruby>か",
    "<div class=\"line\"><ruby>冬休<rt>ふゆやす</rt></ruby>みは <span class=\"blank\">［ ］</span>[へ] <ruby>行<rt>い</rt></ruby>きましたか。</div>",
    "<div class=\"line\"><ruby>冬休<rt>ふゆやす</rt></ruby>みは <span class=\"ans\">どこか</span>[へ] <ruby>行<rt>い</rt></ruby>きましたか。</div><div class=\"line reply\">はい。<ruby>北海道<rt>ほっかいどう</rt></ruby>へ スキーに <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"line id\">Pada waktu liburan musim dingin pergi ke mana?</div><div class=\"line id\">Ya, pergi ke Hokkaido untuk bermain ski.</div><div class=\"explain\">どこか = 'suatu tempat' (tempat yang tidak ditentukan); partikel へ boleh diikuti: どこか[へ] 行きましたか.</div>",
@@ -12576,10 +12576,10 @@
   "tags": [
    "pelajaran-13",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 13,
   "key": "latihan-grammar-L13-4",
@@ -12616,7 +12616,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 13",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "ご～",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>注文<rt>ちゅうもん</rt></ruby>は？</div>",
    "<div class=\"line\"><span class=\"ans\">ご</span><ruby>注文<rt>ちゅうもん</rt></ruby>は？</div><div class=\"line id\">Mau pesan apa?</div><div class=\"explain\">Prefiks ご～ pada kata benda (mis. ご注文, ご家族) menunjukkan kesopanan/rasa hormat.</div>",
@@ -12626,10 +12626,10 @@
   "tags": [
    "pelajaran-13",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 13::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 13,
   "key": "latihan-grammar-L13-5",
@@ -12813,8 +12813,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 13",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>行<rt>い</rt></ruby>きたいです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. お<ruby>祭<rt>まつ</rt></ruby>りを <ruby>見<rt>み</rt></ruby>に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>来月<rt>らいげつ</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>家族<rt>かぞく</rt></ruby>と</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>京都<rt>きょうと</rt></ruby>へ</button>",
    "C",
@@ -12834,15 +12834,15 @@
   "key": "jlpt-L13-bunpou2-1",
   "cards": 1,
   "ans": 2,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "qyHP&0L5dr",
   "model": "jlpt",
   "fields": [
    "Pelajaran 13",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">のどが かわきましたから、<span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>飲<rt>の</rt></ruby>みたいです</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>冷<rt>つめ</rt></ruby>たい</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>何<rt>なに</rt></ruby>か</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を</button>",
    "A",
@@ -12862,7 +12862,7 @@
   "key": "jlpt-L13-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "l:4$%OUIK{",
@@ -16897,7 +16897,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 14",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk て ください — Tolong......",
    "<div class=\"line\">すみませんが、この <ruby>漢字<rt>かんじ</rt></ruby>の <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>え<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">すみませんが、この <ruby>漢字<rt>かんじ</rt></ruby>の <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>え<span class=\"ans\">て ください</span>。</div><div class=\"line id\">Permisi, tolong ajarkan cara membaca *Kanji* ini. (permintaan)</div><div class=\"explain\">Kata Kerja Bentuk て + ください = 'tolong lakukan ...' (permintaan sopan).</div>",
@@ -16907,10 +16907,10 @@
   "tags": [
    "pelajaran-14",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 14,
   "key": "latihan-grammar-L14-3",
@@ -16947,7 +16947,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 14",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk て います",
    "<div class=\"line\">ミラーさんは <ruby>今<rt>いま</rt></ruby> <ruby>電話<rt>でんわ</rt></ruby>を かけ<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">ミラーさんは <ruby>今<rt>いま</rt></ruby> <ruby>電話<rt>でんわ</rt></ruby>を かけ<span class=\"ans\">て います</span>。</div><div class=\"line id\">Sdr. Miller sedang menelepon.</div><div class=\"explain\">Kata Kerja Bentuk て + います menyatakan aksi yang sedang berlangsung (sedang menelepon).</div>",
@@ -16957,10 +16957,10 @@
   "tags": [
    "pelajaran-14",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 14,
   "key": "latihan-grammar-L14-4",
@@ -16997,7 +16997,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 14",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] (Bentuk ます) ましょうか — Bagaimana kalau......?",
    "<div class=\"line\">あしたも <ruby>来<rt>き</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">あしたも <ruby>来<rt>き</rt></ruby><span class=\"ans\">ましょうか</span>。</div><div class=\"line id\">Bagaimana kalau saya besok juga datang?</div><div class=\"line reply\">ええ、10<ruby>時<rt>じ</rt></ruby>に <ruby>来<rt>き</rt></ruby>て ください。</div><div class=\"line id\">Ya, tolong datang pada pukul sepuluh.</div><div class=\"explain\">Kata Kerja Bentuk ます + ましょうか = 'boleh saya/bagaimana kalau saya ...?' (menawarkan bantuan atau mengajak).</div>",
@@ -17007,10 +17007,10 @@
   "tags": [
    "pelajaran-14",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 14,
   "key": "latihan-grammar-L14-5",
@@ -17047,7 +17047,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 14",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda] + が + [Kata Kerja]",
    "<div class=\"line\"><ruby>雨<rt>あめ</rt></ruby><span class=\"blank\">［ ］</span> <ruby>降<rt>ふ</rt></ruby>って います。</div>",
    "<div class=\"line\"><ruby>雨<rt>あめ</rt></ruby><span class=\"ans\">が</span> <ruby>降<rt>ふ</rt></ruby>って います。</div><div class=\"line id\">Hujan turun.</div><div class=\"explain\">Partikel が menandai subjek/objek yang menjadi pokok perhatian: 雨が 降って います (sedang hujan).</div>",
@@ -17057,10 +17057,10 @@
   "tags": [
    "pelajaran-14",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 14,
   "key": "latihan-grammar-L14-6",
@@ -17097,7 +17097,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 14",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "すみませんが",
    "<div class=\"line\">すみません<span class=\"blank\">［ ］</span>、<ruby>塩<rt>しお</rt></ruby>を <ruby>取<rt>と</rt></ruby>って ください。</div>",
    "<div class=\"line\">すみません<span class=\"ans\">が</span>、<ruby>塩<rt>しお</rt></ruby>を <ruby>取<rt>と</rt></ruby>って ください。</div><div class=\"line id\">Maaf, tolong ambilkan garam.</div><div class=\"explain\">すみませんが、… = 'maaf/permisi, ...' — dipakai untuk membuka permintaan atau pertanyaan dengan sopan.</div>",
@@ -17107,10 +17107,10 @@
   "tags": [
    "pelajaran-14",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 14::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 14,
   "key": "latihan-grammar-L14-7",
@@ -17294,8 +17294,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 14",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">すみませんが、<span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>教<rt>おし</rt></ruby>えて</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. この <ruby>漢字<rt>かんじ</rt></ruby>の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ください</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>を</button>",
    "B",
@@ -17315,15 +17315,15 @@
   "key": "jlpt-L14-bunpou2-1",
   "cards": 1,
   "ans": 1,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "fshx`DcTds",
   "model": "jlpt",
   "fields": [
    "Pelajaran 14",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">ミラーさんは <ruby>今<rt>いま</rt></ruby> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. います</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>電話<rt>でんわ</rt></ruby>を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>友達<rt>ともだち</rt></ruby>に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. かけて</button>",
    "D",
@@ -17343,7 +17343,7 @@
   "key": "jlpt-L14-bunpou2-2",
   "cards": 1,
   "ans": 3,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "cxOJ~iL.Xp",
@@ -20119,7 +20119,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 15",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk ても いいですか — Boleh......?",
    "<div class=\"line\"><ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>っ<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\"><ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>っ<span class=\"ans\">ても いいですか</span>。</div><div class=\"line id\">Boleh mengambil foto?</div><div class=\"explain\">Kata Kerja Bentuk て + も いいですか = 'bolehkah saya ...?' (meminta izin).</div>",
@@ -20129,10 +20129,10 @@
   "tags": [
    "pelajaran-15",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 15,
   "key": "latihan-grammar-L15-1",
@@ -20169,7 +20169,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 15",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk ては いけません — Tidak boleh......",
    "<div class=\"line\">ここで たばこを <ruby>吸<rt>す</rt></ruby>っ<span class=\"blank\">［ ］</span>。<ruby>禁煙<rt>きんえん</rt></ruby>ですから。</div>",
    "<div class=\"line\">ここで たばこを <ruby>吸<rt>す</rt></ruby>っ<span class=\"ans\">ては いけません</span>。<ruby>禁煙<rt>きんえん</rt></ruby>ですから。</div><div class=\"line id\">Tidak boleh merokok di sini. Sebab dilarang merokok.</div><div class=\"explain\">Kata Kerja Bentuk て + は いけません = 'tidak boleh melakukan ...' (larangan).</div>",
@@ -20179,10 +20179,10 @@
   "tags": [
    "pelajaran-15",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 15,
   "key": "latihan-grammar-L15-2",
@@ -20220,7 +20220,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 15",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk て います",
    "<div class=\"line\">わたしは <ruby>結婚<rt>けっこん</rt></ruby>し<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">わたしは <ruby>結婚<rt>けっこん</rt></ruby>し<span class=\"ans\">て います</span>。</div><div class=\"line id\">Saya telah menikah.</div><div class=\"explain\">Bentuk て います di sini menyatakan keadaan hasil aksi yang masih berlangsung: 結婚して います = sudah menikah.</div>",
@@ -20230,10 +20230,10 @@
   "tags": [
    "pelajaran-15",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 15,
   "key": "latihan-grammar-L15-3",
@@ -20270,7 +20270,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 15",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda] + に + [Kata Kerja]",
    "<div class=\"line\">ここ<span class=\"blank\">［ ］</span> <ruby>入<rt>はい</rt></ruby>っては いけません。</div>",
    "<div class=\"line\">ここ<span class=\"ans\">に</span> <ruby>入<rt>はい</rt></ruby>っては いけません。</div><div class=\"line id\">Tidak boleh masuk ke sini.</div><div class=\"explain\">Partikel に menandai tempat tujuan/keberadaan untuk kata kerja seperti 入ります, 座ります, 乗ります: ここに 入っては いけません.</div>",
@@ -20280,10 +20280,10 @@
   "tags": [
    "pelajaran-15",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 15,
   "key": "latihan-grammar-L15-4",
@@ -20320,7 +20320,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 15",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda₁] + に + [Kata Benda₂] + を + [Kata Kerja]",
    "<div class=\"line\">ここ<span class=\"blank\">［ ］</span> <ruby>車<rt>くるま</rt></ruby>を <ruby>止<rt>と</rt></ruby>めて ください。</div>",
    "<div class=\"line\">ここ<span class=\"ans\">に</span> <ruby>車<rt>くるま</rt></ruby>を <ruby>止<rt>と</rt></ruby>めて ください。</div><div class=\"line id\">Hentikan mobil di sini.</div><div class=\"explain\">Pola Tempat に Kata Benda を Kata Kerja: に menandai tempat meletakkan/menulis sesuatu (ここに 車を 止めて ください).</div>",
@@ -20330,10 +20330,10 @@
   "tags": [
    "pelajaran-15",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 15::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 15,
   "key": "latihan-grammar-L15-5",
@@ -20517,8 +20517,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 15",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">ここで <ruby>写真<rt>しゃしん</rt></ruby>を <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. いい</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>撮<rt>と</rt></ruby>って</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. も</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ですか</button>",
    "C",
@@ -20538,15 +20538,15 @@
   "key": "jlpt-L15-bunpou2-1",
   "cards": 1,
   "ans": 2,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "jY&c06dlz&",
   "model": "jlpt",
   "fields": [
    "Pelajaran 15",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>住<rt>す</rt></ruby>んで</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>大阪<rt>おおさか</rt></ruby>に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. います</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>去年<rt>きょねん</rt></ruby>から</button>",
    "C",
@@ -20566,7 +20566,7 @@
   "key": "jlpt-L15-bunpou2-2",
   "cards": 1,
   "ans": 2,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "c5zM*ZCn`{",
@@ -23883,7 +23883,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Cara menyambung kalimat yang lebih dari dua",
    "<div class=\"line\">ミラーさんは <ruby>若<rt>わか</rt></ruby><span class=\"blank\">［ ］</span>、<ruby>元気<rt>げんき</rt></ruby>です。</div>",
    "<div class=\"line\">ミラーさんは <ruby>若<rt>わか</rt></ruby><span class=\"ans\">くて</span>、<ruby>元気<rt>げんき</rt></ruby>です。</div><div class=\"line id\">Sdr. Miller muda dan sehat.</div><div class=\"explain\">Kata sifat い bentuk ～くて menyambung dua sifat/kalimat: 若くて、元気です (muda dan sehat).</div>",
@@ -23893,10 +23893,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-1",
@@ -23933,7 +23933,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja]₁ Bentuk てから、[Kata Kerja]₂",
    "<div class=\"line\">お<ruby>金<rt>かね</rt></ruby>を <ruby>入<rt>い</rt></ruby>れ<span class=\"blank\">［ ］</span>、ボタンを <ruby>押<rt>お</rt></ruby>して ください。</div>",
    "<div class=\"line\">お<ruby>金<rt>かね</rt></ruby>を <ruby>入<rt>い</rt></ruby>れ<span class=\"ans\">てから</span>、ボタンを <ruby>押<rt>お</rt></ruby>して ください。</div><div class=\"line id\">Tekanlah tombol setelah memasukkan uang.</div><div class=\"explain\">Kata Kerja Bentuk て + から = 'setelah melakukan ...' (menunjukkan urutan aksi).</div>",
@@ -23943,10 +23943,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-2",
@@ -23983,7 +23983,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda₁] + は + [Kata Benda₂] + が + [Kata Sifat]",
    "<div class=\"line\"><ruby>大阪<rt>おおさか</rt></ruby>は <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby><span class=\"blank\">［ ］</span> おいしいです。</div>",
    "<div class=\"line\"><ruby>大阪<rt>おおさか</rt></ruby>は <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby><span class=\"ans\">が</span> おいしいです。</div><div class=\"line id\">Osaka makanannya enak.</div><div class=\"explain\">Pola Kata Benda₁ は Kata Benda₂ が Kata Sifat です: が menandai bagian/sifat yang dibicarakan (大阪は 食べ物が おいしいです).</div>",
@@ -23993,10 +23993,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-3",
@@ -24033,7 +24033,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda] + を + [Kata Kerja]",
    "<div class=\"line\">7<ruby>時<rt>じ</rt></ruby>に うち<span class=\"blank\">［ ］</span> <ruby>出<rt>で</rt></ruby>ます。</div>",
    "<div class=\"line\">7<ruby>時<rt>じ</rt></ruby>に うち<span class=\"ans\">を</span> <ruby>出<rt>で</rt></ruby>ます。</div><div class=\"line id\">Pada pukul tujuh keluar dari rumah.</div><div class=\"explain\">Partikel を menandai titik awal/tempat yang ditinggalkan: うちを 出ます (keluar dari rumah), 電車を 降ります (turun dari kereta).</div>",
@@ -24043,10 +24043,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-4",
@@ -24084,7 +24084,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "どうやって",
    "<div class=\"line\"><ruby>大学<rt>だいがく</rt></ruby>まで <span class=\"blank\">［ ］</span> <ruby>行<rt>い</rt></ruby>きますか。</div>",
    "<div class=\"line\"><ruby>大学<rt>だいがく</rt></ruby>まで <span class=\"ans\">どうやって</span> <ruby>行<rt>い</rt></ruby>きますか。</div><div class=\"line id\">Bagaimana caranya pergi ke universitas?</div><div class=\"line reply\"><ruby>京都駅<rt>きょうとえき</rt></ruby>から 16<ruby>番<rt>ばん</rt></ruby>の バスに <ruby>乗<rt>の</rt></ruby>って、<ruby>大学前<rt>だいがくまえ</rt></ruby>で <ruby>降<rt>お</rt></ruby>ります。</div><div class=\"line id\">Dari stasiun Kyoto, naik bus nomor 16, dan turun di Daigakumae.</div><div class=\"explain\">どうやって = 'dengan cara bagaimana' (menanyakan cara/metode).</div>",
@@ -24094,10 +24094,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-5",
@@ -24134,7 +24134,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 16",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "どれ／どの + [Kata Benda]",
    "<div class=\"line\">ミラーさんの <ruby>傘<rt>かさ</rt></ruby>は <span class=\"blank\">［ ］</span>ですか。</div>",
    "<div class=\"line\">ミラーさんの <ruby>傘<rt>かさ</rt></ruby>は <span class=\"ans\">どれ</span>ですか。</div><div class=\"line id\">Yang mana payung Sdr. Miller?</div><div class=\"line reply\">あの <ruby>青<rt>あお</rt></ruby>い <ruby>傘<rt>かさ</rt></ruby>です。</div><div class=\"line id\">Payung yang biru itu.</div><div class=\"explain\">どれ dipakai untuk menanyakan 'yang mana' dari tiga pilihan atau lebih (tanpa kata benda setelahnya).</div>",
@@ -24144,10 +24144,10 @@
   "tags": [
    "pelajaran-16",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 16::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 16,
   "key": "latihan-grammar-L16-6",
@@ -24331,8 +24331,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 16",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\"><ruby>朝<rt>あさ</rt></ruby> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>会社<rt>かいしゃ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. シャワーを</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. して</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>浴<rt>あ</rt></ruby>びて</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ジョギングを</button>",
    "D",
@@ -24352,15 +24352,15 @@
   "key": "jlpt-L16-bunpou2-1",
   "cards": 1,
   "ans": 3,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "pIS6uP&Xwb",
   "model": "jlpt",
   "fields": [
    "Pelajaran 16",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">わたしの <ruby>町<rt>まち</rt></ruby>は <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>静<rt>しず</rt></ruby>か</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>海<rt>うみ</rt></ruby>が</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. とても</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>近<rt>ちか</rt></ruby>くて</button>",
    "C",
@@ -24380,7 +24380,7 @@
   "key": "jlpt-L16-bunpou2-2",
   "cards": 1,
   "ans": 2,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "Ob;~7S>dF&",
@@ -27440,7 +27440,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 17",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] (Bentuk ない) ないで ください — Jangan......!",
    "<div class=\"line\">ここで <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ら<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">ここで <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ら<span class=\"ans\">ないで ください</span>。</div><div class=\"line id\">Jangan mengambil foto di sini!</div><div class=\"explain\">Kata Kerja Bentuk ない + で ください = 'jangan lakukan ...' (permintaan larangan).</div>",
@@ -27450,10 +27450,10 @@
   "tags": [
    "pelajaran-17",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 17,
   "key": "latihan-grammar-L17-2",
@@ -27490,7 +27490,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 17",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] (Bentuk ない) なければ なりません — Harus......",
    "<div class=\"line\"><ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>ま<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\"><ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>ま<span class=\"ans\">なければ なりません</span>。</div><div class=\"line id\">Harus minum obat.</div><div class=\"explain\">Kata Kerja Bentuk ない (～ない → ～なければ) + なりません = 'harus melakukan ...'.</div>",
@@ -27500,10 +27500,10 @@
   "tags": [
    "pelajaran-17",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 17,
   "key": "latihan-grammar-L17-3",
@@ -27540,7 +27540,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 17",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] (Bentuk ない) なくても いいです — Tidak perlu......",
    "<div class=\"line\">あした <ruby>来<rt>こ</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">あした <ruby>来<rt>こ</rt></ruby><span class=\"ans\">なくても いいです</span>。</div><div class=\"line id\">Besok tidak perlu datang.</div><div class=\"explain\">Kata Kerja Bentuk ない → ～なくても いいです = 'tidak perlu melakukan ...'.</div>",
@@ -27550,10 +27550,10 @@
   "tags": [
    "pelajaran-17",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 17,
   "key": "latihan-grammar-L17-4",
@@ -27590,7 +27590,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 17",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Pentopikan objek",
    "<div class=\"line\"><ruby>荷物<rt>にもつ</rt></ruby><span class=\"blank\">［ ］</span> ここに <ruby>置<rt>お</rt></ruby>かないで ください。</div>",
    "<div class=\"line\"><ruby>荷物<rt>にもつ</rt></ruby><span class=\"ans\">は</span> ここに <ruby>置<rt>お</rt></ruby>かないで ください。</div><div class=\"line id\">Barangnya jangan diletakkan di sini.</div><div class=\"explain\">Partikel は menopikkan objek ke depan kalimat sehingga menjadi topik: 荷物は ここに 置かないで ください.</div>",
@@ -27600,10 +27600,10 @@
   "tags": [
    "pelajaran-17",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 17,
   "key": "latihan-grammar-L17-5",
@@ -27641,7 +27641,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 17",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda (waktu)] + までに + [Kata Kerja]",
    "<div class=\"line\"><ruby>会議<rt>かいぎ</rt></ruby>は 5<ruby>時<rt>じ</rt></ruby><span class=\"blank\">［ ］</span> <ruby>終<rt>お</rt></ruby>わります。</div>",
    "<div class=\"line\"><ruby>会議<rt>かいぎ</rt></ruby>は 5<ruby>時<rt>じ</rt></ruby><span class=\"ans\">までに</span> <ruby>終<rt>お</rt></ruby>わります。</div><div class=\"line id\">Rapat selesai sebelum pukul lima.</div><div class=\"explain\">～までに menandai batas waktu ('paling lambat ...'): 5時までに 終わります = selesai paling lambat pukul 5.</div>",
@@ -27651,10 +27651,10 @@
   "tags": [
    "pelajaran-17",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 17::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 17,
   "key": "latihan-grammar-L17-6",
@@ -27838,8 +27838,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 17",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">あしたは <ruby>日曜日<rt>にちようび</rt></ruby>ですから、<span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. いい</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>会社<rt>かいしゃ</rt></ruby>へ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>行<rt>い</rt></ruby>かなくても</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. です</button>",
    "C",
@@ -27859,15 +27859,15 @@
   "key": "jlpt-L17-bunpou2-1",
   "cards": 1,
   "ans": 2,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "v;SfT%cLlc",
   "model": "jlpt",
   "fields": [
    "Pelajaran 17",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\"><span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> なりません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>返<rt>かえ</rt></ruby>さなければ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. この <ruby>本<rt>ほん</rt></ruby>を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>図書館<rt>としょかん</rt></ruby>に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>土曜日<rt>どようび</rt></ruby>までに</button>",
    "A",
@@ -27887,7 +27887,7 @@
   "key": "jlpt-L17-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "r9=_SJ6E0&",
@@ -30713,7 +30713,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 18",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Benda]／[Kata Kerja] Bentuk Kamus こと が できます — Dapat......",
    "<div class=\"line\">ミラーさんは <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む <span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">ミラーさんは <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む <span class=\"ans\">ことが できます</span>。</div><div class=\"line\">(frase Kata Benda: <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む こと)</div><div class=\"line id\">Sdr. Miller bisa membaca *Kanji*.</div><div class=\"explain\">Kata Kerja Bentuk Kamus + ことが できます = 'dapat melakukan ...' (menyatakan kemampuan).</div>",
@@ -30723,10 +30723,10 @@
   "tags": [
    "pelajaran-18",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 18,
   "key": "latihan-grammar-L18-2",
@@ -30763,7 +30763,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 18",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "わたしの <ruby>趣味<rt>しゅみ</rt></ruby>は + [Kata Benda]／[Kata Kerja] Bentuk Kamus こと です — Hobi saya adalah......",
    "<div class=\"line\">わたしの <ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>く <span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">わたしの <ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>く <span class=\"ans\">ことです</span>。</div><div class=\"line id\">Hobi saya adalah mendengarkan musik.</div><div class=\"explain\">Kata Kerja Bentuk Kamus + こと (= hal/nomina) dipakai setelah 趣味は untuk menyebut kegiatan sebagai hobi.</div>",
@@ -30773,10 +30773,10 @@
   "tags": [
    "pelajaran-18",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 18,
   "key": "latihan-grammar-L18-3",
@@ -30813,7 +30813,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 18",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja]₁ Bentuk Kamus／[Kata Benda] + の／[Kata Keterangan] Bilangan (jangka waktu) まえに、[Kata Kerja]₂ — Sebelum......, melakukan......",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>く</rt></ruby>る <span class=\"blank\">［ ］</span>、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しました。</div>",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>く</rt></ruby>る <span class=\"ans\">まえに</span>、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しました。</div><div class=\"line id\">Sebelum datang di Jepang, belajar bahasa Jepang.</div><div class=\"explain\">Kata Kerja Bentuk Kamus + まえに = 'sebelum melakukan ...' (Kata Benda の まえに juga dipakai).</div>",
@@ -30823,10 +30823,10 @@
   "tags": [
    "pelajaran-18",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 18,
   "key": "latihan-grammar-L18-4",
@@ -30863,7 +30863,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 18",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "なかなか",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>では <span class=\"blank\">［ ］</span> <ruby>馬<rt>うま</rt></ruby>を <ruby>見<rt>み</rt></ruby>る ことが できません。</div>",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>では <span class=\"ans\">なかなか</span> <ruby>馬<rt>うま</rt></ruby>を <ruby>見<rt>み</rt></ruby>る ことが できません。</div><div class=\"line id\">Di Jepang tidak mudah untuk melihat kuda.</div><div class=\"explain\">なかなか + bentuk negatif = 'tidak mudah'/'jarang' (なかなか 見る ことが できません).</div>",
@@ -30873,10 +30873,10 @@
   "tags": [
    "pelajaran-18",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 18,
   "key": "latihan-grammar-L18-5",
@@ -30913,7 +30913,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 18",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "ぜひ",
    "<div class=\"line\"><span class=\"blank\">［ ］</span> <ruby>北海道<rt>ほっかいどう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きたいです。</div>",
    "<div class=\"line\"><span class=\"ans\">ぜひ</span> <ruby>北海道<rt>ほっかいどう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きたいです。</div><div class=\"line id\">Ingin sekali pergi ke Hokkaido.</div><div class=\"explain\">ぜひ = 'sungguh-sungguh'/'pasti' — menekankan keinginan atau ajakan (ぜひ 行きたいです).</div>",
@@ -30923,10 +30923,10 @@
   "tags": [
    "pelajaran-18",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 18::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 18,
   "key": "latihan-grammar-L18-6",
@@ -31110,8 +31110,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 18",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">わたしの <ruby>趣味<rt>しゅみ</rt></ruby>は <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>撮<rt>と</rt></ruby>る こと</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>休<rt>やす</rt></ruby>みの <ruby>日<rt>ひ</rt></ruby>に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>公園<rt>こうえん</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>写真<rt>しゃしん</rt></ruby>を</button>",
    "B",
@@ -31131,15 +31131,15 @@
   "key": "jlpt-L18-bunpou2-1",
   "cards": 1,
   "ans": 1,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "cCswv:i#/!",
   "model": "jlpt",
   "fields": [
    "Pelajaran 18",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>へ <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>国<rt>くに</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>来<rt>く</rt></ruby>る</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. 1<ruby>年<rt>ねん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. まえに</button>",
    "A",
@@ -31159,7 +31159,7 @@
   "key": "jlpt-L18-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "GHiUbmA8`(",
@@ -33427,7 +33427,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 19",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja] Bentuk た ことが あります — Pernah......",
    "<div class=\"line\"><ruby>馬<rt>うま</rt></ruby>に <ruby>乗<rt>の</rt></ruby>っ<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\"><ruby>馬<rt>うま</rt></ruby>に <ruby>乗<rt>の</rt></ruby>っ<span class=\"ans\">た ことが あります</span>。</div><div class=\"line id\">Pernah berkuda.</div><div class=\"explain\">Kata Kerja Bentuk た + ことが あります = 'pernah melakukan ...' (pengalaman).</div>",
@@ -33437,10 +33437,10 @@
   "tags": [
    "pelajaran-19",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 19,
   "key": "latihan-grammar-L19-2",
@@ -33477,7 +33477,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 19",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Kerja]₁ Bentuk たり、[Kata Kerja]₂ Bentuk たり します — Melakukan......, melakukan......",
    "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は テニスを し<span class=\"blank\">［ ］</span>、<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>たり します。</div>",
    "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は テニスを し<span class=\"ans\">たり</span>、<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>たり します。</div><div class=\"line id\">Pada hari Minggu bermain tenis, dan menonton film.</div><div class=\"explain\">Kata Kerja Bentuk たり、Kata Kerja Bentuk たり します = melakukan beberapa hal (antara lain ... dan ...).</div>",
@@ -33487,10 +33487,10 @@
   "tags": [
    "pelajaran-19",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 19,
   "key": "latihan-grammar-L19-3",
@@ -33527,7 +33527,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 19",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "[Kata Sifat] + い(～~~い~~) → ～く／[Kata Sifat] + な[~~な~~] + → ～に／[Kata Benda] + に なります — Menjadi......",
    "<div class=\"line\"><ruby>寒<rt>さむ</rt></ruby>い → <ruby>寒<rt>さむ</rt></ruby><span class=\"blank\">［ ］</span></div>",
    "<div class=\"line\"><ruby>寒<rt>さむ</rt></ruby>い → <ruby>寒<rt>さむ</rt></ruby><span class=\"ans\">く なります</span></div><div class=\"line id\">menjadi dingin</div><div class=\"explain\">Kata sifat い: buang い + く なります = 'menjadi ...' (寒い → 寒く なります).</div>",
@@ -33537,10 +33537,10 @@
   "tags": [
    "pelajaran-19",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 19::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 19,
   "key": "latihan-grammar-L19-4",
@@ -33724,8 +33724,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 19",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ことが</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>一度<rt>いちど</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>登<rt>のぼ</rt></ruby>った</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>富士山<rt>ふじさん</rt></ruby>に</button>",
    "D",
@@ -33745,15 +33745,15 @@
   "key": "jlpt-L19-bunpou2-1",
   "cards": 1,
   "ans": 3,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "FU>#9_,^x6",
   "model": "jlpt",
   "fields": [
    "Pelajaran 19",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. します</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>公園<rt>こうえん</rt></ruby>を <ruby>散歩<rt>さんぽ</rt></ruby>したり</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>家<rt>いえ</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んだり</button>",
    "A",
@@ -33773,7 +33773,7 @@
   "key": "jlpt-L19-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "w+/}JG-Ae`",
@@ -35000,7 +35000,7 @@
   "model": "latihan",
   "fields": [
    "Pelajaran 20",
-   "Latihan Bunpo",
+   "Latihan Bunpou",
    "Percakapan dalam Bentuk Biasa",
    "<div class=\"line\">コーヒーを <ruby>飲<rt>の</rt></ruby><span class=\"blank\">［ ］</span>？(↗)</div>",
    "<div class=\"line\">コーヒーを <ruby>飲<rt>の</rt></ruby><span class=\"ans\">む</span>？(↗)</div><div class=\"line id\">Mau minum kopi?</div><div class=\"line reply\">うん、<ruby>飲<rt>の</rt></ruby>む。(↘)</div><div class=\"line id\">Ya, mau minum.</div><div class=\"explain\">Percakapan Bentuk Biasa: 飲む adalah bentuk kamus/biasa dari 飲みます; dipakai kepada teman akrab.</div>",
@@ -35010,10 +35010,10 @@
   "tags": [
    "pelajaran-20",
    "latihan",
-   "latihan-bunpo",
+   "latihan-bunpou",
    "grammar"
   ],
-  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Latihan::Bunpo",
+  "deck": "Minna no Nihongo I (Pelajaran 11 - 20)::Pelajaran 20::Latihan::Bunpou",
   "kind": "latihan_grammar",
   "lesson": 20,
   "key": "latihan-grammar-L20-3",
@@ -35197,8 +35197,8 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 20",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">あした <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>？</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>食<rt>た</rt></ruby>べに</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. いっしょに</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>行<rt>い</rt></ruby>かない</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ごはんを</button>",
    "B",
@@ -35218,15 +35218,15 @@
   "key": "jlpt-L20-bunpou2-1",
   "cards": 1,
   "ans": 1,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  },
  {
   "guid": "mxfi!)sl`m",
   "model": "jlpt",
   "fields": [
    "Pelajaran 20",
-   "Bunpou 2 ★",
-   "Bunpou 2",
+   "Bun no Bunpou 2 ★",
+   "Bun no Bunpou 2",
    "<div class=\"line\">この カレーは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. とても</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>辛<rt>から</rt></ruby>い</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. おいしい</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. けど</button>",
    "A",
@@ -35246,6 +35246,6 @@
   "key": "jlpt-L20-bunpou2-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Bunpou 2 ★"
+  "variant": "Bun no Bunpou 2 ★"
  }
 ]
