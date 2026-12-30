@@ -2,6 +2,8 @@
 
 Deck Anki **terpisah** untuk melanjutkan belajar **Minna no Nihongo I (Edisi ke-2, terjemahan Indonesia)** dari **Pelajaran 11 sampai 20** — kosakata, tata bahasa, latihan mengetik, dan simulasi JLPT dalam satu paket siap impor. Bisa diimpor berdampingan dengan deck Pelajaran 1–10 (tidak saling menimpa).
 
+> ⚠️ **Penafian:** Proyek penggemar **tidak resmi**, tidak berafiliasi dengan 3A Corporation/penerbit *Minna no Nihongo*. Materi buku tetap milik pemegang hak ciptanya dan disediakan untuk belajar pribadi; jangan dijual/disebarluaskan ulang secara komersial. Baca selengkapnya di [`DISCLAIMER.md`](DISCLAIMER.md).
+
 > **File deck:** `export/minna-11-20.apkg` · Root deck: `Minna no Nihongo I (Pelajaran 11 - 20)` · **1.266 catatan · 1.839 kartu**
 
 ## Kenapa deck ini?
@@ -97,5 +99,5 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Kredit & hak cipta
 
-- Materi kosakata, tata bahasa, dan contoh kalimat bersumber dari *Minna no Nihongo I* (Edisi ke-2, terjemahan Indonesia), 3A Corporation — untuk keperluan belajar pribadi. Jangan menyebarluaskan ulang isi buku tanpa izin pemegang hak cipta.
+- Materi kosakata, tata bahasa, dan contoh kalimat bersumber dari *Minna no Nihongo I* (Edisi ke-2, terjemahan Indonesia), 3A Corporation — hak cipta milik pemegang haknya, untuk keperluan belajar pribadi. Jangan menjual atau menyebarluaskan ulang isi buku secara komersial tanpa izin. Proyek ini tidak resmi dan tidak berafiliasi dengan 3A Corporation; lihat [`DISCLAIMER.md`](DISCLAIMER.md).
 - Gloss English, soal Simulasi JLPT, dan susunan latihan merupakan konten turunan buatan pengembang.

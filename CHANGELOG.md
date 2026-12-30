@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; content stages use dated labels (UTC+7).
 
+## [1.0.5] - 2026-12-30
+
+### Diubah
+- Repositori dipublikasikan; ditambahkan [`DISCLAIMER.md`](DISCLAIMER.md) dan penafian di README (proyek penggemar tidak resmi, tidak berafiliasi dengan 3A Corporation, materi buku untuk belajar pribadi).
+- Tidak ada perubahan isi kartu/deck.
+
 ## [1.0.4] - 2026-12-28
 
 ### Diubah
